@@ -6,6 +6,8 @@
 
 [**↓ YORU 1.1 für macOS herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.1/YORU-1.1-macOS-Universal.zip)  ·  [Spielanleitung](Anleitung.md)  ·  [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
 
+**Download 1,57 MB** · App entpackt **2,85 MB**
+
 macOS 14+  ·  Apple Silicon & Intel  ·  Metal  ·  Solo oder zu zweit im WLAN
 
 ![Nachtfahrt im Regen mit dem RAIJIN R6 und spiegelndem Asphalt](docs/images/race.png)
