@@ -6,7 +6,7 @@
 
 [**↓ YORU 1.1 für macOS herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.1/YORU-1.1-macOS-Universal.zip)  ·  [Spielanleitung](Anleitung.md)  ·  [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
 
-**Download 1,57 MB** · App entpackt **2,85 MB**
+**Download 1,57 MB** · App entpackt **2,85 MB** · [Spiellizenz](LICENSE.md)
 
 macOS 14+  ·  Apple Silicon & Intel  ·  Metal  ·  Solo oder zu zweit im WLAN
 
@@ -62,3 +62,11 @@ Beide fahren im selben Verkehr und sammeln eigene Punkte. Bleibt innerhalb von 3
 Erforderlich sind macOS 14 oder neuer und eine Metal-fähige GPU. Getestet wurde auf einem Apple M4. Der Zweispielermodus wurde mit zwei lokalen Instanzen geprüft. Tests mit zwei separaten Macs und auf Intel-Hardware stehen noch aus.
 
 Die [Veröffentlichungen](https://github.com/LeonTOfficial/yoru/releases) enthalten die fertige App und die SHA-256-Prüfsumme. Der Spielquellcode bleibt privat.
+
+## Lizenz
+
+Alle dürfen YORU kostenlos herunterladen, spielen und den offiziellen Downloadlink teilen. Für Verkauf, Weiterverbreitung und Änderungen brauchst du vorher die ausdrückliche Zustimmung von LeonTOfficial in Textform. Du darfst YORU nicht als dein eigenes Werk ausgeben.
+
+[Kostenlose Spiellizenz 1.0](LICENSE.md) · [Erlaubnis anfragen](https://github.com/LeonTOfficial/yoru/issues)
+
+© 2026 LeonTOfficial. Alle weiteren Rechte vorbehalten.
