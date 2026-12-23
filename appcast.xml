@@ -5,6 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>YORU</title>
         <sparkle:bundleIdentifier>local.yoru.tokyo-expressway</sparkle:bundleIdentifier>
         <item>
+            <title>1.7</title>
+            <pubDate>Wed, 23 Dec 2026 16:48:03 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Fahre an der Sagami-Küste oder über den Hakone-Pass. Im LEON GT gibst du mit Umschalt beim Beschleunigen bis zu vier Sekunden Boost. Im Hauptmenü startet nach 15 Sekunden eine Kamerafahrt um dein Auto.</description>
+            <enclosure url="https://github.com/LeonTOfficial/yoru/releases/download/v1.7/YORU-1.7-macOS-Universal.zip" type="application/octet-stream" sparkle:edSignature="S0hHLvUN9YzlRIrO/vkfz3kmK96Lfnc9gBwx0Ej5dGYn7ESebeAOA9cAty3uRjdPkTDfnUgVslHC2UvatmLbAg==" length="31614532"></enclosure>
+        </item>
+        <item>
             <title>1.6</title>
             <pubDate>Wed, 23 Dec 2026 15:51:41 +0100</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -23,6 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nug8/p51FS4JLpkWlo1AYXewWT3vF4ASN1ttIFF6X6IqScsBscFOHaapJPplB05BovMuozKmpzdk93I3G0VnAQ==
-length: 1942
+edSignature: CQYNhjTMN7vHBCiCWVJl0T4h13v6Eml4k8c6giaA0x+CVGAhEDZQXg8kxNQysI8AeqZOhTLxW6ABoX8g4BACDg==
+length: 2804
 -->
