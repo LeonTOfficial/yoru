@@ -1,8 +1,18 @@
-# YORU 1.5 • Tokyo Expressway
+# YORU 1.6 • Tokyo Expressway
 
-Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.5**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.6**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
 
-## Neu in Version 1.5
+## Losfahren in YORU 1.6
+
+1. Wähle im Hauptmenü einen Sportwagen. Mit **C** wechselst du zwischen den drei Perspektiven. Der petrolblaue **RAIJIN R6** hat zwei Rundinstrumente, der kirschrote **AKARI S** einen zentralen Drehzahlmesser und der kupferfarbene **KAI V10** ein breites Schaltband. Im **LEON GT** bleiben die analogen Instrumente und das Lenkrad auf der rechten Seite erhalten.
+2. **Ziehe mit gedrückter Maustaste** zum Umsehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
+3. **Wechsle früh auf die linke Spur.** Ab 0,86 km öffnet sich links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,01 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Die Abzweigung wiederholt sich alle 2,592 km. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
+4. **B** schaltet die Musik im Menü und während der Fahrt aus und wieder ein. Wenn du B selbst belegt hast, nimm **⌥ + B**. Das Menü spielt „Nachtlinie“ leiser. Beim Losfahren läuft der Titel weiter und blendet auf die unter **Einstellungen → Klang → Musik · Nachtlinie** gewählte Lautstärke auf. Auf dem Gamepad pausiert die B-Taste das Spiel.
+5. Im RAIJIN R6, AKARI S und KAI V10 zeigt das Mitteldisplay die Straße, deine Position und den nächsten Abzweig. Schau mit der Maus zur Mittelkonsole, um die Karte aus der Nähe zu sehen.
+
+Bei Nässe verändern Wasserfilm, Lenkwinkel und Lastwechsel die Haftung. Beim Anbremsen verlagert sich das Gewicht nach vorn. Die Turbomotoren bauen ihren Ladedruck abhängig von Drehzahl und Gasstellung auf. Der V10 reagiert als Saugmotor direkter. Beschleunige im Tunnel und nimm den Fuß vom Gas, um den Nachhall zu hören.
+
+## Verkehr und Wetter
 
 Am Hafen fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer-Lkw, Verteiler und Pritsche am Aufbau und an den Achsen. Ab der Verkehrsstufe **Normal** können sich langsam wandernde Rückstaus bilden. Bei **Dicht** und **Extrem** bremsen die vorderen Fahrzeuge dabei bis auf Schritttempo. Die rechte Spur läuft meistens weiter. Auf **Locker** ist diese Funktion aus.
 
@@ -16,9 +26,9 @@ Beim ersten Start ist der silberblaue **LEON GT** ausgewählt. Im Hauptmenü fin
 
 - **Verfolger** zeigt die vier runden Bremsleuchten, den Heckflügel und den einzelnen Auspuff links. Beim Hochschalten oder schnellen Gaswegnehmen unter hoher Last kann für einen Augenblick eine Flamme am Endrohr aufleuchten. Am Endrohr pulsieren die Abgase, besonders sichtbar im Stand und bei kaltem Motor. Bei Nässe spritzen einzelne Tropfen hinter den Reifen auf.
 - **Motorhaube** gibt einen freien Blick über die breite blaue Lackierung. Mit **L** schaltest du das Licht und mit **F** das Fernlicht. Achte auf die Reflexe an vorausfahrenden Autos. Nachts zeichnet leichter Dunst die beiden Lichtkegel nach. Bei Regen und mit Fernlicht tritt der Effekt stärker hervor.
-- **Cockpit** setzt dich im GT rechts ans Lenkrad. Die großen Rundinstrumente zeigen Geschwindigkeit und Drehzahl. Links sitzen Kühlwassertemperatur und Tankstand, rechts der Öldruck. In der Mittelkonsole siehst du den Drehmomentanteil der Vorderachse, die Öltemperatur und den Ladedruck. Die Werte folgen der simulierten Fahrt. Auf dem Display laufen Fahrzeit und Motorauslastung mit. Die anderen drei Autos verwenden weiterhin das digitale Cockpit.
+- **Cockpit** setzt dich im GT rechts ans Lenkrad. Die großen Rundinstrumente zeigen Geschwindigkeit und Drehzahl. Links sitzen Kühlwassertemperatur und Tankstand, rechts der Öldruck. In der Mittelkonsole siehst du den Drehmomentanteil der Vorderachse, die Öltemperatur und den Ladedruck. Die Werte folgen der simulierten Fahrt. Auf dem Display laufen Fahrzeit und Motorauslastung mit. Die anderen drei Autos zeigen ihre eigenen Instrumente mit laufenden Fahrwerten.
 
-Das Y am Kühlergrill, am Heck und auf der Lenkradnabe gehört zum GT. Der Innenspiegel und der rechte Außenspiegel zeigen jeweils einen eigenen Blick nach hinten. Bei höherem Tempo zieht der Fahrtwind die Tropfen auf der Windschutzscheibe nach oben. Nach einem leichten Kontakt blinkt das gelbe Warndreieck 3,6 Sekunden lang. Die Fahrt läuft weiter. Bei schweren Unfällen endet sie wie bisher.
+Das Y am Kühlergrill, am Heck und auf der Lenkradnabe gehört zum GT. Der Innenspiegel und beide Außenspiegel zeigen jeweils einen eigenen Blick nach hinten. An den Seitenscheiben wandern die Tropfen beim Fahren in Richtung Heck. Bei höherem Tempo zieht der Fahrtwind die Tropfen auf der Windschutzscheibe nach oben. Nach einem leichten Kontakt blinkt das gelbe Warndreieck 3,6 Sekunden lang. Die Fahrt läuft weiter. Bei schweren Unfällen endet sie wie bisher.
 
 Im Stadtabschnitt kannst du bei Nacht durch beleuchtete Fenster in Büros sehen. Tagsüber sind die unterschiedlichen Fassaden, Balkone und Dachaufbauten gut zu erkennen.
 
@@ -40,6 +50,8 @@ Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr ein
 | Bremse | S, ↓ oder Leertaste | LT / L2 |
 | Lenken | A und D oder ← und → | Linker Stick |
 | Kamera wechseln | C | Y / Dreieck |
+| Umsehen | Ziehen oder Q und E | Über die Maus |
+| Musik im Menü und während der Fahrt | B oder bei eigener B-Belegung ⌥ + B | Über das Klangmenü |
 | Neustart | R | X / Quadrat |
 | Hupe halten | H | LB / L1 |
 | Fahrlicht an oder aus | L | RB / R1 |
@@ -70,7 +82,7 @@ Mit **C** wechselst du zwischen Verfolgerkamera, Motorhaube und Cockpit. Der dig
 
 Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
 
-Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automatik passt das Wischtempo dem Regen an. Nach dem Ausschalten beenden die Wischer ihren Zyklus. Im Menü **Klang** kannst du Motor, Umgebung, Verkehr und Hupe einzeln mischen.
+Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automatik passt das Wischtempo dem Regen an. Nach dem Ausschalten beenden die Wischer ihren Zyklus. Im Menü **Klang** kannst du Motor, Umgebung, Verkehr, Musik und Hupe einzeln mischen.
 
 ## Monitor und Leistung
 
@@ -78,11 +90,11 @@ Beim ersten Start wird ein externer Bildschirm bevorzugt. Mit **M** verschiebst 
 
 Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra oder 4K UHD. Das entspricht maximal 1100, 1440, 1920, 2560 oder 3840 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
 
-Beim ersten Start auf einem großen externen Display mit Apple Silicon kann 4K mit dynamischer Auflösung aktiv sein. Die dynamische Auflösung passt die interne Bildgröße an die GPU-Last an. Bei hoher Ausgabeauflösung beginnt sie mit einer kleineren Bildgröße. Wenn du 4K UHD im Menü auswählst, wird die dynamische Auflösung zunächst ausgeschaltet. Bei hoher GPU-Last kann die Automatik im 4K-Modus auch die Ausgabe auf 3200 oder 2880 Pixel Breite anpassen. Bei anhaltend niedriger Last erhöht sie die Ausgabe wieder. Menü und Punkteanzeige bleiben in Bildschirmauflösung. Bei fester 4K-Qualität und aktivem MetalFX kann das Spiel auf großen Retina-Flächen bis zu 5120 × 2880 Pixel ausgeben. Die intern berechnete Szene erreicht dann maximal 3840 × 2160 Pixel. Die höchste Ausgabe kann die Bildrate deutlich senken. **FPS und Auflösung** zeigt die aktuelle Bildrate, die GPU-Zeit und die tatsächlich gerenderte Auflösung.
+Beim ersten Start auf einem großen Display mit Apple Silicon kann 4K mit dynamischer Auflösung aktiv sein. Die dynamische Auflösung passt die interne Bildgröße an die GPU-Last an. Bei hoher Ausgabeauflösung beginnt sie mit einer kleineren Bildgröße. Wenn du 4K UHD im Menü auswählst, wird die dynamische Auflösung zunächst ausgeschaltet. Bei hoher GPU-Last kann die Automatik im 4K-Modus auch die Ausgabe auf 3200 oder 2880 Pixel Breite anpassen. Bei anhaltend niedriger Last erhöht sie die Ausgabe wieder. Menü und Punkteanzeige bleiben in Bildschirmauflösung. Bei fester 4K-Qualität und aktivem MetalFX kann das Spiel auf großen Retina-Flächen bis zu 5120 × 2880 Pixel ausgeben. Die intern berechnete Szene erreicht dann maximal 3840 × 2160 Pixel. Die höchste Ausgabe kann die Bildrate deutlich senken. **FPS und Auflösung** zeigt die aktuelle Bildrate, die GPU-Zeit und die tatsächlich gerenderte Auflösung.
 
-Bei **Kantenglättung → Automatisch** nutzt YORU ab der Stufe Hoch auf unterstützten Macs die zeitliche Kantenglättung von MetalFX. Sie kombiniert mehrere Bilder und kann das Ergebnis auf bis zu doppelte Bildbreite und -höhe hochrechnen. Im Bildmenü siehst du die interne Auflösung und die Ausgabe des aktiven Verfahrens. Für kleinere Grafikstufen und auf Geräten ohne zeitliches MetalFX verwendet die Automatik FXAA. FXAA glättet jedes Bild einzeln. Beide Verfahren lassen sich auch gezielt wählen. Falls MetalFX nicht verfügbar ist, übernimmt FXAA.
+Bei **Kantenglättung → Automatisch** nutzt YORU ab der Stufe Hoch auf unterstützten Macs die zeitliche Kantenglättung von MetalFX. Sie kombiniert mehrere Bilder und kann das Ergebnis auf bis zu doppelte Bildbreite und -höhe hochrechnen. Auf unterstützten Apple-Chips glättet 2× MSAA die Umrisse von Fahrzeugen, Geländern und Gebäuden vor der zeitlichen Verarbeitung. Im Bildmenü siehst du die interne Auflösung und die Ausgabe des aktiven Verfahrens. Für kleinere Grafikstufen und auf Geräten ohne zeitliches MetalFX verwendet die Automatik FXAA. FXAA glättet jedes Bild einzeln. Beide Verfahren lassen sich auch gezielt wählen. Falls MetalFX nicht verfügbar ist, übernimmt FXAA.
 
-Für ein flüssiges Bild auf einem 4K-Monitor starte mit **Hoch**, **Automatisch** und **Dynamische Auflösung ein**. Für maximale Details bei ausreichender Leistung wähle **4K UHD** und **Dynamische Auflösung aus**. In der Cockpitansicht werden auf unterstützten Apple-Chips ab der Stufe Hoch bei aktivem MetalFX die Kanten der Instrumente und Wischer zusätzlich mit MSAA geglättet.
+Für ein flüssiges Bild auf einem 4K-Monitor starte mit **Hoch**, **Automatisch** und **Dynamische Auflösung ein**. Für maximale Details bei ausreichender Leistung wähle **4K UHD**, **Kantenglättung → Automatisch** und **Dynamische Auflösung → Aus**. In der Cockpitansicht werden auf unterstützten Apple-Chips ab der Stufe Hoch bei aktivem MetalFX die Kanten der Instrumente und Wischer zusätzlich mit MSAA geglättet.
 
 ## Zu zweit im WLAN
 
@@ -102,12 +114,10 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Die Karosserie behält Schäden an mehreren Stellen. Bei starken Treffern können Blechteile einknicken, Scheinwerfer ausfallen und Risse in der Frontscheibe entstehen. Die Verformungen sind ein vereinfachtes Modell. Drücke nach einem Unfall **C** zum Betrachten aus den verschiedenen Kameras oder **R** für eine neue Fahrt mit repariertem Auto.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.4, 1.3, 1.2, 1.1 oder 1.0. Version 1.5 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.5, 1.4, 1.3, 1.2, 1.1 oder 1.0. Version 1.6 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 
 ## Updates
 
-Version 1.5 ist die erste öffentliche Ausgabe mit eingerichtetem Sparkle-Kanal. Lade sie einmal von Hand über [GitHub](https://github.com/LeonTOfficial/yoru/releases/tag/v1.5) herunter und ersetze die ältere App nach dem Beenden. Eine lokale Demo bleibt separat. Für beide Macs im WLAN empfiehlt sich dieselbe Version.
-
-Im Hauptmenü kannst du unter **YORU → Nach Updates suchen …** nach einer neuen Version suchen. Automatische Prüfungen sind zunächst aus und lassen sich im selben Menü einschalten. Die Suche ruft eine signierte Versionsliste von GitHub ab. Eine Installation erfordert deine Bestätigung. YORU verwendet Sparkle 2.11.0. Die Spiel-App ist lokal signiert und ohne Apple-Notarisierung. macOS kann den Start blockieren.
+Öffne in der regulären Version ab 1.5 auf der Startseite des Hauptmenüs **YORU → Nach Updates suchen …**. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche lässt sich im selben Menü einschalten. Eine neue Version wird mit deiner Bestätigung installiert. Bei einer älteren Ausgabe oder der separaten Offline-Demo lade die [reguläre Mac-App](https://github.com/LeonTOfficial/yoru/releases/latest) einmal von Hand herunter. Die App ist lokal signiert und hat keine Apple-Notarisierung.
 
 Die Lizenz für Sparkle liegt im App-Paket unter `Contents/Resources/Sparkle-LICENSE.txt`.

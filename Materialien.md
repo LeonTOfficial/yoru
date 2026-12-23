@@ -1,8 +1,10 @@
-# Materialien und Umgebungslicht in YORU 1.5
+# Materialien und Umgebungslicht in YORU 1.6
 
-Für Version 1.5 entstehen die acht Pkw, die vier Nutzfahrzeuge, Kräne, das Riesenrad, die Hochbahn und die Bäume prozedural aus eigener Geometrie in `Sources/Cars.swift` und `Sources/World.swift`. YORU nutzt dieselbe Metal-Engine wie der LEON GT. Es wurden für diese Erweiterung keine fremden Fahrzeugdateien oder Videos eingebunden.
+Die Frontpartien, Lüftungskanäle, Lichtleiter und Innenräume von RAIJIN R6, AKARI S und KAI V10 sowie die Ausfahrt und die drei Stadtviertel sind eigene, prozedural erzeugte Geometrie. Die fiktive Strecke ist durch Orte in Tokio inspiriert. „Nachtlinie“ entsteht in Echtzeit durch Synthese von Melodie, Akkorden, Bass und Schlagzeug. Die Musik verwendet keine externen Samples.
 
-Die Karosserie, das Interieur, die Felgen und die Instrumente des LEON GT wurden für diese Version anhand bereitgestellter Fahrzeugansichten modelliert. Lackgrafik, Zifferblätter und Bedienelemente wurden eigens angelegt. Die Referenzbilder und Videos sind nicht in der App enthalten.
+In YORU 1.6 entstehen die acht Pkw, die vier Nutzfahrzeuge, Kräne, das Riesenrad, die Hochbahn und die Bäume prozedural aus eigener Geometrie. Es wurden für diese Erweiterung keine fremden Fahrzeugdateien oder Videos eingebunden.
+
+Die Karosserie, das Interieur, die Felgen und die Instrumente des LEON GT wurden anhand bereitgestellter Fahrzeugansichten modelliert. Lackgrafik, Zifferblätter und Bedienelemente wurden eigens angelegt. Die Referenzbilder und Videos sind nicht in der App enthalten.
 
 Alle folgenden Texturen und Panoramen von [Poly Haven](https://polyhaven.com/) liegen lokal in der App. Die Originaldateien stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Die [Lizenzangaben von Poly Haven](https://polyhaven.com/en/license) gelten unabhängig von der Spiellizenz.
 

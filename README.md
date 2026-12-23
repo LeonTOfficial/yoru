@@ -4,39 +4,47 @@
 
 **Vier Spuren durch Tokio. Vom ersten Licht am Hafen bis zum letzten Zug über der Stadtautobahn.**
 
-[**YORU 1.5 für Mac herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.5/YORU-1.5-macOS-Universal.zip) · [Spielanleitung](Anleitung.md) · [LEON GT in 3D](https://leontofficial.github.io/yoru/) · [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
+[**YORU 1.6 für Mac herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.6/YORU-1.6-macOS-Universal.zip) · [Spielanleitung](Anleitung.md) · [LEON GT in 3D](https://leontofficial.github.io/yoru/) · [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
 
-31,3 MB · macOS 14+ · Apple Silicon und Intel · Metal · [Kostenlose Spiellizenz](LICENSE.md)
+31,5 MB · macOS 14+ · Apple Silicon und Intel · Metal · [Kostenlose Spiellizenz](LICENSE.md)
 
-![Der LEON GT auf der Hafenbrücke in der Abendsonne](docs/images/v15/Hafen.jpg)
+![Der LEON GT und das beleuchtete Riesenrad auf der regennassen Hafenbrücke](docs/images/v16/Hafenbruecke.jpg)
 
 </div>
 
 Suche eine Lücke, ziehe sauber vorbei und verbinde mehrere Überholmanöver zu einer Kombo. Fahre ohne Zeitlimit allein oder mit einer zweiten Person im privaten WLAN.
 
-## Neu in 1.5
+## Neu in 1.6
 
-Der silberblaue **LEON GT** ist der vierte Sportwagen in YORU. Mit **C** setzt du dich rechts ans Lenkrad. Im Regen ziehen die Tropfen über die Scheibe, während die Wischer dem Schauer folgen. Bei einem leichten Kontakt blinkt eine Warnleuchte im Cockpit.
+**Nimm bei Kilometer 0,86 die linke Ausfahrt Shibaura 01.** Folge dem Kai an den Lagerhäusern entlang, fahre unter den Laternen von Shinmachi hindurch und biege hinter den Leuchtreklamen von Ginza zurück auf die Schnellstraße ein. Auf der Hauptstrecke hörst du den Motor im Tunnel nachhallen.
 
-![Beleuchtete Instrumente und Regen in den Spiegeln des LEON GT](docs/images/v15/Cockpit.jpg)
-
-Acht Pkw-Typen und vier Lkw teilen sich die Straße. Ab der Verkehrsstufe **Normal** können sich Rückstaus bilden. Auf **Locker** bleibt der Verkehr im Fluss. Für einen freien Blick auf die Straße kannst du mit **I** die Fahranzeigen ausblenden.
-
-| Nachtschicht am Hafen | Zwischen Lkw |
+| Ausfahrt am Hafen | Ginza bei Nacht |
 |:---:|:---:|
-| ![Verschiedene Pkw im Licht der Scheinwerfer](docs/images/v15/Verkehr.jpg) | ![Vier Lkw mit verschiedenen Aufbauten](docs/images/v15/LKW.jpg) |
-| **Hochbahn bei Sonnenuntergang** | **Hafenbrücke im Regen** |
-| ![Die Hochbahn kreuzt die Autobahn](docs/images/v15/Stadt.jpg) | ![Regen auf der Brücke](docs/images/v15/Regen.jpg) |
+| ![Markierte Abzweigung nach Shibaura](docs/images/v16/Shibaura.jpg) | ![Lichtreklamen spiegeln sich auf der nassen Stadtstrecke](docs/images/v16/Ginza.jpg) |
 
-Alle Bilder zeigen Szenen aus der Grafikengine von YORU 1.5.
+**Nimm Platz und schau dich um.** Wechsle mit **C** ins Cockpit. Ziehe mit der Maus oder halte **Q** oder **E** für den Blick nach links oder rechts. Im RAIJIN R6, AKARI S und KAI V10 folgt die Karte auf der Mittelkonsole deiner Fahrt. Jedes Auto hat eigene Instrumente und einen eigenen Motorsound. Beim Bremsen verlagert sich das Gewicht nach vorn. Auf nassem Asphalt reagieren die Reifen empfindlicher auf schnelle Lenkbewegungen.
+
+| RAIJIN R6 · Rundinstrumente | AKARI S · Zentraler Drehzahlmesser |
+|:---:|:---:|
+| ![Zwei beleuchtete Rundinstrumente im RAIJIN R6](docs/images/v16/Raijin.jpg) | ![Der Drehzahlmesser des AKARI S sitzt zwischen Tempo und Gang](docs/images/v16/Akari.jpg) |
+| **KAI V10 · Schaltleuchten** | **LEON GT · Analoges Cockpit** |
+| ![Breites Schaltband im KAI V10](docs/images/v16/Kai.jpg) | ![Rechtslenker auf der Hafenbrücke im Regen](docs/images/v16/Leon.jpg) |
+
+**„Nachtlinie“** spielt leise im Menü und läuft beim Losfahren weiter. Mit **B** schaltest du die Musik aus und wieder ein. Wenn du B selbst belegt hast, drücke **⌥ + B**. Unter **Einstellungen → Klang** lässt sich die Lautstärke unabhängig vom Motor regeln.
+
+![Die Sonne steht tief über dem Hafen und den Tragseilen der Brücke](docs/images/v16/Abend.jpg)
+
+**Mehr Details in der Ferne.** An der Hafenbrücke zeichnen sich die Tragseile, die Geländer und die Fenster hinter den Schildern klarer ab. Ab der Stufe Hoch glättet YORU auf unterstützten Apple-Chips die Kanten mit 2× MSAA, bevor MetalFX die Bilder kombiniert. Für die höchste Detailstufe wähle unter **Bild & Wetter** die Grafikqualität **4K UHD**, **Kantenglättung → Automatisch** und **Dynamische Auflösung → Aus**. Das kann die Bildrate senken. Für eine flüssigere Fahrt schalte die dynamische Auflösung ein.
+
+Alle Bilder zeigen Szenen aus der Grafikengine von YORU 1.6.
 
 ## Installation und Updates
 
-1. Lade das [Mac-Paket](https://github.com/LeonTOfficial/yoru/releases/download/v1.5/YORU-1.5-macOS-Universal.zip) herunter und entpacke es.
+1. Lade das [Mac-Paket](https://github.com/LeonTOfficial/yoru/releases/download/v1.6/YORU-1.6-macOS-Universal.zip) herunter und entpacke es.
 2. Beende eine laufende ältere Version und ziehe **YORU.app** in den Ordner **Programme**. Die App ist lokal signiert und ohne Apple-Notarisierung. macOS kann den Start blockieren.
 3. Wähle einen der vier Sportwagen, Wetter und Verkehr. Mit **Enter** beginnt die Fahrt.
 
-Installiere Version 1.5 einmal von Hand. Danach findest du im Hauptmenü **YORU → Nach Updates suchen …**. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche ist freiwillig. Du bestätigst jede Installation selbst.
+Wenn du bereits die reguläre Version 1.5 hast, wähle auf der Startseite des Hauptmenüs **YORU → Nach Updates suchen …**. Bei älteren Versionen ist die manuelle Installation erforderlich. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche ist freiwillig. Du bestätigst jede Installation selbst.
 
 ## Steuerung
 
@@ -45,6 +53,8 @@ Installiere Version 1.5 einmal von Hand. Danach findest du im Hauptmenü **YORU 
 | **W / S** oder **↑ / ↓** | Gas und Bremse |
 | **A / D** oder **← / →** | Lenken |
 | **C** | Verfolger, Motorhaube und Cockpit |
+| **Ziehen** oder **Q / E** | Umsehen in allen drei Ansichten |
+| **B** · bei eigener Belegung **⌥ + B** | Musik an und aus |
 | **H** halten | Hupen |
 | **L / F** | Fahrlicht und Fernlicht |
 | **N / V** | Wetter und Scheibenwischer |
