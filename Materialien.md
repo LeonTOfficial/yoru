@@ -1,4 +1,6 @@
-# Materialien und Umgebungslicht in YORU 1.6
+# Materialien und Umgebungslicht in YORU 1.7
+
+Die Sagami-Küste und der Hakone-Pass sind frei gestaltete, von Japan inspirierte Strecken. Gelände, Boote, Windturbinen, Leuchtturm, Seetor, Zedern, Brücken und Holzhäuser entstehen im Spiel aus eigener Geometrie. Metal berechnet Wellen, Licht, Gipfel und die umliegenden Bergketten.
 
 Die Frontpartien, Lüftungskanäle, Lichtleiter und Innenräume von RAIJIN R6, AKARI S und KAI V10 sowie die Ausfahrt und die drei Stadtviertel sind eigene, prozedural erzeugte Geometrie. Die fiktive Strecke ist durch Orte in Tokio inspiriert. „Nachtlinie“ entsteht in Echtzeit durch Synthese von Melodie, Akkorden, Bass und Schlagzeug. Die Musik verwendet keine externen Samples.
 

@@ -1,12 +1,28 @@
-# YORU 1.6 • Tokyo Expressway
+# YORU 1.7 • Nachtfahrten in Japan
 
-Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.6**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.7**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
 
-## Losfahren in YORU 1.6
+## Neu in 1.7
+
+**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Der linke und rechte Pfeil wechselt zwischen drei fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
+
+| Strecke | Vorschlag für die erste Fahrt |
+|---|---|
+| Tokyo Bay | Bei Nacht und Regen über die Hafenbrücke. Links nach Shibaura abfahren, um durch die beleuchteten Einkaufsstraßen zu fahren. |
+| Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
+| Hakone-Pass | Bei Tageslicht auf die rote Talbrücke. Für den Seeblick bei der ersten Abfahrt links nach Motohakone fahren. Ab etwa 1,5 km nach links zum roten Tor schauen. |
+
+**LEON GT** · Halte beim Beschleunigen ab etwa 15 km/h zusätzlich **⇧ Umschalt** oder die untere Gamepad-Taste **A / Kreuz** gedrückt. Die Anzeige nennt die verbleibende Zeit. Eine volle Ladung reicht für vier Sekunden. Nach 1,5 Sekunden Pause lädt sich der Boost in acht Sekunden vollständig auf. Lass die Taste nach dem Leeren einmal los. Bremst du, endet der Schub sofort. Bei schweren Schäden bleibt der Boost gesperrt.
+
+**Kamerafahrt im Hauptmenü** · Nach 15 Sekunden ohne Eingabe verschwindet das Menü und die Kamera umkreist dein Auto. Mausbewegung, Klick, Tastendruck oder Gamepad-Eingabe holen das Menü zurück. Die Ansicht ist auf das Spiel beschränkt.
+
+**Fahrt starten** · Der kurze Schwenk zum Fahrtbeginn führt zur gewählten Perspektive. Return, Lenken, Bremsen oder Boost überspringen ihn. Neustarts und WLAN-Fahrten beginnen direkt.
+
+## Losfahren in YORU 1.7
 
 1. Wähle im Hauptmenü einen Sportwagen. Mit **C** wechselst du zwischen den drei Perspektiven. Der petrolblaue **RAIJIN R6** hat zwei Rundinstrumente, der kirschrote **AKARI S** einen zentralen Drehzahlmesser und der kupferfarbene **KAI V10** ein breites Schaltband. Im **LEON GT** bleiben die analogen Instrumente und das Lenkrad auf der rechten Seite erhalten.
 2. **Ziehe mit gedrückter Maustaste** zum Umsehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
-3. **Wechsle früh auf die linke Spur.** Ab 0,86 km öffnet sich links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,01 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Die Abzweigung wiederholt sich alle 2,592 km. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
+3. **Wechsle früh auf die linke Spur.** Auf Tokyo Bay öffnet sich ab 0,86 km links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,01 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Der Abstand bis zur nächsten Ausfahrt variiert. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
 4. **B** schaltet die Musik im Menü und während der Fahrt aus und wieder ein. Wenn du B selbst belegt hast, nimm **⌥ + B**. Das Menü spielt „Nachtlinie“ leiser. Beim Losfahren läuft der Titel weiter und blendet auf die unter **Einstellungen → Klang → Musik · Nachtlinie** gewählte Lautstärke auf. Auf dem Gamepad pausiert die B-Taste das Spiel.
 5. Im RAIJIN R6, AKARI S und KAI V10 zeigt das Mitteldisplay die Straße, deine Position und den nächsten Abzweig. Schau mit der Maus zur Mittelkonsole, um die Karte aus der Nähe zu sehen.
 
@@ -40,13 +56,14 @@ Die Stadt, die Strecke und die Fahrzeuge sind fiktiv. Die verwendeten Oberfläch
 
 ## Die erste Fahrt
 
-Wähle einen Sportwagen, den Verkehr, die Tageszeit und das Wetter. **Fahrt starten** oder **Enter** setzt dich mit etwa 74 km/h auf die Autobahn. Halte **W** zum Beschleunigen. Für den Einstieg empfehlen sich normaler Verkehr und die Standardlenkung.
+Wähle eine Strecke, einen Sportwagen, den Verkehr, die Tageszeit und das Wetter. **Fahrt starten** oder **Enter** setzt dich mit etwa 74 km/h auf die Autobahn. Halte **W** zum Beschleunigen. Für den Einstieg empfehlen sich normaler Verkehr und die Standardlenkung.
 
 Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr eine halbe Sekunde auf **A** oder **D**. Lass die Taste kurz vor der Spurmitte los. Mit **Esc** kannst du anhalten und die Einstellungen ändern. Ein Klick auf die Pfeile, die Pfeiltasten oder ein Zug am Regler ändern die Werte. Mit **Tab** wechselst du zwischen den Einstellungsseiten.
 
 | Aktion | Tastatur | Gamepad |
 |---|---|---|
 | Gas | W oder ↑ | RT / R2 |
+| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben A / Kreuz halten |
 | Bremse | S, ↓ oder Leertaste | LT / L2 |
 | Lenken | A und D oder ← und → | Linker Stick |
 | Kamera wechseln | C | Y / Dreieck |
@@ -99,7 +116,7 @@ Für ein flüssiges Bild auf einem 4K-Monitor starte mit **Hoch**, **Automatisch
 ## Zu zweit im WLAN
 
 1. Öffnet auf beiden Macs dieselbe Version im selben vertrauenswürdigen WLAN und wählt jeweils ein Auto. Beide öffnen **Zu zweit im WLAN**.
-2. Mac 1 wählt **Raum erstellen**. Er legt Verkehr, Tageszeit und Wetter fest.
+2. Mac 1 wählt **Raum erstellen**. Er legt Strecke, Verkehr, Tageszeit und Wetter fest.
 3. Auf Mac 2 tippt ihr den angezeigten sechsstelligen Raumcode direkt ein und bestätigt mit **Beitreten** oder Enter. Mit der Löschtaste könnt ihr Ziffern korrigieren.
 4. Mac 1 bestätigt mit **Zusammen starten**. Ihr startet nebeneinander und seht dieselben Verkehrsteilnehmer. Wenn ihr dasselbe Auto gewählt habt, erscheint der andere Wagen blau.
 5. Haltet höchstens 300 Meter Abstand. Oben rechts seht ihr den Abstand und die Punkte des anderen Fahrers. Ein schwerer Unfall oder ein größerer Abstand beendet die gemeinsame Fahrt. **Esc** pausiert für beide, **R** startet für beide neu. „Hauptmenü“ trennt die Verbindung.
@@ -114,7 +131,7 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Die Karosserie behält Schäden an mehreren Stellen. Bei starken Treffern können Blechteile einknicken, Scheinwerfer ausfallen und Risse in der Frontscheibe entstehen. Die Verformungen sind ein vereinfachtes Modell. Drücke nach einem Unfall **C** zum Betrachten aus den verschiedenen Kameras oder **R** für eine neue Fahrt mit repariertem Auto.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.5, 1.4, 1.3, 1.2, 1.1 oder 1.0. Version 1.6 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.6, 1.5, 1.3, 1.2, 1.1 oder 1.0. Version 1.7 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 
 ## Updates
 
