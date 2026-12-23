@@ -1,40 +1,42 @@
 <div align="center">
 
-# YORU  ·  Tokyo Expressway
+# YORU · Tokyo Expressway
 
-**Eine Stadtautobahn bei Nacht. Vier Spuren. Die nächste Lücke zählt.**
+**Vier Spuren durch Tokio. Vom ersten Licht am Hafen bis zum letzten Zug über der Stadtautobahn.**
 
-[**↓ YORU 1.1 für macOS herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.1/YORU-1.1-macOS-Universal.zip)  ·  [Spielanleitung](Anleitung.md)  ·  [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
+[**YORU 1.5 für Mac herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.5/YORU-1.5-macOS-Universal.zip) · [Spielanleitung](Anleitung.md) · [LEON GT in 3D](https://leontofficial.github.io/yoru/) · [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
 
-**Download 1,57 MB** · App entpackt **2,85 MB** · [Spiellizenz](LICENSE.md)
+31,3 MB · macOS 14+ · Apple Silicon und Intel · Metal · [Kostenlose Spiellizenz](LICENSE.md)
 
-macOS 14+  ·  Apple Silicon & Intel  ·  Metal  ·  Solo oder zu zweit im WLAN
-
-![Nachtfahrt im Regen mit dem RAIJIN R6 und spiegelndem Asphalt](docs/images/race.png)
+![Der LEON GT auf der Hafenbrücke in der Abendsonne](docs/images/v15/Hafen.jpg)
 
 </div>
 
-Fahre auf einer endlosen, von Tokio inspirierten Autobahn durch dichten Verkehr. Suche Lücken, überhole knapp und verbinde mehrere Manöver zu einer Kombo. Du bestimmst das Tempo und fährst ohne Zeitlimit.
+Suche eine Lücke, ziehe sauber vorbei und verbinde mehrere Überholmanöver zu einer Kombo. Fahre ohne Zeitlimit allein oder mit einer zweiten Person im privaten WLAN.
 
-## Losfahren
+## Neu in 1.5
 
-1. Lade das [Mac-Paket](https://github.com/LeonTOfficial/yoru/releases/download/v1.1/YORU-1.1-macOS-Universal.zip) herunter und entpacke es. Die automatisch von GitHub erzeugten Archive „Source code“ enthalten nur die Dokumentation und Bilder.
-2. Ziehe **YORU.app** in den Ordner **Programme**. Die App ist lokal signiert und nicht von Apple notarisiert. macOS kann den ersten Start blockieren.
-3. Wähle einen der drei Sportwagen, den Verkehr und das Wetter. Drücke **Enter**, um zu starten.
+Der silberblaue **LEON GT** ist der vierte Sportwagen in YORU. Mit **C** setzt du dich rechts ans Lenkrad. Im Regen ziehen die Tropfen über die Scheibe, während die Wischer dem Schauer folgen. Bei einem leichten Kontakt blinkt eine Warnleuchte im Cockpit.
 
-> Für die erste Nachtfahrt empfehlen wir normalen Verkehr und Regen. Wechsle mit **C** ins Cockpit. Die Wischer passen ihr Tempo automatisch an.
+![Beleuchtete Instrumente und Regen in den Spiegeln des LEON GT](docs/images/v15/Cockpit.jpg)
 
-![3D-Cockpit mit digitalem Tacho, Scheibenwischern und Innenspiegel](docs/images/cab.png)
+Acht Pkw-Typen und vier Lkw teilen sich die Straße. Ab der Verkehrsstufe **Normal** können sich Rückstaus bilden. Auf **Locker** bleibt der Verkehr im Fluss. Für einen freien Blick auf die Straße kannst du mit **I** die Fahranzeigen ausblenden.
 
-## Auf der Strecke
-
-| Fahrzeugwahl | Über die Hafenbrücke |
+| Nachtschicht am Hafen | Zwischen Lkw |
 |:---:|:---:|
-| ![Menü mit Fahrzeugwahl und Wetter](docs/images/menu.png) | ![Fahrt über die Brücke bei Nacht](docs/images/bridge.png) |
-| **Bei Tageslicht** | **Im Tunnel** |
-| ![Dichter Verkehr bei Tag](docs/images/fastday.png) | ![Tunnelfahrt in der Außenansicht](docs/images/tunnel.png) |
+| ![Verschiedene Pkw im Licht der Scheinwerfer](docs/images/v15/Verkehr.jpg) | ![Vier Lkw mit verschiedenen Aufbauten](docs/images/v15/LKW.jpg) |
+| **Hochbahn bei Sonnenuntergang** | **Hafenbrücke im Regen** |
+| ![Die Hochbahn kreuzt die Autobahn](docs/images/v15/Stadt.jpg) | ![Regen auf der Brücke](docs/images/v15/Regen.jpg) |
 
-Die Bilder stammen direkt aus der Spielgrafik von YORU 1.1.
+Alle Bilder zeigen Szenen aus der Grafikengine von YORU 1.5.
+
+## Installation und Updates
+
+1. Lade das [Mac-Paket](https://github.com/LeonTOfficial/yoru/releases/download/v1.5/YORU-1.5-macOS-Universal.zip) herunter und entpacke es.
+2. Beende eine laufende ältere Version und ziehe **YORU.app** in den Ordner **Programme**. Die App ist lokal signiert und ohne Apple-Notarisierung. macOS kann den Start blockieren.
+3. Wähle einen der vier Sportwagen, Wetter und Verkehr. Mit **Enter** beginnt die Fahrt.
+
+Installiere Version 1.5 einmal von Hand. Danach findest du im Hauptmenü **YORU → Nach Updates suchen …**. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche ist freiwillig. Du bestätigst jede Installation selbst.
 
 ## Steuerung
 
@@ -50,6 +52,8 @@ Die Bilder stammen direkt aus der Spielgrafik von YORU 1.1.
 | **Esc / R** | Pause und Neustart |
 
 Unter **Einstellungen → Fahrgefühl** kannst du Lenkstärke, Rückstellung und Bremskraft anpassen. Unter **Bild & Wetter** findest du die 4K-Option und die dynamische Auflösung. Weitere Eingabemöglichkeiten stehen in der [Anleitung](Anleitung.md).
+
+Mit dem linken Stick lenkst du, mit RT gibst du Gas und mit LT bremst du. Die Lenkkurve kannst du unter **Einstellungen → Fahrgefühl** anpassen.
 
 ## Zu zweit im WLAN
 

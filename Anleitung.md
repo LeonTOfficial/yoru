@@ -1,6 +1,32 @@
-# YORU 1.1 • Tokyo Expressway
+# YORU 1.5 • Tokyo Expressway
 
-Entpacke das Mac-Paket und öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.1**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.5**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+
+## Neu in Version 1.5
+
+Am Hafen fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer-Lkw, Verteiler und Pritsche am Aufbau und an den Achsen. Ab der Verkehrsstufe **Normal** können sich langsam wandernde Rückstaus bilden. Bei **Dicht** und **Extrem** bremsen die vorderen Fahrzeuge dabei bis auf Schritttempo. Die rechte Spur läuft meistens weiter. Auf **Locker** ist diese Funktion aus.
+
+Die Intensität von **Regen** und **Starkregen** ändert sich während der Fahrt. Automatische Wischer, Regengeräusche, Sprühwasser und die Spiegelungen auf der Straße reagieren darauf. Der Asphalt bleibt nach einem Schauer noch nass. **Trocken** und **Nass** bleiben frei von Niederschlag.
+
+Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Verwende den linken Stick oder das Steuerkreuz. Mit RT gibst du Gas, mit LT bremst du.
+
+## Erste Runde im LEON GT
+
+Beim ersten Start ist der silberblaue **LEON GT** ausgewählt. Im Hauptmenü findest du ihn unter **Sportwagen**. Mit **C** wechselst du zwischen Verfolger, Motorhaube und Cockpit. Alle vier Autos behalten ihre eigenen Karosserien, Räder und Heckleuchten.
+
+- **Verfolger** zeigt die vier runden Bremsleuchten, den Heckflügel und den einzelnen Auspuff links. Beim Hochschalten oder schnellen Gaswegnehmen unter hoher Last kann für einen Augenblick eine Flamme am Endrohr aufleuchten. Am Endrohr pulsieren die Abgase, besonders sichtbar im Stand und bei kaltem Motor. Bei Nässe spritzen einzelne Tropfen hinter den Reifen auf.
+- **Motorhaube** gibt einen freien Blick über die breite blaue Lackierung. Mit **L** schaltest du das Licht und mit **F** das Fernlicht. Achte auf die Reflexe an vorausfahrenden Autos. Nachts zeichnet leichter Dunst die beiden Lichtkegel nach. Bei Regen und mit Fernlicht tritt der Effekt stärker hervor.
+- **Cockpit** setzt dich im GT rechts ans Lenkrad. Die großen Rundinstrumente zeigen Geschwindigkeit und Drehzahl. Links sitzen Kühlwassertemperatur und Tankstand, rechts der Öldruck. In der Mittelkonsole siehst du den Drehmomentanteil der Vorderachse, die Öltemperatur und den Ladedruck. Die Werte folgen der simulierten Fahrt. Auf dem Display laufen Fahrzeit und Motorauslastung mit. Die anderen drei Autos verwenden weiterhin das digitale Cockpit.
+
+Das Y am Kühlergrill, am Heck und auf der Lenkradnabe gehört zum GT. Der Innenspiegel und der rechte Außenspiegel zeigen jeweils einen eigenen Blick nach hinten. Bei höherem Tempo zieht der Fahrtwind die Tropfen auf der Windschutzscheibe nach oben. Nach einem leichten Kontakt blinkt das gelbe Warndreieck 3,6 Sekunden lang. Die Fahrt läuft weiter. Bei schweren Unfällen endet sie wie bisher.
+
+Im Stadtabschnitt kannst du bei Nacht durch beleuchtete Fenster in Büros sehen. Tagsüber sind die unterschiedlichen Fassaden, Balkone und Dachaufbauten gut zu erkennen.
+
+Wähle im Hauptmenü **Abendsonne** und **Nass** für eine tiefe Sonne auf spiegelndem Asphalt oder **Nacht** und **Regen** für eine Fahrt unter Straßenlaternen. **I** blendet während der Fahrt Punkte, Streckenanzeige und Zusatzinstrumente aus. Die Anzeigen im Auto und der Rückspiegel bleiben sichtbar. Ein weiterer Druck auf **I** blendet die Fahranzeigen wieder ein.
+
+Im Menü **Einstellungen → Bild & Wetter** findest du die Option **Fahranzeigen** auch dann, wenn du **I** bereits anders belegt hast. **FPS und Auflösung** lässt sich separat schalten. **Bildschärfe** betont feine Kontraste auf der Straße und an Fahrzeugen. Die Voreinstellung liegt bei 61 %. **Bewegungsunschärfe** ist für die Außenkameras standardmäßig auf 0 % gestellt. Ein bereits gespeicherter Wert aus 1.2 bleibt erhalten. Wenn das Bild bei Tempo weich erscheint, prüfe zuerst diesen Regler. Die Instrumente im Cockpit und die Fahranzeigen bleiben von beiden Reglern unberührt.
+
+Die Stadt, die Strecke und die Fahrzeuge sind fiktiv. Die verwendeten Oberflächenscans und HDR-Panoramen sind in [Materialien.md](Materialien.md) aufgeführt.
 
 ## Die erste Fahrt
 
@@ -52,7 +78,11 @@ Beim ersten Start wird ein externer Bildschirm bevorzugt. Mit **M** verschiebst 
 
 Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra oder 4K UHD. Das entspricht maximal 1100, 1440, 1920, 2560 oder 3840 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
 
-Beim ersten Start auf einem großen externen Display mit Apple Silicon kann 4K mit dynamischer Auflösung aktiv sein. Die dynamische Auflösung senkt bei hoher GPU-Last die interne Bildgröße. Wenn du 4K UHD im Menü auswählst, wird sie zunächst ausgeschaltet. Du kannst sie jederzeit wieder aktivieren. **FPS und Auflösung** zeigt die aktuelle Bildrate, die GPU-Zeit und die tatsächlich gerenderte Auflösung.
+Beim ersten Start auf einem großen externen Display mit Apple Silicon kann 4K mit dynamischer Auflösung aktiv sein. Die dynamische Auflösung passt die interne Bildgröße an die GPU-Last an. Bei hoher Ausgabeauflösung beginnt sie mit einer kleineren Bildgröße. Wenn du 4K UHD im Menü auswählst, wird die dynamische Auflösung zunächst ausgeschaltet. Bei hoher GPU-Last kann die Automatik im 4K-Modus auch die Ausgabe auf 3200 oder 2880 Pixel Breite anpassen. Bei anhaltend niedriger Last erhöht sie die Ausgabe wieder. Menü und Punkteanzeige bleiben in Bildschirmauflösung. Bei fester 4K-Qualität und aktivem MetalFX kann das Spiel auf großen Retina-Flächen bis zu 5120 × 2880 Pixel ausgeben. Die intern berechnete Szene erreicht dann maximal 3840 × 2160 Pixel. Die höchste Ausgabe kann die Bildrate deutlich senken. **FPS und Auflösung** zeigt die aktuelle Bildrate, die GPU-Zeit und die tatsächlich gerenderte Auflösung.
+
+Bei **Kantenglättung → Automatisch** nutzt YORU ab der Stufe Hoch auf unterstützten Macs die zeitliche Kantenglättung von MetalFX. Sie kombiniert mehrere Bilder und kann das Ergebnis auf bis zu doppelte Bildbreite und -höhe hochrechnen. Im Bildmenü siehst du die interne Auflösung und die Ausgabe des aktiven Verfahrens. Für kleinere Grafikstufen und auf Geräten ohne zeitliches MetalFX verwendet die Automatik FXAA. FXAA glättet jedes Bild einzeln. Beide Verfahren lassen sich auch gezielt wählen. Falls MetalFX nicht verfügbar ist, übernimmt FXAA.
+
+Für ein flüssiges Bild auf einem 4K-Monitor starte mit **Hoch**, **Automatisch** und **Dynamische Auflösung ein**. Für maximale Details bei ausreichender Leistung wähle **4K UHD** und **Dynamische Auflösung aus**. In der Cockpitansicht werden auf unterstützten Apple-Chips ab der Stufe Hoch bei aktivem MetalFX die Kanten der Instrumente und Wischer zusätzlich mit MSAA geglättet.
 
 ## Zu zweit im WLAN
 
@@ -72,4 +102,12 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Die Karosserie behält Schäden an mehreren Stellen. Bei starken Treffern können Blechteile einknicken, Scheinwerfer ausfallen und Risse in der Frontscheibe entstehen. Die Verformungen sind ein vereinfachtes Modell. Drücke nach einem Unfall **C** zum Betrachten aus den verschiedenen Kameras oder **R** für eine neue Fahrt mit repariertem Auto.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.0. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.4, 1.3, 1.2, 1.1 oder 1.0. Version 1.5 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+
+## Updates
+
+Version 1.5 ist die erste öffentliche Ausgabe mit eingerichtetem Sparkle-Kanal. Lade sie einmal von Hand über [GitHub](https://github.com/LeonTOfficial/yoru/releases/tag/v1.5) herunter und ersetze die ältere App nach dem Beenden. Eine lokale Demo bleibt separat. Für beide Macs im WLAN empfiehlt sich dieselbe Version.
+
+Im Hauptmenü kannst du unter **YORU → Nach Updates suchen …** nach einer neuen Version suchen. Automatische Prüfungen sind zunächst aus und lassen sich im selben Menü einschalten. Die Suche ruft eine signierte Versionsliste von GitHub ab. Eine Installation erfordert deine Bestätigung. YORU verwendet Sparkle 2.11.0. Die Spiel-App ist lokal signiert und ohne Apple-Notarisierung. macOS kann den Start blockieren.
+
+Die Lizenz für Sparkle liegt im App-Paket unter `Contents/Resources/Sparkle-LICENSE.txt`.
