@@ -5,6 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>YORU</title>
         <sparkle:bundleIdentifier>local.yoru.tokyo-expressway</sparkle:bundleIdentifier>
         <item>
+            <title>1.8</title>
+            <pubDate>Thu, 24 Dec 2026 11:19:00 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Entdecke das Kurobe-Tal mit seiner roten Bahnbrücke, der Ausfahrt nach Unazuki und der Staumauer. Zwischen Wald und Fels fällt das Licht durch den Talnebel. Böen bewegen die Baumkronen, den Regen und die Wasseroberfläche. Deine bisherige Streckenwahl bleibt erhalten.</description>
+            <enclosure url="https://github.com/LeonTOfficial/yoru/releases/download/v1.8/YORU-1.8-macOS-Universal.zip" type="application/octet-stream" sparkle:edSignature="3ypy2wRW7+uj+pn/llhR2pDt8fU/P+rtzOwJPjJCqGi+R9kd3XmTgeJ3HVB2FfA0a3GxDaX+BfoBauqeJipMBA==" length="52560976"></enclosure>
+        </item>
+        <item>
             <title>1.7</title>
             <pubDate>Wed, 23 Dec 2026 16:48:03 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -32,6 +41,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CQYNhjTMN7vHBCiCWVJl0T4h13v6Eml4k8c6giaA0x+CVGAhEDZQXg8kxNQysI8AeqZOhTLxW6ABoX8g4BACDg==
-length: 2804
+edSignature: zJQRcfI6Cm+T6l/WMVP2EmPZzTrclqNa0sLzFFWzLV4u8xBXyaVuqkIaKduQjhInfstKaCgfh/GI/333rwQ4Dg==
+length: 3734
 -->
