@@ -1,4 +1,6 @@
-# Materialien und Umgebungslicht in YORU 1.7
+# Materialien und Umgebungslicht in YORU 1.8
+
+Das Kurobe-Tal ist eine frei entworfene Alpenstrecke mit japanischer Beschilderung. Das Bergpanorama beruht auf einer Aufnahme am Lago d’Isola. Die Strecke ist keine geografisch genaue Abbildung des Kurobe-Tals. Die Waldhänge, Felsgalerie, Bogenstaumauer und Eisenbahn sind eigene 3D-Geometrie. Die Baumkronen wurden aus prozedural erzeugten Ästen und Blättern berechnet. Die Wasseroberfläche spiegelt die Umgebung aus einer zweiten Kameraperspektive.
 
 Die Sagami-Küste und der Hakone-Pass sind frei gestaltete, von Japan inspirierte Strecken. Gelände, Boote, Windturbinen, Leuchtturm, Seetor, Zedern, Brücken und Holzhäuser entstehen im Spiel aus eigener Geometrie. Metal berechnet Wellen, Licht, Gipfel und die umliegenden Bergketten.
 
@@ -12,6 +14,10 @@ Alle folgenden Texturen und Panoramen von [Poly Haven](https://polyhaven.com/) l
 
 | Quelle | Verwendung im Spiel |
 | --- | --- |
+| [Lago d’Isola](https://polyhaven.com/a/lago_disola) | Fernes Bergpanorama, aus dem HDR-Bild aufbereitet |
+| [Rock Face 03](https://polyhaven.com/a/rock_face_03) | Gestein und Oberflächennormalen der Felswände |
+| [Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock) | Vegetation zwischen den Felsen |
+| [Forest Floor](https://polyhaven.com/a/forest_floor) | Waldboden unter den Baumgruppen |
 | [Asphalt 02](https://polyhaven.com/a/asphalt_02) | Fahrbahnfarbe, Oberflächenstruktur und Rauheit |
 | [Concrete](https://polyhaven.com/a/concrete) | Betonfarbe und kleine Unebenheiten an Bauwerken |
 | [Leather White](https://polyhaven.com/a/leather_white) | Narbung der Lederflächen im Cockpit |

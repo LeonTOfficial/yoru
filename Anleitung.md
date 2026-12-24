@@ -1,13 +1,26 @@
-# YORU 1.7 • Nachtfahrten in Japan
+# YORU 1.8 • Durch das Kurobe-Tal
 
-Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.7**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.8**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
 
-## Neu in 1.7
+## Deine erste Fahrt im Kurobe-Tal
 
-**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Der linke und rechte Pfeil wechselt zwischen drei fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
+Beim ersten Start ohne gespeicherte Einstellungen steht der LEON GT im Kurobe-Tal bereit. Nach einem Update kannst du das Tal unter **Strecke** auswählen. Wähle **Fahrt starten** und gib mit **W** Gas. Mit **C** wechselst du zwischen Außenperspektive, Motorhaube und Cockpit. Am Abend fällt warmes Licht durch die Schlucht. Bei Tageslicht siehst du die Schneefelder am besten.
+
+- **0,62 km** · Eine rote Bahnbrücke überspannt den Fluss. Wenn der Zug auf der Brücke ist, kannst du ihm mit der Maus folgen.
+- **0,86 bis 1,01 km** · Ordne dich ganz links ein, um nach Unazuki abzubiegen. Auf der Hauptstrecke geht es durch den Felstunnel. Bei etwa 2,4 km treffen sich die Wege wieder.
+- **2,52 km** · Hinter der offenen Felsgalerie liegt links die Staumauer. Halte ab etwa 2,74 km **Q** gedrückt oder ziehe den Blick mit der Maus nach links. Beide Überläufe sind in Betrieb.
+
+Wechsle für eine zweite Fahrt zur Abendsonne oder zu starkem Regen. Unter den Bäumen wandert das Licht über die Fahrbahn. Am Fluss hängt Nebel über dem Wasser. Unter dem Dach der Galerie setzt der Regen aus, der Asphalt bleibt nass.
+
+Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boosts ruhig. Beim Umschauen ändert sich dein Blickwinkel. Felsen am Straßenrand und die bewaldeten Hänge ziehen mit unterschiedlicher Geschwindigkeit vorbei.
+
+## Strecken
+
+**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen vier fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
 
 | Strecke | Vorschlag für die erste Fahrt |
 |---|---|
+| Kurobe-Tal | Bei Tag unter dem Bahnviadukt hindurchfahren. Nach dem Tunnel links zur Staumauer schauen. |
 | Tokyo Bay | Bei Nacht und Regen über die Hafenbrücke. Links nach Shibaura abfahren, um durch die beleuchteten Einkaufsstraßen zu fahren. |
 | Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
 | Hakone-Pass | Bei Tageslicht auf die rote Talbrücke. Für den Seeblick bei der ersten Abfahrt links nach Motohakone fahren. Ab etwa 1,5 km nach links zum roten Tor schauen. |
@@ -18,7 +31,7 @@
 
 **Fahrt starten** · Der kurze Schwenk zum Fahrtbeginn führt zur gewählten Perspektive. Return, Lenken, Bremsen oder Boost überspringen ihn. Neustarts und WLAN-Fahrten beginnen direkt.
 
-## Losfahren in YORU 1.7
+## Losfahren in YORU 1.8
 
 1. Wähle im Hauptmenü einen Sportwagen. Mit **C** wechselst du zwischen den drei Perspektiven. Der petrolblaue **RAIJIN R6** hat zwei Rundinstrumente, der kirschrote **AKARI S** einen zentralen Drehzahlmesser und der kupferfarbene **KAI V10** ein breites Schaltband. Im **LEON GT** bleiben die analogen Instrumente und das Lenkrad auf der rechten Seite erhalten.
 2. **Ziehe mit gedrückter Maustaste** zum Umsehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
@@ -131,7 +144,7 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Die Karosserie behält Schäden an mehreren Stellen. Bei starken Treffern können Blechteile einknicken, Scheinwerfer ausfallen und Risse in der Frontscheibe entstehen. Die Verformungen sind ein vereinfachtes Modell. Drücke nach einem Unfall **C** zum Betrachten aus den verschiedenen Kameras oder **R** für eine neue Fahrt mit repariertem Auto.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.6, 1.5, 1.3, 1.2, 1.1 oder 1.0. Version 1.7 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.7, 1.6, 1.5, 1.3, 1.2, 1.1 oder 1.0. Version 1.8 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 
 ## Updates
 
