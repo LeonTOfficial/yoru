@@ -1,13 +1,13 @@
-# YORU 1.8 • Durch das Kurobe-Tal
+# YORU 1.8.1 • Durch das Kurobe-Tal
 
-Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.8**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.8.1**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
 
 ## Deine erste Fahrt im Kurobe-Tal
 
 Beim ersten Start ohne gespeicherte Einstellungen steht der LEON GT im Kurobe-Tal bereit. Nach einem Update kannst du das Tal unter **Strecke** auswählen. Wähle **Fahrt starten** und gib mit **W** Gas. Mit **C** wechselst du zwischen Außenperspektive, Motorhaube und Cockpit. Am Abend fällt warmes Licht durch die Schlucht. Bei Tageslicht siehst du die Schneefelder am besten.
 
 - **0,62 km** · Eine rote Bahnbrücke überspannt den Fluss. Wenn der Zug auf der Brücke ist, kannst du ihm mit der Maus folgen.
-- **0,86 bis 1,01 km** · Ordne dich ganz links ein, um nach Unazuki abzubiegen. Auf der Hauptstrecke geht es durch den Felstunnel. Bei etwa 2,4 km treffen sich die Wege wieder.
+- **0,79 bis 1,08 km** · Ordne dich ganz links ein, um nach Unazuki abzubiegen. Auf der Hauptstrecke geht es durch den Felstunnel. Bei etwa 2,4 km treffen sich die Wege wieder.
 - **2,52 km** · Hinter der offenen Felsgalerie liegt links die Staumauer. Halte ab etwa 2,74 km **Q** gedrückt oder ziehe den Blick mit der Maus nach links. Beide Überläufe sind in Betrieb.
 
 Wechsle für eine zweite Fahrt zur Abendsonne oder zu starkem Regen. Unter den Bäumen wandert das Licht über die Fahrbahn. Am Fluss hängt Nebel über dem Wasser. Unter dem Dach der Galerie setzt der Regen aus, der Asphalt bleibt nass.
@@ -25,17 +25,17 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 | Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
 | Hakone-Pass | Bei Tageslicht auf die rote Talbrücke. Für den Seeblick bei der ersten Abfahrt links nach Motohakone fahren. Ab etwa 1,5 km nach links zum roten Tor schauen. |
 
-**LEON GT** · Halte beim Beschleunigen ab etwa 15 km/h zusätzlich **⇧ Umschalt** oder die untere Gamepad-Taste **A / Kreuz** gedrückt. Die Anzeige nennt die verbleibende Zeit. Eine volle Ladung reicht für vier Sekunden. Nach 1,5 Sekunden Pause lädt sich der Boost in acht Sekunden vollständig auf. Lass die Taste nach dem Leeren einmal los. Bremst du, endet der Schub sofort. Bei schweren Schäden bleibt der Boost gesperrt.
+**LEON GT** · Halte beim Beschleunigen ab etwa 15 km/h zusätzlich **⇧ Umschalt** oder den linken Stick **L3** gedrückt. Die Anzeige nennt die verbleibende Zeit. Eine volle Ladung reicht für acht Sekunden. Nach 1,5 Sekunden Pause lädt sich der Boost in acht Sekunden vollständig auf. Lass die Taste nach dem Leeren einmal los. Bremst du, endet der Schub sofort. Bei schweren Schäden bleibt der Boost gesperrt.
 
 **Kamerafahrt im Hauptmenü** · Nach 15 Sekunden ohne Eingabe verschwindet das Menü und die Kamera umkreist dein Auto. Mausbewegung, Klick, Tastendruck oder Gamepad-Eingabe holen das Menü zurück. Die Ansicht ist auf das Spiel beschränkt.
 
-**Fahrt starten** · Der kurze Schwenk zum Fahrtbeginn führt zur gewählten Perspektive. Return, Lenken, Bremsen oder Boost überspringen ihn. Neustarts und WLAN-Fahrten beginnen direkt.
+**Fahrt starten** · Der kurze Schwenk zum Fahrtbeginn führt zur gewählten Perspektive. Return, Lenken, Umsehen, Bremsen oder Boost überspringen ihn. Neustarts und WLAN-Fahrten beginnen direkt.
 
-## Losfahren in YORU 1.8
+## Losfahren in YORU 1.8.1
 
 1. Wähle im Hauptmenü einen Sportwagen. Mit **C** wechselst du zwischen den drei Perspektiven. Der petrolblaue **RAIJIN R6** hat zwei Rundinstrumente, der kirschrote **AKARI S** einen zentralen Drehzahlmesser und der kupferfarbene **KAI V10** ein breites Schaltband. Im **LEON GT** bleiben die analogen Instrumente und das Lenkrad auf der rechten Seite erhalten.
-2. **Ziehe mit gedrückter Maustaste** zum Umsehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
-3. **Wechsle früh auf die linke Spur.** Auf Tokyo Bay öffnet sich ab 0,86 km links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,01 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Der Abstand bis zur nächsten Ausfahrt variiert. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
+2. **Bewege den rechten Stick oder ziehe mit gedrückter Maustaste**, um dich umzusehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
+3. **Wechsle früh auf die linke Spur.** Auf Tokyo Bay öffnet sich ab 0,79 km links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,08 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Der Abstand bis zur nächsten Ausfahrt variiert. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
 4. **B** schaltet die Musik im Menü und während der Fahrt aus und wieder ein. Wenn du B selbst belegt hast, nimm **⌥ + B**. Das Menü spielt „Nachtlinie“ leiser. Beim Losfahren läuft der Titel weiter und blendet auf die unter **Einstellungen → Klang → Musik · Nachtlinie** gewählte Lautstärke auf. Auf dem Gamepad pausiert die B-Taste das Spiel.
 5. Im RAIJIN R6, AKARI S und KAI V10 zeigt das Mitteldisplay die Straße, deine Position und den nächsten Abzweig. Schau mit der Maus zur Mittelkonsole, um die Karte aus der Nähe zu sehen.
 
@@ -48,6 +48,8 @@ Am Hafen fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer
 Die Intensität von **Regen** und **Starkregen** ändert sich während der Fahrt. Automatische Wischer, Regengeräusche, Sprühwasser und die Spiegelungen auf der Straße reagieren darauf. Der Asphalt bleibt nach einem Schauer noch nass. **Trocken** und **Nass** bleiben frei von Niederschlag.
 
 Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Verwende den linken Stick oder das Steuerkreuz. Mit RT gibst du Gas, mit LT bremst du.
+
+Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Bei Controllern ohne L3 nutzt der LEON GT ersatzweise R3, sofern vorhanden.
 
 ## Erste Runde im LEON GT
 
@@ -76,11 +78,12 @@ Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr ein
 | Aktion | Tastatur | Gamepad |
 |---|---|---|
 | Gas | W oder ↑ | RT / R2 |
-| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben A / Kreuz halten |
-| Bremse | S, ↓ oder Leertaste | LT / L2 |
+| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben L3 halten |
+| Bremse | S oder ↓ | LT / L2 |
+| Handbremse | Leertaste halten | A / Kreuz halten |
 | Lenken | A und D oder ← und → | Linker Stick |
 | Kamera wechseln | C | Y / Dreieck |
-| Umsehen | Ziehen oder Q und E | Über die Maus |
+| Umsehen | Ziehen oder Q und E | Rechter Stick |
 | Musik im Menü und während der Fahrt | B oder bei eigener B-Belegung ⌥ + B | Über das Klangmenü |
 | Neustart | R | X / Quadrat |
 | Hupe halten | H | LB / L1 |
@@ -111,6 +114,8 @@ Unter **Fahrgefühl** kannst du mit „Sanft“, „Standard“ und „Sport“ 
 Mit **C** wechselst du zwischen Verfolgerkamera, Motorhaube und Cockpit. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
 
 Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
+
+**Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Bei weniger als 40 Metern Abstand kann es blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
 
 Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automatik passt das Wischtempo dem Regen an. Nach dem Ausschalten beenden die Wischer ihren Zyklus. Im Menü **Klang** kannst du Motor, Umgebung, Verkehr, Musik und Hupe einzeln mischen.
 
