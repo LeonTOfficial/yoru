@@ -5,6 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>YORU</title>
         <sparkle:bundleIdentifier>local.yoru.tokyo-expressway</sparkle:bundleIdentifier>
         <item>
+            <title>1.8.1</title>
+            <pubDate>Sat, 26 Dec 2026 14:58:33 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Mit H oder LB machst du auf dich aufmerksam. Das Auto vor dir kann blinken und Platz machen oder bei freier Strecke beschleunigen. Mit dem rechten Stick schaust du dich um, mit A oder der Leertaste bremst du kräftig. Der LEON GT hat acht Sekunden Boost auf Umschalt oder L3. Die linke Ausfahrt öffnet früher. Neue Wellen, sanfter Nachtnebel und Fernlicht beleben die Strecke.</description>
+            <enclosure url="https://github.com/LeonTOfficial/yoru/releases/download/v1.8.1/YORU-1.8.1-macOS-Universal.zip" type="application/octet-stream" sparkle:edSignature="IkuLBlM7/buLSBQNeRfFsZeyyspU9M9hffHSkpZnlyiDBVygBrvMZwGiGxuZnfDaIK0ibfXqdTuJz5TgcF57Cw==" length="52592234"></enclosure>
+        </item>
+        <item>
             <title>1.8</title>
             <pubDate>Thu, 24 Dec 2026 11:19:00 +0100</pubDate>
             <sparkle:version>11</sparkle:version>
@@ -41,6 +50,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zJQRcfI6Cm+T6l/WMVP2EmPZzTrclqNa0sLzFFWzLV4u8xBXyaVuqkIaKduQjhInfstKaCgfh/GI/333rwQ4Dg==
-length: 3734
+edSignature: xa/XBdO7s0k85EBX0t5ToIDu+qnfqvXzdA3MhTGGzUb6JTfhmrezogF+c68B1gr+W1Qb8a0eM3QVZGAA/hs+AA==
+length: 4779
 -->
