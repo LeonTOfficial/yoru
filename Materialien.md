@@ -1,4 +1,4 @@
-# Materialien und Umgebungslicht in YORU 1.8
+# Materialien und Umgebungslicht in YORU 1.9.1
 
 Das Kurobe-Tal ist eine frei entworfene Alpenstrecke mit japanischer Beschilderung. Das Bergpanorama beruht auf einer Aufnahme am Lago d’Isola. Die Strecke ist keine geografisch genaue Abbildung des Kurobe-Tals. Die Waldhänge, Felsgalerie, Bogenstaumauer und Eisenbahn sind eigene 3D-Geometrie. Die Baumkronen wurden aus prozedural erzeugten Ästen und Blättern berechnet. Die Wasseroberfläche spiegelt die Umgebung aus einer zweiten Kameraperspektive.
 
@@ -26,3 +26,5 @@ Alle folgenden Texturen und Panoramen von [Poly Haven](https://polyhaven.com/) l
 | [Modern Buildings Night](https://polyhaven.com/a/modern_buildings_night) | Zusätzliche Spiegelungen entfernter Stadtlichter auf Fahrzeugen |
 
 YORU berechnet die örtlichen Spiegelungen von Straße, Verkehr und Gebäuden während der Fahrt. Für die Texturen und das Umgebungslicht ist keine Internetverbindung erforderlich.
+
+Die Tokyo Expressway ist eine fiktive Strecke aus der lokalen Unreal-Entwicklung von YORU. Ihr Metal-Renderer verwendet die aufbereiteten Asphalt-, Beton-, Leder- und Stadtaufnahmen aus dieser Liste. Die Verkehrsmodelle und der LEON GT wurden aus dem vorhandenen Spielbestand übernommen.

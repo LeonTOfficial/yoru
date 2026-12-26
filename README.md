@@ -4,17 +4,29 @@
 
 **Vier Strecken für deinen Mac. Von den Lichtern Tokios bis ins herbstliche Kurobe-Tal.**
 
-[**YORU 1.8.1 für Mac herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.8.1/YORU-1.8.1-macOS-Universal.zip) · [Spielanleitung](Anleitung.md) · [LEON GT in 3D](https://leontofficial.github.io/yoru/) · [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
+[**YORU 1.9.1 für Apple Silicon herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.9.1/YORU-1.9.1-macOS-Apple-Silicon.zip) · [Intel-Macs · 1.8.1](https://github.com/LeonTOfficial/yoru/releases/tag/v1.8.1) · [Spielanleitung](Anleitung.md) · [LEON GT in 3D](https://leontofficial.github.io/yoru/) · [Alle Versionen](https://github.com/LeonTOfficial/yoru/releases)
 
-52,6 MB · macOS 14+ · Apple Silicon und Intel · Metal · [Kostenlose Spiellizenz](LICENSE.md)
+85,7 MB · macOS 14+ · Apple Silicon · Metal · [Kostenlose Spiellizenz](LICENSE.md)
 
-![Fahrt durch den Herbstwald auf die rote Eisenbahnbrücke im Kurobe-Tal zu](docs/images/v18/Kurobe.jpg)
+![Das Riesenrad von Kasai spiegelt sich auf der nassen Tokyo Expressway](docs/images/v191/Kasai.jpg)
 
 </div>
 
 Suche eine Lücke, ziehe sauber vorbei und verbinde mehrere Überholmanöver zu einer Kombo. Fahre ohne Zeitlimit allein oder mit einer zweiten Person im privaten WLAN.
 
-## Neu in 1.8.1 · Freie Fahrt
+## Neu in 1.9.1 · Tokyo Expressway bei Nacht
+
+Drücke **Enter**, um mit dem LEON GT im Regen loszufahren. Wenn du direkt an der Flusskurve beginnen möchtest, wähle im Hauptmenü **Tokyo Expressway** und drücke einmal **Tab**. Damit wechselst du zwischen 14 Startpunkten für Einzelfahrten.
+
+| Am Fluss bei Kilometer 1,16 | Über die Brücke von Wakasu |
+|:---:|:---:|
+| ![Die Fenster der Hochhäuser spiegeln sich in den Pfützen](docs/images/v191/Sumida.jpg) | ![Die blauen Lichter der Schrägseilbrücke von Wakasu](docs/images/v191/Wakasu.jpg) |
+
+**24 Kilometer mit eigener Streckenführung.** Hinter Shinjuku fährst du am Bahnviadukt von Shinagawa entlang, unter den roten Bögen der Kōnan-Brücke hindurch und durch den Tsukiji-Tunnel. Die Straße führt weiter über den Hafen bis Asakusa. Danach kombiniert YORU die Viertel neu.
+
+**Regen und Reflexionen.** Mit **N** wechselst du das Wetter. Auch wenn der Regen nachlässt, siehst du die Lichter der Stadt noch auf der nassen Straße. Wechsle mit **C** ins Cockpit. Im Stand laufen die Tropfen nach unten, bei Tempo zieht der Fahrtwind sie auf der Frontscheibe nach oben und am Seitenfenster nach hinten.
+
+## Freie Fahrt
 
 Tippe hinter einem Fahrzeug **H** oder **LB / L1** an. Bei einer freien Lücke kann es blinken und die Spur wechseln. Sonst kann es etwas beschleunigen, wenn der Abstand reicht. In der neuen Version öffnet sich die Ausfahrt früher und die Kamera folgt dem Wechsel zur Nebenstraße sanfter.
 
@@ -54,13 +66,7 @@ Wähle **Strecke → Kurobe-Tal**. Gleich hinter der roten Eisenbahnbrücke teil
 |:---:|:---:|
 | ![Seitenansicht des LEON GT im Regen bei Nacht](docs/images/v17/Rundblick.jpg) | ![Aktiver Boost im LEON GT neben dem Leuchtturm](docs/images/v17/Boost.jpg) |
 
-## Tokyo Bay
-
-**Nimm bei Kilometer 0,79 die linke Ausfahrt Shibaura 01.** Folge dem Kai an den Lagerhäusern entlang, fahre unter den Laternen von Shinmachi hindurch und biege hinter den Leuchtreklamen von Ginza zurück auf die Schnellstraße ein. Auf der Hauptstrecke hörst du den Motor im Tunnel nachhallen.
-
-| Ausfahrt am Hafen | Ginza bei Nacht |
-|:---:|:---:|
-| ![Markierte Abzweigung nach Shibaura](docs/images/v16/Shibaura.jpg) | ![Lichtreklamen spiegeln sich auf der nassen Stadtstrecke](docs/images/v16/Ginza.jpg) |
+## Cockpit und Musik
 
 **Nimm Platz und schau dich um.** Wechsle mit **C** ins Cockpit. Ziehe mit der Maus oder halte **Q** oder **E** für den Blick nach links oder rechts. Im RAIJIN R6, AKARI S und KAI V10 folgt die Karte auf der Mittelkonsole deiner Fahrt. Jedes Auto hat eigene Instrumente und einen eigenen Motorsound. Beim Bremsen verlagert sich das Gewicht nach vorn. Auf nassem Asphalt reagieren die Reifen empfindlicher auf schnelle Lenkbewegungen.
 
@@ -72,24 +78,23 @@ Wähle **Strecke → Kurobe-Tal**. Gleich hinter der roten Eisenbahnbrücke teil
 
 **„Nachtlinie“** spielt leise im Menü und läuft beim Losfahren weiter. Mit **B** schaltest du die Musik aus und wieder ein. Wenn du B selbst belegt hast, drücke **⌥ + B**. Unter **Einstellungen → Klang** lässt sich die Lautstärke unabhängig vom Motor regeln.
 
-![Die Sonne steht tief über dem Hafen und den Tragseilen der Brücke](docs/images/v16/Abend.jpg)
-
-**Mehr Details in der Ferne.** An der Hafenbrücke zeichnen sich die Tragseile, die Geländer und die Fenster hinter den Schildern klarer ab. Ab der Stufe Hoch glättet YORU auf unterstützten Apple-Chips die Kanten mit 2× MSAA, bevor MetalFX die Bilder kombiniert. Für die höchste Detailstufe wähle unter **Bild & Wetter** die Grafikqualität **4K UHD**, **Kantenglättung → Automatisch** und **Dynamische Auflösung → Aus**. Das kann die Bildrate senken. Für eine flüssigere Fahrt schalte die dynamische Auflösung ein.
-
-Die Aufnahmen von Unazuki und dem Fernlicht zeigen YORU 1.8.1. Die übrigen Bilder aus dem Kurobe-Tal stammen aus YORU 1.8, die Bilder von Sagami, Hakone und dem LEON GT im Hauptmenü aus Version 1.7. Die Aufnahmen von Tokyo Bay und den Cockpits entstanden mit Version 1.6.
+Die Aufnahmen der Tokyo Expressway zeigen Version 1.9.1. Die Bilder von Unazuki und dem Fernlicht stammen aus 1.8.1, die übrigen Talbilder aus 1.8. Sagami, Hakone und das Hauptmenü wurden in 1.7 aufgenommen, die Instrumente in 1.6.
 
 ## Installation und Updates
 
-1. Lade das [Mac-Paket](https://github.com/LeonTOfficial/yoru/releases/download/v1.8.1/YORU-1.8.1-macOS-Universal.zip) herunter und entpacke es.
-2. Beende eine laufende ältere Version und ziehe **YORU.app** in den Ordner **Programme**. Die App ist lokal signiert und ohne Apple-Notarisierung. macOS kann den Start blockieren.
+1. Lade das [Mac-Paket für Apple Silicon](https://github.com/LeonTOfficial/yoru/releases/download/v1.9.1/YORU-1.9.1-macOS-Apple-Silicon.zip) herunter und entpacke es.
+2. Ziehe **YORU 1.9.1.app** in den Ordner **Programme**. Die App ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren.
 3. Wähle Strecke, Sportwagen, Wetter und Verkehr. Mit **Enter** beginnt die Fahrt.
 
-Wenn du bereits die reguläre Version 1.5 bis 1.8 hast, wähle auf der Startseite des Hauptmenüs **YORU → Nach Updates suchen …**. Bei älteren Versionen und den separaten Offline-Demos ist die manuelle Installation erforderlich. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche ist freiwillig. Du bestätigst jede Installation selbst.
+**1.9.1 wird manuell installiert** und kann neben 1.8.1 laufen. Einstellungen und Bestwerte bleiben getrennt. Das Update-Menü älterer Versionen bietet 1.9.1 nicht an.
+
+Für Macs mit Intel-Prozessor steht [YORU 1.8.1 Universal](https://github.com/LeonTOfficial/yoru/releases/download/v1.8.1/YORU-1.8.1-macOS-Universal.zip) mit [eigener Anleitung](https://github.com/LeonTOfficial/yoru/blob/v1.8.1/Anleitung.md) bereit.
 
 ## Steuerung
 
 | Tasten | Funktion |
 |---|---|
+| **Tab** im Hauptmenü | Startpunkt auf der Tokyo Expressway wechseln |
 | **W / S** oder **↑ / ↓** | Gas und Bremse |
 | **A / D** oder **← / →** | Lenken |
 | **Leertaste** halten | Handbremse |
@@ -115,7 +120,7 @@ Beide fahren im selben Verkehr und sammeln eigene Punkte. Bleibt innerhalb von 3
 
 ## Kompatibilität
 
-Erforderlich sind macOS 14 oder neuer und eine Metal-fähige GPU. Getestet wurde auf einem Apple M4. Der Zweispielermodus wurde mit zwei lokalen Instanzen geprüft. Tests mit zwei separaten Macs und auf Intel-Hardware stehen noch aus.
+YORU 1.9.1 benötigt einen Mac mit Apple Silicon und macOS 14 oder neuer. Getestet wurde auf einem Apple M4. Der Zweispielermodus wurde mit zwei lokalen Instanzen geprüft. Ein Test mit zwei separaten Macs steht noch aus.
 
 Die [Veröffentlichungen](https://github.com/LeonTOfficial/yoru/releases) enthalten die fertige App und die SHA-256-Prüfsumme. Der Spielquellcode bleibt privat.
 

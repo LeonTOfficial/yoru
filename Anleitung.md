@@ -1,10 +1,27 @@
-# YORU 1.8.1 • Durch das Kurobe-Tal
+# YORU 1.9.1 · Tokyo Expressway
 
-Öffne **YORU.app** auf einem Mac mit macOS 14 oder neuer und Metal-Unterstützung. Schließe eine laufende ältere Version zuerst. Im Fenstertitel der neuen App steht **1.8.1**. Die App enthält Programmcode für Apple Silicon und Intel. Für den Einzelspieler genügt die App allein.
+Öffne **YORU 1.9.1.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Du kannst direkt mit **Enter** oder **A** losfahren. Die App speichert Einstellungen und Bestwerte getrennt von 1.8.1. Diese Version wird manuell aktualisiert.
 
-## Deine erste Fahrt im Kurobe-Tal
+## Nachtfahrt durch Tokyo
 
-Beim ersten Start ohne gespeicherte Einstellungen steht der LEON GT im Kurobe-Tal bereit. Nach einem Update kannst du das Tal unter **Strecke** auswählen. Wähle **Fahrt starten** und gib mit **W** Gas. Mit **C** wechselst du zwischen Außenperspektive, Motorhaube und Cockpit. Am Abend fällt warmes Licht durch die Schlucht. Bei Tageslicht siehst du die Schneefelder am besten.
+Beim ersten Start fährst du den LEON GT in der Verfolgeransicht bei Nacht und Regen. Drücke im Hauptmenü mit gewählter Tokyo Expressway **Tab**, um durch 14 Startpunkte zu wechseln. Die kleine Zeile unter der Strecke zeigt den ausgewählten Kilometer und das Viertel. **Enter** startet die Fahrt. Im WLAN startet ihr gemeinsam bei Kilometer 0. Der Streckenkilometer des Einstiegs zählt nicht zur gefahrenen Distanz.
+
+Für die Kurve vor der Engstelle wähle **6,97 km · Tatsumi** (im Menü gerundet auf 7,0 km) und **Nass**. Für die Flusskurve drücke ab dem ersten Startpunkt einmal **Tab** und wähle **Regen**. **N** wechselt das Wetter während der Fahrt.
+
+In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Cockpit, Verfolger und Frontansicht um.
+
+- **3,17 bis 3,83 km** · Im Tunnel lässt der Niederschlag auf der Scheibe nach. Der Asphalt am Ausgang spiegelt wieder die Außenbeleuchtung.
+- **4,12 bis 4,88 km** · Nach dem grünen P-Schild links halten und früh bremsen. Der beleuchtete Rastplatz Shibaura liegt bei 4,5 km. Vor dem Ende der breiten Fläche nach rechts einfädeln. Die anderen sichtbaren Rampen gehören zur Kulisse.
+- **Ab 5 km** · Bei Tageslicht mit der Einstellung **Nass** kommen die Brückenseile und ihre Spiegelbilder besonders gut zur Geltung.
+- **Ab 7 km** · Mehrere Fahrspuren verengen sich bis auf eine. Im weiteren Verlauf öffnet sich die Trasse wieder. Hinter Shinjuku beginnt der neue Streckenteil.
+- **10 bis 14 km** · Yoyogi, Bahnviadukt am Kanal von Shinagawa, rote Doppelbögen der Kōnan-Brücke und Wohnhäuser in Tennōzu.
+- **14 bis 17 km** · Die Hochhäuser von Shiodome liegen vor der Abfahrt in den 792 Meter langen Tsukiji-Tunnel mit türkisfarbenen Lichtstreifen.
+- **17 bis 21 km** · Vom Hafen geht es über die Rampen von Shinonome zur Schrägseilbrücke von Wakasu. Links am Wasser steht das Riesenrad von Kasai.
+- **21 bis 24 km** · Bahnüberführungen in Kinshichō, Hochhäuser in Oshiage und niedrigere Häuser in Asakusa. Ab Kilometer 24 mischt das Spiel vorhandene Stadttypen neu. Die Route ist frei gestaltet und bildet Tokyo nicht maßstabsgetreu ab.
+
+## Kurobe-Tal
+
+Wähle im Hauptmenü in der Zeile **Strecke** den linken Pfeil. Probiere das Tal zuerst bei Tageslicht mit nasser Straße aus.
 
 - **0,62 km** · Eine rote Bahnbrücke überspannt den Fluss. Wenn der Zug auf der Brücke ist, kannst du ihm mit der Maus folgen.
 - **0,79 bis 1,08 km** · Ordne dich ganz links ein, um nach Unazuki abzubiegen. Auf der Hauptstrecke geht es durch den Felstunnel. Bei etwa 2,4 km treffen sich die Wege wieder.
@@ -21,7 +38,7 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 | Strecke | Vorschlag für die erste Fahrt |
 |---|---|
 | Kurobe-Tal | Bei Tag unter dem Bahnviadukt hindurchfahren. Nach dem Tunnel links zur Staumauer schauen. |
-| Tokyo Bay | Bei Nacht und Regen über die Hafenbrücke. Links nach Shibaura abfahren, um durch die beleuchteten Einkaufsstraßen zu fahren. |
+| Tokyo Expressway | Bei Nacht und Regen an den Leuchtreklamen vorbei. Nach dem Tunnel links zum Rastplatz Shibaura fahren. |
 | Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
 | Hakone-Pass | Bei Tageslicht auf die rote Talbrücke. Für den Seeblick bei der ersten Abfahrt links nach Motohakone fahren. Ab etwa 1,5 km nach links zum roten Tor schauen. |
 
@@ -31,43 +48,28 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 
 **Fahrt starten** · Der kurze Schwenk zum Fahrtbeginn führt zur gewählten Perspektive. Return, Lenken, Umsehen, Bremsen oder Boost überspringen ihn. Neustarts und WLAN-Fahrten beginnen direkt.
 
-## Losfahren in YORU 1.8.1
 
-1. Wähle im Hauptmenü einen Sportwagen. Mit **C** wechselst du zwischen den drei Perspektiven. Der petrolblaue **RAIJIN R6** hat zwei Rundinstrumente, der kirschrote **AKARI S** einen zentralen Drehzahlmesser und der kupferfarbene **KAI V10** ein breites Schaltband. Im **LEON GT** bleiben die analogen Instrumente und das Lenkrad auf der rechten Seite erhalten.
-2. **Bewege den rechten Stick oder ziehe mit gedrückter Maustaste**, um dich umzusehen. In der Außenansicht kannst du bis vor das Auto schwenken. Auf der Haube und im Cockpit drehst du den Blick. Beim Loslassen kehrt die Kamera weich zurück. Mit aktivierter Mauslenkung verwende **⌥ + Ziehen** oder die mittlere Maustaste. Mit **Q** und **E** schaust du links und rechts. Eigene Tastenbelegungen haben Vorrang.
-3. **Wechsle früh auf die linke Spur.** Auf Tokyo Bay öffnet sich ab 0,79 km links die Ausfahrt **Shibaura 01**. Fahre vor der Trennung bei 1,08 km in die neuen Spuren. An den Lagerhäusern des Hafens vorbei erreichst du die Laternen von Shinmachi und die Leuchtreklamen von Ginza. Ab 2,23 km kannst du rechts zurück auf die Schnellstraße wechseln. Die Einfahrt endet bei 2,45 km. Der Abstand bis zur nächsten Ausfahrt variiert. Wer auf der Hauptstrecke bleibt, fährt durch den Tunnel.
-4. **B** schaltet die Musik im Menü und während der Fahrt aus und wieder ein. Wenn du B selbst belegt hast, nimm **⌥ + B**. Das Menü spielt „Nachtlinie“ leiser. Beim Losfahren läuft der Titel weiter und blendet auf die unter **Einstellungen → Klang → Musik · Nachtlinie** gewählte Lautstärke auf. Auf dem Gamepad pausiert die B-Taste das Spiel.
-5. Im RAIJIN R6, AKARI S und KAI V10 zeigt das Mitteldisplay die Straße, deine Position und den nächsten Abzweig. Schau mit der Maus zur Mittelkonsole, um die Karte aus der Nähe zu sehen.
+## Tacho im LEON GT
 
-Bei Nässe verändern Wasserfilm, Lenkwinkel und Lastwechsel die Haftung. Beim Anbremsen verlagert sich das Gewicht nach vorn. Die Turbomotoren bauen ihren Ladedruck abhängig von Drehzahl und Gasstellung auf. Der V10 reagiert als Saugmotor direkter. Beschleunige im Tunnel und nimm den Fuß vom Gas, um den Nachhall zu hören.
+Das linke Rundinstrument zeigt die Geschwindigkeit, das rechte die Motordrehzahl. Im kleinen Fenster unter dem Geschwindigkeitszeiger siehst du die km/h in Weiß und den Gang in Orange. In Tokyo zeichnet das Spiel die Skalen und Zeiger direkt in der Auflösung des Spielfensters. Nach einer Kollision geht die Instrumentenbeleuchtung kurz aus und flackert beim Wiederanlaufen.
+
+## Licht und Regen
+
+**L** schaltet das Licht, **F** das Fernlicht. Achte auf die helle Kante des Abblendlichts, wenn ein Fahrzeug vor dir fährt. Bei Regen bekommen die Lichtquellen einen weichen Saum. Eine raue Stelle im Asphalt streut dasselbe Licht stärker als eine glatte Pfütze. Über **N** kannst du die Straße mit und ohne Niederschlag vergleichen.
+
+Bei einer Kollision erlischt die Instrumentenbeleuchtung für 0,24 Sekunden. Nach zwei schwachen Impulsen wird sie innerhalb von insgesamt knapp anderthalb Sekunden wieder hell. Das gedämpfte Spiegelbild in der Windschutzscheibe folgt derselben Kurve.
+
+Die Tokyo-Strecke verwendet das für das Unreal-Projekt entwickelte Straßenmodell und den eigenen Metal-Renderer. Sie läuft direkt in der macOS-App. Der Unreal-Editor und der Epic Games Launcher werden zum Spielen nicht gebraucht. Die Scheiben und der Autolack nutzen die Umgebung und lokale Lichter. Das Spiegelbild auf vorausfahrenden Fahrzeugen ist eine vereinfachte Projektion der Fahrzeugfront. Spitzenleistung, sichtbare Details und Schärfe hängen von der gewählten Auflösung und der aktuellen Last ab.
 
 ## Verkehr und Wetter
 
-Am Hafen fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer-Lkw, Verteiler und Pritsche am Aufbau und an den Achsen. Ab der Verkehrsstufe **Normal** können sich langsam wandernde Rückstaus bilden. Bei **Dicht** und **Extrem** bremsen die vorderen Fahrzeuge dabei bis auf Schritttempo. Die rechte Spur läuft meistens weiter. Auf **Locker** ist diese Funktion aus.
+In YORU fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer-Lkw, Verteiler und Pritsche am Aufbau und an den Achsen. Auf den drei übernommenen Strecken ab der Verkehrsstufe **Normal** können sich langsam wandernde Rückstaus bilden. Bei **Dicht** und **Extrem** bremsen die vorderen Fahrzeuge dabei bis auf Schritttempo. Die rechte Spur läuft meistens weiter. Auf **Locker** ist diese Funktion aus.
 
 Die Intensität von **Regen** und **Starkregen** ändert sich während der Fahrt. Automatische Wischer, Regengeräusche, Sprühwasser und die Spiegelungen auf der Straße reagieren darauf. Der Asphalt bleibt nach einem Schauer noch nass. **Trocken** und **Nass** bleiben frei von Niederschlag.
 
 Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Verwende den linken Stick oder das Steuerkreuz. Mit RT gibst du Gas, mit LT bremst du.
 
 Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Bei Controllern ohne L3 nutzt der LEON GT ersatzweise R3, sofern vorhanden.
-
-## Erste Runde im LEON GT
-
-Beim ersten Start ist der silberblaue **LEON GT** ausgewählt. Im Hauptmenü findest du ihn unter **Sportwagen**. Mit **C** wechselst du zwischen Verfolger, Motorhaube und Cockpit. Alle vier Autos behalten ihre eigenen Karosserien, Räder und Heckleuchten.
-
-- **Verfolger** zeigt die vier runden Bremsleuchten, den Heckflügel und den einzelnen Auspuff links. Beim Hochschalten oder schnellen Gaswegnehmen unter hoher Last kann für einen Augenblick eine Flamme am Endrohr aufleuchten. Am Endrohr pulsieren die Abgase, besonders sichtbar im Stand und bei kaltem Motor. Bei Nässe spritzen einzelne Tropfen hinter den Reifen auf.
-- **Motorhaube** gibt einen freien Blick über die breite blaue Lackierung. Mit **L** schaltest du das Licht und mit **F** das Fernlicht. Achte auf die Reflexe an vorausfahrenden Autos. Nachts zeichnet leichter Dunst die beiden Lichtkegel nach. Bei Regen und mit Fernlicht tritt der Effekt stärker hervor.
-- **Cockpit** setzt dich im GT rechts ans Lenkrad. Die großen Rundinstrumente zeigen Geschwindigkeit und Drehzahl. Links sitzen Kühlwassertemperatur und Tankstand, rechts der Öldruck. In der Mittelkonsole siehst du den Drehmomentanteil der Vorderachse, die Öltemperatur und den Ladedruck. Die Werte folgen der simulierten Fahrt. Auf dem Display laufen Fahrzeit und Motorauslastung mit. Die anderen drei Autos zeigen ihre eigenen Instrumente mit laufenden Fahrwerten.
-
-Das Y am Kühlergrill, am Heck und auf der Lenkradnabe gehört zum GT. Der Innenspiegel und beide Außenspiegel zeigen jeweils einen eigenen Blick nach hinten. An den Seitenscheiben wandern die Tropfen beim Fahren in Richtung Heck. Bei höherem Tempo zieht der Fahrtwind die Tropfen auf der Windschutzscheibe nach oben. Nach einem leichten Kontakt blinkt das gelbe Warndreieck 3,6 Sekunden lang. Die Fahrt läuft weiter. Bei schweren Unfällen endet sie wie bisher.
-
-Im Stadtabschnitt kannst du bei Nacht durch beleuchtete Fenster in Büros sehen. Tagsüber sind die unterschiedlichen Fassaden, Balkone und Dachaufbauten gut zu erkennen.
-
-Wähle im Hauptmenü **Abendsonne** und **Nass** für eine tiefe Sonne auf spiegelndem Asphalt oder **Nacht** und **Regen** für eine Fahrt unter Straßenlaternen. **I** blendet während der Fahrt Punkte, Streckenanzeige und Zusatzinstrumente aus. Die Anzeigen im Auto und der Rückspiegel bleiben sichtbar. Ein weiterer Druck auf **I** blendet die Fahranzeigen wieder ein.
-
-Im Menü **Einstellungen → Bild & Wetter** findest du die Option **Fahranzeigen** auch dann, wenn du **I** bereits anders belegt hast. **FPS und Auflösung** lässt sich separat schalten. **Bildschärfe** betont feine Kontraste auf der Straße und an Fahrzeugen. Die Voreinstellung liegt bei 61 %. **Bewegungsunschärfe** ist für die Außenkameras standardmäßig auf 0 % gestellt. Ein bereits gespeicherter Wert aus 1.2 bleibt erhalten. Wenn das Bild bei Tempo weich erscheint, prüfe zuerst diesen Regler. Die Instrumente im Cockpit und die Fahranzeigen bleiben von beiden Reglern unberührt.
-
-Die Stadt, die Strecke und die Fahrzeuge sind fiktiv. Die verwendeten Oberflächenscans und HDR-Panoramen sind in [Materialien.md](Materialien.md) aufgeführt.
 
 ## Die erste Fahrt
 
@@ -117,6 +119,8 @@ Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass
 
 **Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Bei weniger als 40 Metern Abstand kann es blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
 
+Kleine Tropfen bleiben am Glas haften. Größere laufen im Stand nach unten. Bei höherem Tempo schiebt der Fahrtwind das Wasser auf der Frontscheibe langsam nach oben. Halte im Cockpit **E** gedrückt oder bewege den rechten Stick nach rechts, um zu sehen, wie das Wasser auf dem Seitenfenster nach hinten zieht. Unter Straßenlaternen lassen sich auf der Tokyo Expressway auch die feinen Wellen in den Pfützen erkennen.
+
 Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automatik passt das Wischtempo dem Regen an. Nach dem Ausschalten beenden die Wischer ihren Zyklus. Im Menü **Klang** kannst du Motor, Umgebung, Verkehr, Musik und Hupe einzeln mischen.
 
 ## Monitor und Leistung
@@ -125,11 +129,10 @@ Beim ersten Start wird ein externer Bildschirm bevorzugt. Mit **M** verschiebst 
 
 Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra oder 4K UHD. Das entspricht maximal 1100, 1440, 1920, 2560 oder 3840 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
 
-Beim ersten Start auf einem großen Display mit Apple Silicon kann 4K mit dynamischer Auflösung aktiv sein. Die dynamische Auflösung passt die interne Bildgröße an die GPU-Last an. Bei hoher Ausgabeauflösung beginnt sie mit einer kleineren Bildgröße. Wenn du 4K UHD im Menü auswählst, wird die dynamische Auflösung zunächst ausgeschaltet. Bei hoher GPU-Last kann die Automatik im 4K-Modus auch die Ausgabe auf 3200 oder 2880 Pixel Breite anpassen. Bei anhaltend niedriger Last erhöht sie die Ausgabe wieder. Menü und Punkteanzeige bleiben in Bildschirmauflösung. Bei fester 4K-Qualität und aktivem MetalFX kann das Spiel auf großen Retina-Flächen bis zu 5120 × 2880 Pixel ausgeben. Die intern berechnete Szene erreicht dann maximal 3840 × 2160 Pixel. Die höchste Ausgabe kann die Bildrate deutlich senken. **FPS und Auflösung** zeigt die aktuelle Bildrate, die GPU-Zeit und die tatsächlich gerenderte Auflösung.
 
-Bei **Kantenglättung → Automatisch** nutzt YORU ab der Stufe Hoch auf unterstützten Macs die zeitliche Kantenglättung von MetalFX. Sie kombiniert mehrere Bilder und kann das Ergebnis auf bis zu doppelte Bildbreite und -höhe hochrechnen. Auf unterstützten Apple-Chips glättet 2× MSAA die Umrisse von Fahrzeugen, Geländern und Gebäuden vor der zeitlichen Verarbeitung. Im Bildmenü siehst du die interne Auflösung und die Ausgabe des aktiven Verfahrens. Für kleinere Grafikstufen und auf Geräten ohne zeitliches MetalFX verwendet die Automatik FXAA. FXAA glättet jedes Bild einzeln. Beide Verfahren lassen sich auch gezielt wählen. Falls MetalFX nicht verfügbar ist, übernimmt FXAA.
+Empfohlen für das MacBook Air M4 sind **Hoch**, **Kantenglättung automatisch** und **Dynamische Auflösung ein**. Das Menü bleibt unabhängig davon scharf. Bei Einbrüchen reduziere zunächst die Grafik auf **Mittel**. Mit **FPS und Auflösung** siehst du, welche Bildgröße tatsächlich berechnet wird.
 
-Für ein flüssiges Bild auf einem 4K-Monitor starte mit **Hoch**, **Automatisch** und **Dynamische Auflösung ein**. Für maximale Details bei ausreichender Leistung wähle **4K UHD**, **Kantenglättung → Automatisch** und **Dynamische Auflösung → Aus**. In der Cockpitansicht werden auf unterstützten Apple-Chips ab der Stufe Hoch bei aktivem MetalFX die Kanten der Instrumente und Wischer zusätzlich mit MSAA geglättet.
+Auf der Tokyo Expressway nutzt die Automatik ab der Stufe Mittel zeitliche Kantenglättung (TAA) mit acht leicht versetzten Abtastpositionen. Die Straßenkanten, Fenster und Armaturen bleiben dadurch auch in Bewegung ruhiger. Der Regen auf der Scheibe und die Wischer kommen anschließend ins Bild. Mit **MSAA** kannst du alternativ die Kanten in jedem Bild einzeln glätten. Für den feinsten Eindruck im Stand wähle **Ultra** mit **Automatisch** und ausgeschalteter dynamischer Auflösung. Der Preis dafür ist eine niedrigere Bildrate. Auf Kurobe kommt bei dynamischer Auflösung auf Stufe Hoch zunächst FXAA zum Einsatz. Alternativ kannst du MetalFX auswählen. Höhere Einstellungen belasten die GPU stärker.
 
 ## Zu zweit im WLAN
 
@@ -147,12 +150,7 @@ Erlaubt YORU beim ersten Verbindungsversuch den Zugriff auf das lokale Netzwerk 
 
 Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger als 78 cm seitlicher Abstand erhöhen die Wertung. Eine weitere erfolgreiche Passage innerhalb von 4,5 Sekunden erhöht die Kombo. Der türkise Balken zeigt die verbleibende Zeit. Die Fahrt selbst hat kein Zeitlimit.
 
-Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Die Karosserie behält Schäden an mehreren Stellen. Bei starken Treffern können Blechteile einknicken, Scheinwerfer ausfallen und Risse in der Frontscheibe entstehen. Die Verformungen sind ein vereinfachtes Modell. Drücke nach einem Unfall **C** zum Betrachten aus den verschiedenen Kameras oder **R** für eine neue Fahrt mit repariertem Auto.
+Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Schwere Unfälle beenden die Fahrt. Mit **R** startest du wieder mit intaktem Auto. Die detaillierte Blechverformung und die Risse der älteren Strecken sind in Tokyo nicht dargestellt.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die App übernimmt beim ersten Start Einstellungen und Rekorde aus Version 1.7, 1.6, 1.5, 1.3, 1.2, 1.1 oder 1.0. Version 1.8 speichert danach getrennt. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die Spielstände von YORU 1.9.1 bleiben getrennt von der installierten 1.8.1. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 
-## Updates
-
-Öffne in der regulären Version ab 1.5 auf der Startseite des Hauptmenüs **YORU → Nach Updates suchen …**. Sparkle prüft die signierte Versionsliste und den Download. Die automatische Suche lässt sich im selben Menü einschalten. Eine neue Version wird mit deiner Bestätigung installiert. Bei einer älteren Ausgabe oder der separaten Offline-Demo lade die [reguläre Mac-App](https://github.com/LeonTOfficial/yoru/releases/latest) einmal von Hand herunter. Die App ist lokal signiert und hat keine Apple-Notarisierung.
-
-Die Lizenz für Sparkle liegt im App-Paket unter `Contents/Resources/Sparkle-LICENSE.txt`.
