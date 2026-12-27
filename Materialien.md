@@ -1,4 +1,18 @@
-# Materialien und Umgebungslicht in YORU 1.9.1
+# Materialien und Umgebungslicht in YORU 1.9.9
+
+Für den Tokyo Expressway berechnet `scripts/Surfaces.cpp` vier eigene, nahtlos wiederholbare Texturen. Sie enthalten die Oberflächenneigung von Betonguss und Asphaltkörnern, Ablaufspuren, Mulden, Längsrillen und das Blattwerk der Straßenbäume. Der Belag kombiniert die Gesteinskörnung mit dem vorhandenen Asphalt von Poly Haven. Unterschiedliche Filterstufen dämpfen feine Details in der Ferne. Die Lackschicht der Autos spiegelt das Licht über der Pigmentstruktur.
+
+Für die Nachtfahrt in Shibaura entstehen die Leuchtkästen und Ziffern in `scripts/Lanterns.swift` mit Systemschriften des Mac. Ihre Motive, die Hafenhallen, die Promenade, die Hochbahn und das Riesenrad sind für diese Strecke entworfen. Die Zahlen an der Tankstelle sind fiktiv.
+
+Der Metal-Renderer berechnet für bis zu sechs Leuchtschilder in der Nähe den farbigen Lichtschein auf Straßenrand und Fahrbahn. Richtung und Größe ihrer Reflexionen auf den Autos ergeben sich aus der Geometrie der Schilder. Die Lichtfarben sind für die acht Motive angenähert. Die Wolkenschichten entstehen prozedural. Der Auspuffstrahl wird in einem eigenen HDR-Puffer räumlich berechnet und erhält vor der Farbausgabe einen weichen Lichtschein (Emissive Bloom). Der Nebel wird entlang der Sichtstrahlen integriert.
+
+## Wasser und Schatten am Tokyo Expressway
+
+Hafenbecken und Asphalt erhalten getrennte Spiegelbilder. Eine Kamera unter dem mittleren Wasserspiegel zeichnet Ufer, Leuchtreklame und Riesenrad aus dem passenden Winkel. Der Renderer versetzt und filtert dieses Bild mit der aktuellen Wellenneigung. Die Aufnahme der Umgebung ist maximal 1024 Pixel breit, in der kleinsten Qualitätsstufe 640 Pixel. Sie enthält keine zweite Berechnung des Straßenverkehrs. Kleine Lichter am Kai erhalten zusätzliche Glanzpunkte.
+
+Auf der Straße bestimmen die Höhe der Körner, Spurrinnen und Regenmenge, wo sich flache Pfützen bilden. Die Regenringe laufen in Weltkoordinaten über Asphalt und Markierungen. Der Scheinwerfer nutzt eine Tiefenkarte für die Schatten auf der Fahrbahn und im Nebel. Die beiden stärksten Laternen am Auto werfen vereinfachte weiche Schatten. Die Bewegung der Boost-Flamme und ihr Reflex hängen von Fahrgeschwindigkeit, Drehzahl und Zeit ab. Diese Verfahren nähern die Physik in Echtzeit an.
+
+## Kurobe
 
 Das Kurobe-Tal ist eine frei entworfene Alpenstrecke mit japanischer Beschilderung. Das Bergpanorama beruht auf einer Aufnahme am Lago d’Isola. Die Strecke ist keine geografisch genaue Abbildung des Kurobe-Tals. Die Waldhänge, Felsgalerie, Bogenstaumauer und Eisenbahn sind eigene 3D-Geometrie. Die Baumkronen wurden aus prozedural erzeugten Ästen und Blättern berechnet. Die Wasseroberfläche spiegelt die Umgebung aus einer zweiten Kameraperspektive.
 

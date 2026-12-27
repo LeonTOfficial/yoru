@@ -1,14 +1,53 @@
-# YORU 1.9.1 · Tokyo Expressway
+# YORU 1.9.9 · Tokyo Expressway
 
-Öffne **YORU 1.9.1.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Du kannst direkt mit **Enter** oder **A** losfahren. Die App speichert Einstellungen und Bestwerte getrennt von 1.8.1. Diese Version wird manuell aktualisiert.
+**Nachtfahrt in Shibaura** · Wähle Nacht und Regen. Auf der Fahrbahn wechseln sich raue Stellen, feuchter Asphalt und spiegelnde Pfützen ab. Achte auf den ersten 500 Metern auf die Schilder vor den Läden, die Fensterfronten und die Lichtspiegelungen im Asphalt. Ab Kilometer 1 siehst du in der hohen Kamera die hellen Pflastersteine der Uferwege und die Straßen unter der Hochstraße. Die Grafik läuft direkt über Metal.
+
+Öffne **YORU 1.9.9.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Du kannst direkt mit **Enter** oder **A** losfahren. Die App speichert Einstellungen und Bestwerte getrennt von 1.8.1. Version 1.9.9 wird manuell installiert und sucht nicht nach Updates.
+
+## Neu in 1.9.9
+
+Aktiviere den Blinker vor einem Spurwechsel mit **Q** für links oder **E** für rechts. Wenn du zur angezeigten Seite gefahren bist und die Spur wieder hältst, erlischt er automatisch. Drücke die gleiche Taste erneut, um ihn vorher auszuschalten. Beim Ausschalten des Motors rollt das Auto weiter. Du kannst weiterhin bremsen und lenken. Unter **Einstellungen → Bild & Wetter → Unterbodenlicht** stehen Eisblau, Violett, Bernstein, Rot und Saphirblau zur Wahl. Beim ersten Einschalten leuchtet der Unterboden eisblau. Mit **U** oder **L3** schaltest du die zuletzt gewählte Farbe aus und wieder ein. Hast du O, Q, E oder U anders belegt, halte zusätzlich **⌥** gedrückt.
+
+Im LEON GT auf der Tokyo Expressway zeigen die drei linken Instrumente die Kraftverteilung zur Vorderachse, die Öltemperatur und den Ladedruck. Beim Boost siehst du einen warmen Lichtschein in den Spiegeln. Bei Regen hinterlassen die Wischer einen feinen Film, der kurz im Licht schimmert. In der Verfolgeransicht und im Panorama bleiben die Tropfen auf der Kameralinse am Rand.
+
+In der Panoramakamera siehst du den Verkehr unter der Hochstraße und auf den parallelen Rampen besonders gut, zum Beispiel bei Kilometer 7,4. Du kannst die Verkehrsdichte im Menü verändern.
+
+## Nachtfahrt in 1.9.9
+
+Wähle für den ersten Abschnitt **Nacht** und **Starkregen**. Wechsle mit **C** in die tiefe Ansicht. Kurz vor der ersten großen Linkskurve, bei 0,45 km, fällt die rote Leuchtreklame rechts ins Wasser auf der Fahrbahn. Wenn du anhältst, siehst du die Kreise einzelner Tropfen. Unter dem Tunneldach bleiben die Fahrspuren trocken.
+
+In der hohen Kamera siehst du bei 20,3 km links die Verkaufsstände von Kasai. Schau am Riesenrad ein Stück nach links. Die Gondeln und das Licht der Promenade spiegeln sich in den Wellen.
+
+Für den Boost wähle den LEON GT und die Außenkamera. Gib ab etwa 15 km/h Gas und halte **R1/RB** oder **⇧**. Die Flamme bleibt auch während der Gangwechsel sichtbar. Auf dem Tokyo Expressway leuchtet der Kern blauweiß und der Ausläufer orange. Die Spiegelung bewegt sich mit dem Blickwinkel über den nassen Asphalt. Beim Gaswegnehmen kann noch eine kurze Fehlzündung folgen.
+
+Bei Nacht ziehen Wolken über der Bay Bridge auf. Achte beim Vorbeifahren an den Geschäften auf die farbigen Lichtbänder im Lack und auf den Fenstern. Auf der Fahrbahn streuen trocknende Spuren das Licht stärker als die glatten Pfützen.
+
+Die tiefe Ansicht zeigt, wie das Scheinwerferlicht über die Körnung der Fahrbahn wandert. Die Leitplanken haben eine verzinkte Oberkante, dunkle Fugen und Ablaufspuren unter den Pfosten. An den rotweißen Kurventafeln sind die Schraubenköpfe zu erkennen. Im Tunnel bleibt die Fahrbahn trocken.
+
+Mit C erreichst du die hohe Kamera. Die Hafenhallen an der Bay Bridge siehst du bei 5,33 km, die Hochbahn in Shinagawa links bei 11,11 km. Sie pendelt auf der Strecke zwischen 11 und 12 km. Die Lichtreflexe folgen der Strömung und den größeren Wellen zwischen den Ufermauern. In Kasai ab 20,30 km dreht sich das Riesenrad links hinter der Promenade. Eine Umdrehung dauert 3 Minuten und 10 Sekunden.
+
+Die Überholpunkte erscheinen oben rechts unter dem Lichtstatus. Im Zweispielermodus bleiben sie unter den Angaben zum Mitspieler.
+
+Für die ruhigsten Kanten wähle unter Kantenglättung **Automatisch**. Die zeitliche Glättung kombiniert mehrere Bilder und berücksichtigt die Kamerabewegung. Bei einem leichten Streifkontakt richtet sich der Wagen an der Bande aus. Nimm die Lenkung zurück oder lenke leicht von der Wand weg.
+
+## Rastplatz und Fahrhilfen
+Wähle **Tokyo Expressway** und drücke ab Kilometer 0 zweimal **Tab** für den Start bei 4,1 km. Halte dich vor Kilometer 4,35 links. Die Trennwand schützt den Bereich vor dem Café und endet bei 4,65 km. Hinter dem Café liegt die beleuchtete Tankstelle bei 4,57 km. Sie ist Teil der Kulisse. Die freie Spur führt weiter zur Ausfahrt.
+
+**G** hilft in der freien Einzelfahrt auf dem Tokyo Expressway bei weniger als 14 km/h oder nach einem Unfall. Bei eigener Belegung von G nutze **⌥G**. Nach einem schweren Unfall startet dort eine neue Wertung. Bei einem kleinen Hänger wird das Auto auf eine freie Stelle gesetzt. **R** startet wie bisher vom gewählten Startpunkt.
+
+**Nass** zeigt nach einem Schauer verschieden stark abgetrocknete Flächen ohne weiteren Regen. Die Fahrbahn im Tunnel ist in allen Wetterstufen trocken. Mit **V** beeinflusst du den Wischer. Die Millisekunden neben den FPS geben jetzt die mittlere Zeit pro Bild an.
 
 ## Nachtfahrt durch Tokyo
 
-Beim ersten Start fährst du den LEON GT in der Verfolgeransicht bei Nacht und Regen. Drücke im Hauptmenü mit gewählter Tokyo Expressway **Tab**, um durch 14 Startpunkte zu wechseln. Die kleine Zeile unter der Strecke zeigt den ausgewählten Kilometer und das Viertel. **Enter** startet die Fahrt. Im WLAN startet ihr gemeinsam bei Kilometer 0. Der Streckenkilometer des Einstiegs zählt nicht zur gefahrenen Distanz.
+Mit **J** oder den Pfeilen in der Zeile **Modus** wählst du die Einzelspieler-Aufgabe. Die freie Fahrt bleibt unbegrenzt. Beim Sprint zählt die Zeit für drei Kilometer ab deinem Startpunkt. Bei der Punktejagd hast du 90 Sekunden zum Überholen. Im Tempofenster sammelst du 20 Sekunden bei 120 bis 160 km/h. Außerhalb des Bereichs läuft nur die Gesamtzeit weiter. Die Zielzeit siehst du am Ende. Die WLAN-Fahrt bleibt frei.
 
-Für die Kurve vor der Engstelle wähle **6,97 km · Tatsumi** (im Menü gerundet auf 7,0 km) und **Nass**. Für die Flusskurve drücke ab dem ersten Startpunkt einmal **Tab** und wähle **Regen**. **N** wechselt das Wetter während der Fahrt.
+Bei hoher Last siehst du am Auspuff kurze Flammen beim Hochschalten und Gaswegnehmen. Im LEON GT erzeugt **Umschalt** beim Beschleunigen einen längeren Schub. Drücke **C** für die Panoramaansicht. Vor niedrigen Durchfahrten senkt sich die Kamera auf dem Tokyo Expressway.
 
-In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Cockpit, Verfolger und Frontansicht um.
+Beim ersten Start fährst du den LEON GT in der Verfolgeransicht bei Nacht und Regen. Drücke im Hauptmenü mit gewählter Tokyo Expressway **Tab**, um durch 15 Startpunkte zu wechseln. Die kleine Zeile unter der Strecke zeigt den ausgewählten Kilometer und das Viertel. **Enter** startet die Fahrt. Im WLAN startet ihr gemeinsam bei Kilometer 0. Der Streckenkilometer des Einstiegs zählt nicht zur gefahrenen Distanz.
+
+Für die Kurve aus der Nachtaufnahme wähle **6,97 km · Tatsumi** (im Menü gerundet auf 7,0 km) und **Nass**. Für die Flusskurve drücke ab dem ersten Startpunkt einmal **Tab** und wähle **Regen**. **N** wechselt das Wetter während der Fahrt.
+
+In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Verfolger, Panorama, Motorhaube und Cockpit um.
 
 - **3,17 bis 3,83 km** · Im Tunnel lässt der Niederschlag auf der Scheibe nach. Der Asphalt am Ausgang spiegelt wieder die Außenbeleuchtung.
 - **4,12 bis 4,88 km** · Nach dem grünen P-Schild links halten und früh bremsen. Der beleuchtete Rastplatz Shibaura liegt bei 4,5 km. Vor dem Ende der breiten Fläche nach rechts einfädeln. Die anderen sichtbaren Rampen gehören zur Kulisse.
@@ -25,7 +64,7 @@ Wähle im Hauptmenü in der Zeile **Strecke** den linken Pfeil. Probiere das Tal
 
 - **0,62 km** · Eine rote Bahnbrücke überspannt den Fluss. Wenn der Zug auf der Brücke ist, kannst du ihm mit der Maus folgen.
 - **0,79 bis 1,08 km** · Ordne dich ganz links ein, um nach Unazuki abzubiegen. Auf der Hauptstrecke geht es durch den Felstunnel. Bei etwa 2,4 km treffen sich die Wege wieder.
-- **2,52 km** · Hinter der offenen Felsgalerie liegt links die Staumauer. Halte ab etwa 2,74 km **Q** gedrückt oder ziehe den Blick mit der Maus nach links. Beide Überläufe sind in Betrieb.
+- **2,52 km** · Hinter der offenen Felsgalerie liegt links die Staumauer. Halte ab etwa 2,74 km **J** gedrückt oder ziehe den Blick mit der Maus nach links. Beide Überläufe sind in Betrieb.
 
 Wechsle für eine zweite Fahrt zur Abendsonne oder zu starkem Regen. Unter den Bäumen wandert das Licht über die Fahrbahn. Am Fluss hängt Nebel über dem Wasser. Unter dem Dach der Galerie setzt der Regen aus, der Asphalt bleibt nass.
 
@@ -42,7 +81,7 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 | Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
 | Hakone-Pass | Bei Tageslicht auf die rote Talbrücke. Für den Seeblick bei der ersten Abfahrt links nach Motohakone fahren. Ab etwa 1,5 km nach links zum roten Tor schauen. |
 
-**LEON GT** · Halte beim Beschleunigen ab etwa 15 km/h zusätzlich **⇧ Umschalt** oder den linken Stick **L3** gedrückt. Die Anzeige nennt die verbleibende Zeit. Eine volle Ladung reicht für acht Sekunden. Nach 1,5 Sekunden Pause lädt sich der Boost in acht Sekunden vollständig auf. Lass die Taste nach dem Leeren einmal los. Bremst du, endet der Schub sofort. Bei schweren Schäden bleibt der Boost gesperrt.
+**LEON GT** · Halte beim Beschleunigen ab etwa 15 km/h zusätzlich **⇧ Umschalt** oder die rechte Schultertaste **R1/RB** gedrückt. Solange die Anzeige **AKTIV** meldet, brennt die Flamme durchgehend, auch beim Schalten. In der Außenansicht siehst du sie besonders gut. Die Anzeige nennt die verbleibende Zeit. Eine volle Ladung reicht für acht Sekunden. Nach 1,5 Sekunden Pause lädt sich der Boost in acht Sekunden vollständig auf. Wenn du die Taste weiter hältst, setzt der Boost bei voller Ladung wieder ein. Wenn du sie loslässt und erneut drückst, kannst du auch eine Teilladung nutzen. Beim Bremsen oder bei ausgeschaltetem Motor endet der Schub sofort.
 
 **Kamerafahrt im Hauptmenü** · Nach 15 Sekunden ohne Eingabe verschwindet das Menü und die Kamera umkreist dein Auto. Mausbewegung, Klick, Tastendruck oder Gamepad-Eingabe holen das Menü zurück. Die Ansicht ist auf das Spiel beschränkt.
 
@@ -67,9 +106,9 @@ In YORU fahren acht Pkw-Typen und vier Lkw-Typen. Du erkennst Tankwagen, Koffer-
 
 Die Intensität von **Regen** und **Starkregen** ändert sich während der Fahrt. Automatische Wischer, Regengeräusche, Sprühwasser und die Spiegelungen auf der Straße reagieren darauf. Der Asphalt bleibt nach einem Schauer noch nass. **Trocken** und **Nass** bleiben frei von Niederschlag.
 
-Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Verwende den linken Stick oder das Steuerkreuz. Mit RT gibst du Gas, mit LT bremst du.
+Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Lenke mit dem linken Stick. Auf dem Steuerkreuz schaltest du mit ← und → die Blinker. Mit RT gibst du Gas, mit LT bremst du.
 
-Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Bei Controllern ohne L3 nutzt der LEON GT ersatzweise R3, sofern vorhanden.
+Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Auf dem Steuerkreuz wechselt ↑ bei jedem Druck zwischen Aus, Abblendlicht und Fernlicht. ↓ bedient weiterhin den Wischer.
 
 ## Die erste Fahrt
 
@@ -80,16 +119,19 @@ Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr ein
 | Aktion | Tastatur | Gamepad |
 |---|---|---|
 | Gas | W oder ↑ | RT / R2 |
-| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben L3 halten |
-| Bremse | S oder ↓ | LT / L2 |
+| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben R1/RB halten |
+| Motor aus oder an | O | Rechten Stick drücken (R3) |
+| Blinker links oder rechts | Q oder E | Steuerkreuz ← oder → |
+| Unterbodenlicht aus oder an | U | Linken Stick drücken (L3) |
+| Bremse mit Bremslicht | S oder ↓ | LT / L2 |
 | Handbremse | Leertaste halten | A / Kreuz halten |
 | Lenken | A und D oder ← und → | Linker Stick |
 | Kamera wechseln | C | Y / Dreieck |
-| Umsehen | Ziehen oder Q und E | Rechter Stick |
+| Umsehen | Ziehen oder J und K | Rechter Stick |
 | Musik im Menü und während der Fahrt | B oder bei eigener B-Belegung ⌥ + B | Über das Klangmenü |
 | Neustart | R | X / Quadrat |
 | Hupe halten | H | LB / L1 |
-| Fahrlicht an oder aus | L | RB / R1 |
+| Fahrlicht an oder aus | L | Steuerkreuz ↑ durchschalten |
 | Fernlicht oder Abblendlicht | F | Steuerkreuz oben |
 | Wischer wechseln | V | Steuerkreuz unten |
 | Wetter wechseln | N | Über die Einstellungen |
@@ -113,13 +155,13 @@ Unter **Fahrgefühl** kannst du mit „Sanft“, „Standard“ und „Sport“ 
 
 ## 3D-Cockpit, Regen und Klang
 
-Mit **C** wechselst du zwischen Verfolgerkamera, Motorhaube und Cockpit. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
+Mit **C** wechselst du zwischen Verfolgerkamera, Panorama, Motorhaube und Cockpit. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
 
 Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
 
 **Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Bei weniger als 40 Metern Abstand kann es blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
 
-Kleine Tropfen bleiben am Glas haften. Größere laufen im Stand nach unten. Bei höherem Tempo schiebt der Fahrtwind das Wasser auf der Frontscheibe langsam nach oben. Halte im Cockpit **E** gedrückt oder bewege den rechten Stick nach rechts, um zu sehen, wie das Wasser auf dem Seitenfenster nach hinten zieht. Unter Straßenlaternen lassen sich auf der Tokyo Expressway auch die feinen Wellen in den Pfützen erkennen.
+Kleine Tropfen bleiben am Glas haften. Größere laufen im Stand nach unten. Bei höherem Tempo schiebt der Fahrtwind das Wasser auf der Frontscheibe langsam nach oben. Halte im Cockpit **K** gedrückt oder bewege den rechten Stick nach rechts, um zu sehen, wie das Wasser auf dem Seitenfenster nach hinten zieht. Unter Straßenlaternen lassen sich auf der Tokyo Expressway auch die feinen Wellen in den Pfützen erkennen.
 
 Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automatik passt das Wischtempo dem Regen an. Nach dem Ausschalten beenden die Wischer ihren Zyklus. Im Menü **Klang** kannst du Motor, Umgebung, Verkehr, Musik und Hupe einzeln mischen.
 
@@ -152,5 +194,5 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Schwere Unfälle beenden die Fahrt. Mit **R** startest du wieder mit intaktem Auto. Die detaillierte Blechverformung und die Risse der älteren Strecken sind in Tokyo nicht dargestellt.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die Spielstände von YORU 1.9.1 bleiben getrennt von der installierten 1.8.1. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die Spielstände von YORU 1.9.9 bleiben getrennt von der installierten 1.8.1. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YORU · Was ist neu in 1.9.9?</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sky:#89d4ff;--border:#262c35;--muted:#aab3c1;--split:50%}
+body{margin:0;background:#080a0f;color:#f7f8fb;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{width:min(97%,1730px,max(1120px,calc(177svh - 193px)));padding:0 16px 25px;margin:auto}
+header,footer,.row,nav,button,a,.logo,.tags,.mark,.zoom,.controls{display:flex;align-items:center}
+header,footer,.row,.tags{justify-content:space-between;gap:12px}
+header{height:74px}
+.logo{font-size:23px;font-weight:950;letter-spacing:3px;font-style:italic;gap:25px}
+.logo::before{content:"";height:19px;width:5px;margin-left:4px;transform:skew(-19deg);background:#ff4938;box-shadow:8px 0 #e5392d,16px 0 #b3281f}
+.logo small{color:var(--muted);font:600 12px -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:1px}
+a,button{gap:9px;justify-content:center;cursor:pointer;font-family:inherit;font-size:14px;font-weight:600;letter-spacing:.01em;color:inherit;background:transparent;border:0;text-decoration:none;padding:10px 13px;border-radius:8px}
+a:hover,button:hover{background:#242a34}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+nav,.controls{gap:6px}
+nav a,.zoom{color:#c8d1df}
+.play{background:#e8f4ff;color:#08101b}
+.play:hover{background:#b3e3ff}
+.play:before,#cue:before{content:"";width:0;height:0;border-left:10px solid;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.grid{display:grid;grid-template-columns: minmax(0,1fr) clamp(230px,20vw,306px);gap:clamp(18px,2.1vw,36px)}
+#compare{position:absolute;inset:0}.stage{position:relative;overflow:hidden;isolation:isolate;border-radius:13px;width:100%;aspect-ratio:16/9;background:#0e1016}
+.layer,.tags,.scrub,video{position:absolute;inset:0;width:100%;height:100%}
+.layer{overflow:hidden}
+.layer img{position:absolute;max-width:none;display:block}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.tags{height:fit-content;padding:clamp(12px,1.3vw,24px);pointer-events:none}
+.tags span{font-size:13px;letter-spacing:.045em;font-weight:650;background:#06090ed9;padding:7px 11px;border:1px solid #ffffff26;border-radius:7px}
+.tags span+span{color:#abe5ff}
+.mark{position:absolute;left:var(--split);top:0;bottom:0;background:white;justify-content:center;box-shadow:0 0 8px #0009;width:2px;pointer-events:none;transform:translateX(-1px)}
+.mark b{position:absolute;width:39px;height:39px;border-radius:50%;background:#fff;box-shadow:0 2px 13px #0008;display:grid;place-items:center}
+.mark svg{height:24px;width:24px}
+.scrub{appearance:none;-webkit-appearance:none;opacity:0;margin:0;cursor:ew-resize;touch-action:pan-y}
+.scrub::-webkit-slider-thumb{-webkit-appearance:none;width:1px;height:100%}
+.scrub::-moz-range-thumb{width:1px;border:none}
+.stage:has(input:focus-visible){outline:2px solid var(--sky);outline-offset:3px}
+.stage:has(input:focus-visible) .mark b{background:var(--sky)}
+video{background:#06080b}
+[hidden]{display:none!important}
+.row{margin:13px 0 18px;flex-wrap:wrap}
+.controls{border-radius:10px;background:#151921;padding:4px}
+.controls button{font-size:13px;color:var(--muted);padding:8px 12px}
+.controls button[aria-pressed=true]{color:white;background:#323b48}
+.zoom{font-size:13px}
+.zoom svg{width:17px}
+.zoom[aria-pressed=true]{color:var(--sky)}
+#cue{color:var(--sky);font-size:13px;min-height:38px}
+#cue:before{border-left-width:8px;border-top-width:5px;border-bottom-width:5px}
+#cue[aria-pressed=true]:before{display:none}
+h1{font-size:clamp(24px,2.18vw,41px);font-weight:680;line-height:1.13;letter-spacing:-.036em;margin:0 0 10px}
+p{margin:0;font-size:clamp(15px,1.13vw,20px);line-height:1.51;color:#bdc6d3;max-width:76ch}
+aside h2{color:#abb8ca;font-size:11.5px;text-transform:uppercase;letter-spacing:.15em;margin:2px 0 12px;display:flex;justify-content:space-between}
+#list{display:grid;gap:5px}
+#list button{gap:14px;justify-content:flex-start;padding:7px 9px;border-radius:9px;position:relative;color:#c0c8d6;text-align:left;border:1px solid transparent;letter-spacing:0;font-size:clamp(13px,1.08vw,17px)}
+#list button[aria-pressed=true]{color:#fff;background:#172230;border-color:#304762}
+#list button[aria-pressed=true] img{outline:1px solid #99d5ff}
+#list img{width:32%;border-radius:5px;aspect-ratio:16/9;object-fit:cover}
+footer{margin-top:24px;border-top:1px solid var(--border);padding-top:16px;color:#99a6b8;font-size:13px;line-height:1.5}
+footer small{font-size:inherit}
+footer a{color:var(--sky);font-size:inherit;white-space:nowrap}
+@media(max-width:1060px){main{padding:0 11px}.grid{grid-template-columns:1fr}#list{grid-template-columns:repeat(4,1fr)}#list button{flex-direction:column;align-items:flex-start;gap:8px}#list img{width:100%}aside h2{margin-bottom:5px}header{height:62px}}
+@media(max-width:700px){main{width:100%}header{height:56px}.logo{font-size:18px;letter-spacing:2px;gap:20px}.logo small,nav a{display:none}.row{gap:6px;margin:9px 0 15px}.row button,nav button{font-size:12px;padding:8px 9px}.tags span{font-size:11px;padding:5px 8px}.mark b{width:32px;height:32px}.controls{gap:1px}.controls button{font-size:12px;padding:7px 9px}#cue{margin-left:auto}.grid{gap:20px}.zoom{gap:6px;font-size:12px}#list{grid-template-columns:1fr 1fr}#list button{padding:6px 6px 9px}footer{flex-wrap:wrap;gap:6px}footer a{padding-left:0}h1{font-size:23px}.stage{border-radius:9px}}
+</style>
+<main>
+<header><div class="logo">YORU<small>1.9.9 &nbsp; / &nbsp; TOKYO EXPRESSWAY</small></div><nav><a href="https://github.com/LeonTOfficial/yoru/releases/tag/v1.9.9">Spiel herunterladen ↗</a><button class="play" id="film">Nachtfahrt mit Ton · 0:26</button></nav></header>
+<div class="grid">
+<section>
+<div class="stage">
+<div id="compare">
+<div class="layer"><img id="new" alt=""></div>
+<div class="layer" id="before"><img id="old" alt=""></div>
+<div class="tags"><span id="left">1.9.8</span><span id="right">1.9.9</span></div>
+<div class="mark" id="mark"><b><svg viewBox="0 0 24 24" fill="none" stroke="#101720" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></b></div>
+<input class="scrub" id="slider" type="range" min="0" max="100" value="50" aria-label="Bildteiler zwischen Version 1.9.8 und 1.9.9">
+</div>
+<video id="video" controls playsinline preload="none" hidden src="Nachtfahrt-199.mp4"></video>
+</div>
+<div class="row"><div class="controls" role="group" aria-label="Bildanzeige"><button id="a">1.9.8</button><button id="both">Vergleich</button><button id="b">1.9.9</button></div>
+<button class="zoom" id="zoom"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6 10h8M10 6v8"/></svg><span id="zoomText"></span></button>
+<button id="cue"></button></div>
+<div aria-live="polite"><h1 id="title"></h1><p id="caption"></p></div>
+</section>
+<aside><h2>Neu in 1.9.9 <span id="counter"></span></h2><div id="list"></div></aside>
+</div>
+<footer><small>Zieh die weiße Linie über das Bild. Links siehst du 1.9.8, rechts 1.9.9. Beide Aufnahmen stammen aus derselben Spielsituation.</small><a href="Unterbodenlicht-199.html">Lichtfarben vergleichen ↗</a></footer>
+</main>
+<script>
+const data=[{"tab": "Lkw-Front", "title": "Getrennte Scheinwerfer und ein tiefer Kühlergrill", "detail": "Zieh die Trennlinie über den Kühlergrill. Jetzt sind die einzelnen Leuchten, die Rippen im Grill, die Scheibenwischer und das Kennzeichen erkennbar.", "sec": 9, "zoom": 2, "fx": 0.47, "fy": 0.47, "close": 0, "old": "bilder/lkw-198.jpg", "new": "bilder/lkw-199.jpg"}, {"tab": "Reifengischt", "title": "Wasser fächert sich hinter den Rädern auf", "detail": "Bei gut 100 km/h sprüht das Wasser seitlich weg und löst sich in feinen Nebel auf. Schau auch hinter die vorausfahrenden Autos.", "sec": 5, "zoom": 1.8, "fx": 0.5, "fy": 0.75, "close": 0, "old": "bilder/gischt-198.jpg", "new": "bilder/gischt-199.jpg"}, {"tab": "Instrumente", "title": "Die drei Zusatzanzeigen arbeiten mit", "detail": "Die Zeiger links vom Lenkrad zeigen die Kraftverteilung zur Vorderachse, die Öltemperatur und den Ladedruck. Die runden Zifferblätter schließen sauber mit dem Gehäuse ab.", "sec": 0, "zoom": 5, "fx": 0.37, "fy": 0.715, "close": 1, "old": "bilder/instrumente-198.jpg", "new": "bilder/instrumente-199.jpg"}, {"tab": "Rückspiegel", "title": "Der Boost leuchtet im Spiegel auf", "detail": "Am unteren Rand des Rückspiegels siehst du den warmen Lichtschein der Auspuffflamme. Im Film erscheint er beim Beschleunigen kurz nach dem Motorstart.", "sec": 2.35, "zoom": 3.8, "fx": 0.186, "fy": 0.265, "close": 1, "old": "bilder/spiegel-198.jpg", "new": "bilder/spiegel-199.jpg"}, {"tab": "Bremslicht & Blinker", "title": "Bremsen und links blinken", "detail": "Die Bremslichter werden heller. Unter dem linken Rücklicht leuchtet der Blinker. Er startet nur per Taste und geht aus, sobald du nach dem Spurwechsel wieder gerade fährst.", "sec": 21, "zoom": 2.3, "fx": 0.54, "fy": 0.615, "close": 0, "old": "bilder/bremslicht-198.jpg", "new": "bilder/bremslicht-199.jpg"}, {"tab": "Nebenstraßen", "title": "Verkehr auf der parallelen Rampe", "detail": "Achte auf die obere Bildhälfte bei Kilometer 7,4. Dort fahren jetzt Autos über die Nebenfahrbahn. Ihre Scheinwerfer wandern mit ihnen über den Asphalt.", "sec": 12, "zoom": 1.95, "fx": 0.32, "fy": 0.27, "close": 0, "old": "bilder/rampe-198.jpg", "new": "bilder/rampe-199.jpg"}, {"tab": "Regen & Wischer", "title": "Der Wischer zieht einen feinen Wasserfilm", "detail": "Die Tropfen enden an der Scheibenkante. Hinter dem Wischer bleibt kurz ein Lichtschimmer. In der Verfolgeransicht und im Panorama sitzen einzelne Tropfen am Rand der Kamera.", "sec": 0, "zoom": 1.85, "fx": 0.405, "fy": 0.365, "close": 0, "old": "bilder/wischer-198.jpg", "new": "bilder/wischer-199.jpg"}, {"tab": "Boost & Klang", "title": "Die Flamme bleibt beim Schalten an", "detail": "Der LEON GT hält die Flamme bei aktivem Boost auch durch den Gangwechsel. Hör dir beim Beschleunigen den Motor und den Auspuff an. Den Anlasser hörst du am Filmanfang.", "sec": 16, "zoom": 1.7, "fx": 0.345, "fy": 0.678, "close": 0, "old": "bilder/boost-198.jpg", "new": "bilder/boost-199.jpg"}];
+const $=id=>document.getElementById(id);
+const video=$('video'),slider=$('slider');
+const pressed=(button,active)=>button.setAttribute('aria-pressed',String(active));
+let index=0,zoomed=false;
+function split(x){
+  slider.value=x;
+  document.documentElement.style.setProperty('--split',x+'%');
+  $('left').hidden=x<18;$('right').hidden=x>82;$('mark').hidden=x===0||x===100;
+  pressed($('a'),x===100);pressed($('b'),x===0);pressed($('both'),x>0&&x<100);
+  slider.setAttribute('aria-valuetext',x+' % vorher, '+(100-x)+' % nachher');
+}
+function magnify(){
+  const item=data[index],z=zoomed?item.zoom:1;
+  const offset=v=>Math.min(0,Math.max(1-z,.5-v*z))*100+'%';
+  for(let img of [$('new'),$('old')]){
+    img.style.width=z*100+'%';img.style.left=offset(item.fx);img.style.top=offset(item.fy);
+  }
+  pressed($('zoom'),zoomed);
+  $('zoomText').textContent=zoomed?'Gesamtbild':'Detail ansehen';
+}
+function still(){
+  video.pause(); video.hidden=true;$('compare').hidden=false;
+  pressed($('cue'),false);
+  $('cue').textContent='Im Film ab 0:'+String(Math.floor(data[index].sec)).padStart(2,'0');
+}
+function select(i){
+  index=i;const item=data[i];
+  still();
+  $('title').textContent=item.title;$('caption').textContent=item.detail;
+  $('counter').textContent=String(i+1).padStart(2,'0')+' / 08';
+  for(const key of ['old','new']){
+    $(key).src=item[key];$(key).alt=item.tab+' in YORU '+(key==='old'?'1.9.8':'1.9.9');
+  }
+  [...$('list').children].forEach((el,k)=>pressed(el,k===i));
+  zoomed=Boolean(item.close);magnify();split(50);
+}
+function watch(sec){
+  $('compare').hidden=true;video.hidden=false;video.currentTime=sec;
+  $('cue').textContent='Zurück zum Bild';pressed($('cue'),true);
+  video.play().catch(()=>{if(video.error)window.location.href='Nachtfahrt-199.mp4#t='+sec});
+}
+data.forEach((item,i)=>{
+  const button=document.createElement('button'),img=document.createElement('img');
+  img.src=item.new;img.alt='';button.append(img,item.tab);
+  button.onclick=()=>{select(i);if(innerWidth<=1060)$('compare').scrollIntoView({block:'start'})};
+  $('list').append(button);
+});
+slider.oninput=()=>split(Number(slider.value));
+$('a').onclick=()=>{still();split(100)};
+$('both').onclick=()=>{still();split(50)};
+$('b').onclick=()=>{still();split(0)};
+$('zoom').onclick=()=>{still();zoomed=!zoomed;magnify()};
+$('cue').onclick=()=>video.hidden?watch(data[index].sec):still();
+$('film').onclick=()=>watch(0);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!video.hidden)still()});
+select(0);
+</script>
+</html>

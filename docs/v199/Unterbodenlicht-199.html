@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YORU · Unterbodenlicht am LEON GT</title>
+<style>
+*{box-sizing:border-box}
+body{background:#07090e;color:#f5f7fb;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0;color-scheme:dark;display:grid;place-items:center;min-height:100svh}
+main{width:min(100%,1820px,max(870px,calc((100svh - 202px) * 1.7778)));padding:0 20px}
+header,footer,.row,.modes,.tones,button,a{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between;gap:14px}
+header{height:66px}
+strong{font-size:21px;letter-spacing:3px;font-weight:950;font-style:italic;display:flex;align-items:center}
+strong:before{content:"";background:#ff4938;transform:skew(-19deg);height:18px;width:5px;margin:0 23px 0 3px;box-shadow:7px 0 #e63629,14px 0 #b72b26}
+small,footer{font-size:13px;font-weight:500;letter-spacing:.15px;color:#a6afc0}
+figure{margin:0;position:relative;background:#0d121c;aspect-ratio:16/9;border-radius:12px;overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;inset:auto 0 0;padding:52px 3% 2.4%;background:linear-gradient(transparent,#03060de0);display:flex;align-items:center;gap:12px;pointer-events:none}
+figcaption output{font-size:clamp(22px,3.8vw,42px);font-weight:680;letter-spacing:-.04em}
+figcaption span{font-size:12px;color:#d4deef;font-weight:600;letter-spacing:.16em}
+.row{margin:18px 0;flex-wrap:wrap}
+h1{font-size:19px;letter-spacing:-.02em;margin:0}
+button,a{cursor:pointer;background:transparent;color:inherit;border:0;text-decoration:none;font:inherit;font-weight:540;justify-content:center;min-height:40px;padding:8px 13px;border-radius:8px;gap:9px}
+button{color:#b0b8c5;border:1px solid transparent}
+button:hover,a:hover{background:#1b2130;color:white}
+button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.modes{padding:3px;background:#141821;border-radius:10px}
+.modes button{min-height:32px;font-size:13px}
+.modes [aria-pressed=true]{color:#111722;background:#edf2fc}
+.tones{gap:4px;flex-wrap:wrap}
+.tones [aria-pressed=true]{color:white;border-color:#687387;background:#171d29}
+.tones i{width:15px;height:15px;display:inline-block;border-radius:100%;background:var(--tone);box-shadow:0 0 12px color-mix(in srgb,var(--tone) 56%,transparent)}
+.tones button:first-child i{border:1px solid #99a2b3;background:linear-gradient(-45deg,transparent 45%,#99a2b3 46% 54%,transparent 55%);box-shadow:none}
+footer{padding:8px 0 12px;border-top:1px solid #232937;line-height:1.55}
+a{color:#e0eaff;flex:none;margin-right:-10px}
+@media(max-width:850px){.row{justify-content:center}.tones{justify-content:center}header{height:55px;gap:4px}header a{padding-right:0}main{padding:0 12px}.tones button{font-size:14px;padding:8px}.tones{width:100%}footer{flex-wrap:wrap;justify-content:center;text-align:center;gap:2px}h1{display:none}figcaption{padding:12% 4% 2.5%}figcaption span{display:none}}
+@media(max-width:540px){figure{aspect-ratio:1.18}header small,.return{display:none}.modes button{padding:7px 10px}.tones{display:grid;grid-template-columns:repeat(3,1fr)}.tones button{justify-content:flex-start}}
+</style>
+<main>
+<header><a aria-label="Zum Vergleich" href="./" style="padding-left:0"><strong>YORU</strong><span class="return">‹ Vergleich</span></a><small>1.9.9 &nbsp; / &nbsp; TOKYO EXPRESSWAY</small>
+<div class="modes" role="group" aria-label="Fahrbahn und Perspektive"><button>Nass</button><button>Trocken</button><button>Regenfahrt</button></div></header>
+<figure><img id="car" alt="LEON GT"><figcaption><output id="paint" aria-live="polite"></output><span> / &nbsp; LEON GT</span></figcaption></figure>
+<div class="row"><h1>Unterbodenlicht</h1><div class="tones" role="group" aria-label="Farbe">
+<button><i></i>Aus</button><button style="--tone:#65aaff"><i></i>Eisblau</button><button style="--tone:#b377ff"><i></i>Violett</button>
+<button style="--tone:#ffb142"><i></i>Bernstein</button><button style="--tone:#ff5145"><i></i>Rot</button>
+<button style="--tone:#555bff"><i></i>Saphirblau</button></div></div>
+<footer><span>Im Spiel wählst du die Farbe unter Bild &amp; Wetter → Unterbodenlicht. Mit U oder L3 schaltest du es ein und aus.</span><a href="Nachtfahrt-199.mp4">▶ &nbsp; Nachtfahrt mit Ton · 0:26</a></footer>
+</main>
+<script>
+const photos=[["bilder/licht-nass-0.jpg", "bilder/licht-nass-1.jpg", "bilder/licht-nass-2.jpg", "bilder/licht-nass-3.jpg", "bilder/licht-nass-4.jpg", "bilder/licht-nass-5.jpg"], ["bilder/licht-trocken-0.jpg", "bilder/licht-trocken-1.jpg", "bilder/licht-trocken-2.jpg", "bilder/licht-trocken-3.jpg", "bilder/licht-trocken-4.jpg", "bilder/licht-trocken-5.jpg"], ["bilder/licht-regen-0.jpg", "bilder/licht-regen-1.jpg", "bilder/licht-regen-2.jpg", "bilder/licht-regen-3.jpg", "bilder/licht-regen-4.jpg", "bilder/licht-regen-5.jpg"]];
+const modes=document.querySelectorAll('.modes button'), tones=document.querySelectorAll('.tones button');
+const car=document.getElementById('car'), paint=document.getElementById('paint');
+let mode=0,tone=1;
+function refresh(){
+  car.src=photos[mode][tone];
+  car.alt='LEON GT · '+modes[mode].textContent+' · Unterbodenlicht '+tones[tone].textContent;
+  paint.textContent=tones[tone].textContent;
+  modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+  tones.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===tone)));
+}
+modes.forEach((b,i)=>b.onclick=()=>{mode=i;refresh()});
+tones.forEach((b,i)=>b.onclick=()=>{tone=i;refresh()});
+refresh();
+</script></html>
