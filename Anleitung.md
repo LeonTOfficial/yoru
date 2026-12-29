@@ -1,10 +1,36 @@
-# YORU 1.9.9 · Tokyo Expressway
+# YORU 1.10.0 · Minato Bay
 
-**Nachtfahrt in Shibaura** · Wähle Nacht und Regen. Auf der Fahrbahn wechseln sich raue Stellen, feuchter Asphalt und spiegelnde Pfützen ab. Achte auf den ersten 500 Metern auf die Schilder vor den Läden, die Fensterfronten und die Lichtspiegelungen im Asphalt. Ab Kilometer 1 siehst du in der hohen Kamera die hellen Pflastersteine der Uferwege und die Straßen unter der Hochstraße. Die Grafik läuft direkt über Metal.
+Öffne **YORU 1.10.0.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Im Hauptmenü wählst du unter **Strecke** den Eintrag **Minato Bay**, direkt nach Tokyo Expressway. Stelle **Freie Fahrt**, **Nacht** und **Regen** ein. Mit **Enter** oder **A** startest du. Diese Version wird manuell aktualisiert.
 
-Öffne **YORU 1.9.9.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Du kannst direkt mit **Enter** oder **A** losfahren. Die App speichert Einstellungen und Bestwerte getrennt von 1.8.1. Version 1.9.9 wird manuell installiert und sucht nicht nach Updates.
+## Deine erste Runde
 
-## Neu in 1.9.9
+Fahre die Runde zuerst mit dem LEON GT. Lass den Verkehr auf einer niedrigen Stufe, damit du an der ersten Abzweigung Platz zum Einlenken hast. Bleib beim nächsten Versuch auf der Hauptstrecke und nimm das Formula Race Car. Die drei Abzweigungen kannst du in jeder Runde neu kombinieren.
+
+| Beginn der Trennung | Abzweigung | Einlenken | Tempo zur Orientierung | Zusätzlicher Weg |
+|---|---|---|---|---|
+| km 0,30 | Akari · Leuchtreklamen und Kino | links ab etwa km 0,10 | 90 km/h | 218 m |
+| km 4,60 | Misaki · Tor am Wasser und Leuchtturm | links ab etwa km 4,40 | 100 km/h | 139 m |
+| km 5,60 | Shinkō · Rohrbrücken und Tanklager | rechts ab etwa km 5,40 | 90 km/h | 256 m |
+
+Die Kilometerangaben beziehen sich auf die Hauptstrecke. Nach einem Umweg ist die gefahrene Distanz größer. Orientiere dich dann an den grünen Tafeln und der Entfernungsanzeige. Wechsle auf die Seite des Pfeils, sobald sich die Fahrbahn öffnet, und lenke vor der Trennwand in die Ausfahrt. Mit **Q** und **E** setzt du den Blinker. Du steuerst das Auto weiterhin selbst. Ist die Ausfahrt schon vorbei, fahre geradeaus und versuche es in der nächsten Runde.
+
+Die Hauptrunde ist 8,000 km lang. Mit allen drei Umwegen fährst du rund 8,613 km. Über die Hängebrücke geht es am Containerhafen vorbei und durch den 800 Meter langen Tunnel. Hinter dem Industriegebiet führt der Weg über die Uferstraße mit Blick auf das Riesenrad zum Ziel. Die Zeitmessung hat drei Sektoren. Nach dem Zurücksetzen startet die nächste gültige Zeitnahme an der Startlinie.
+
+## Zusammen fahren
+
+- Drücke im Hauptmenü **P** oder wähle **KI-Begleiter** und dann das gewünschte Auto. Die Auswahl wechselt zurück auf **Aus**, wenn du alle Modelle durchgeschaltet hast.
+- Starte die **Freie Fahrt**. Ein kurzer Druck auf **H** oder **LB / L1** wechselt die Reihenfolge, sobald der Verkehr es zulässt. An Abzweigungen versucht der Begleiter, deinen Weg mitzufahren. Entscheidest du dich sehr spät, kann er auf der Hauptstrecke bleiben und dich beim Einfädeln wieder treffen.
+- Der Begleiter fährt auch auf den vier weiteren Strecken. Herausforderungen fährst du allein. Bei einem WLAN-Spiel hat der zweite Spieler Vorrang.
+
+## Kameras und Fahrzeuge
+
+Drücke **C** oder **Y / Dreieck**. Die Reihenfolge ist Verfolger, Panorama, Vogelperspektive, Außen · Flanke, Motorhaube, Cockpit und Tiefer Sitz. Mit dem rechten Stick kannst du dich umschauen. Unter niedrigen Bauwerken sinken die hohen Kameras ab.
+
+Du kannst sieben Fahrzeuge wählen. Im **Formula Race Car** siehst du die Vorderräder, den Halo und das Lenkrad mit seinen Drehreglern und Schaltleuchten. Das **1990s Tuner Coupe** trägt die Zusatzanzeigen seitlich am Armaturenbrett. Der **Drift Sedan** bietet mehr Leistung und lässt sich leichter querstellen. Beim **LEON GT** bleiben die runden Rücklichter und das klassische Cockpit erhalten.
+
+Bei aktiviertem Regler **Bewegungsunschärfe** verwischen die rotierenden Felgen auf Minato Bay und Tokyo Expressway in den höheren Grafikstufen. Bei null bleiben die Speichen scharf.
+
+## Tokyo Expressway
 
 Aktiviere den Blinker vor einem Spurwechsel mit **Q** für links oder **E** für rechts. Wenn du zur angezeigten Seite gefahren bist und die Spur wieder hältst, erlischt er automatisch. Drücke die gleiche Taste erneut, um ihn vorher auszuschalten. Beim Ausschalten des Motors rollt das Auto weiter. Du kannst weiterhin bremsen und lenken. Unter **Einstellungen → Bild & Wetter → Unterbodenlicht** stehen Eisblau, Violett, Bernstein, Rot und Saphirblau zur Wahl. Beim ersten Einschalten leuchtet der Unterboden eisblau. Mit **U** oder **L3** schaltest du die zuletzt gewählte Farbe aus und wieder ein. Hast du O, Q, E oder U anders belegt, halte zusätzlich **⌥** gedrückt.
 
@@ -12,7 +38,7 @@ Im LEON GT auf der Tokyo Expressway zeigen die drei linken Instrumente die Kraft
 
 In der Panoramakamera siehst du den Verkehr unter der Hochstraße und auf den parallelen Rampen besonders gut, zum Beispiel bei Kilometer 7,4. Du kannst die Verkehrsdichte im Menü verändern.
 
-## Nachtfahrt in 1.9.9
+## Nachtfahrt in Shibaura
 
 Wähle für den ersten Abschnitt **Nacht** und **Starkregen**. Wechsle mit **C** in die tiefe Ansicht. Kurz vor der ersten großen Linkskurve, bei 0,45 km, fällt die rote Leuchtreklame rechts ins Wasser auf der Fahrbahn. Wenn du anhältst, siehst du die Kreise einzelner Tropfen. Unter dem Tunneldach bleiben die Fahrspuren trocken.
 
@@ -47,7 +73,7 @@ Beim ersten Start fährst du den LEON GT in der Verfolgeransicht bei Nacht und R
 
 Für die Kurve aus der Nachtaufnahme wähle **6,97 km · Tatsumi** (im Menü gerundet auf 7,0 km) und **Nass**. Für die Flusskurve drücke ab dem ersten Startpunkt einmal **Tab** und wähle **Regen**. **N** wechselt das Wetter während der Fahrt.
 
-In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Verfolger, Panorama, Motorhaube und Cockpit um.
+ In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Verfolger, Panorama, Motorhaube und Cockpit um.
 
 - **3,17 bis 3,83 km** · Im Tunnel lässt der Niederschlag auf der Scheibe nach. Der Asphalt am Ausgang spiegelt wieder die Außenbeleuchtung.
 - **4,12 bis 4,88 km** · Nach dem grünen P-Schild links halten und früh bremsen. Der beleuchtete Rastplatz Shibaura liegt bei 4,5 km. Vor dem Ende der breiten Fläche nach rechts einfädeln. Die anderen sichtbaren Rampen gehören zur Kulisse.
@@ -72,10 +98,11 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 
 ## Strecken
 
-**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen vier fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
+**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen fünf fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
 
 | Strecke | Vorschlag für die erste Fahrt |
 |---|---|
+| Minato Bay | Bei Nacht dem ersten Pfeil links in die Gasse folgen. Auf der Hängebrücke zur Kamera Außen · Flanke wechseln. |
 | Kurobe-Tal | Bei Tag unter dem Bahnviadukt hindurchfahren. Nach dem Tunnel links zur Staumauer schauen. |
 | Tokyo Expressway | Bei Nacht und Regen an den Leuchtreklamen vorbei. Nach dem Tunnel links zum Rastplatz Shibaura fahren. |
 | Sagami-Küste | Bei Abendsonne am Leuchtturm vorbei über die weiße Bogenbrücke. Auf der Nebenstrecke liegen Fischerhäuser. Bei Kilometer drei siehst du links auf dem Wasser die Windräder. |
@@ -90,7 +117,7 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 
 ## Tacho im LEON GT
 
-Das linke Rundinstrument zeigt die Geschwindigkeit, das rechte die Motordrehzahl. Im kleinen Fenster unter dem Geschwindigkeitszeiger siehst du die km/h in Weiß und den Gang in Orange. In Tokyo zeichnet das Spiel die Skalen und Zeiger direkt in der Auflösung des Spielfensters. Nach einer Kollision geht die Instrumentenbeleuchtung kurz aus und flackert beim Wiederanlaufen.
+Das linke Rundinstrument zeigt die Geschwindigkeit, das rechte die Motordrehzahl. Im kleinen Fenster unter dem Geschwindigkeitszeiger siehst du die km/h in Weiß und den Gang in Orange. Auf den beiden Hafenstrecken zeichnet das Spiel die Skalen und Zeiger direkt in der Auflösung des Spielfensters. Nach einer Kollision geht die Instrumentenbeleuchtung kurz aus und flackert beim Wiederanlaufen.
 
 ## Licht und Regen
 
@@ -155,7 +182,7 @@ Unter **Fahrgefühl** kannst du mit „Sanft“, „Standard“ und „Sport“ 
 
 ## 3D-Cockpit, Regen und Klang
 
-Mit **C** wechselst du zwischen Verfolgerkamera, Panorama, Motorhaube und Cockpit. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
+Mit **C** wechselst du durch die sieben Perspektiven. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
 
 Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
 
@@ -194,5 +221,5 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Schwere Unfälle beenden die Fahrt. Mit **R** startest du wieder mit intaktem Auto. Die detaillierte Blechverformung und die Risse der älteren Strecken sind in Tokyo nicht dargestellt.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Die Spielstände von YORU 1.9.9 bleiben getrennt von der installierten 1.8.1. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Diese Ausgabe verwendet das lokale Profil der vorherigen Tokyo-Expressway-Version. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 

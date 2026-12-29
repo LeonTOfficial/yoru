@@ -1,4 +1,28 @@
-# Materialien und Umgebungslicht in YORU 1.9.9
+# Materialien und Umgebungslicht in YORU 1.10.0
+
+## Minato Bay
+
+Die Bucht ist eine fiktive Rundstrecke. Ihr Verlauf, die drei Nebenstrecken und das Höhenprofil werden aus Kurven und Messpunkten erzeugt. Die beiden Straßenberechnungen für Fahrphysik und Metal-Grafik nutzen dieselbe Form. Brücke, Containerterminal, Fähren, Tunnelanlage, Küstenhang, Dorf, Industrieanlagen, Geschäfte, Riesenrad und die Lichtquellen sind lokale 3D-Geometrie. Die Schilder entstehen unter anderem mit `scripts/MinatoBoards.swift` und `Model/MinatoSigns.cpp`.
+
+Die Lichtstimmung verwendet die unten genannten lokalen Himmelspanoramen. Felsstrukturen verbinden den Gesteinsscan mit einem berechneten Bewuchs. Auf nassem Asphalt und im Hafenwasser werden Teile der Szene aus gespiegelten Kameras gerendert. Auf Glas und Lack ergänzen gerichtete Reflexionen die Lichtquellen. Die Bewegungsunschärfe an den Rädern folgt der Drehachse. Der stehende Bremssattel bleibt getrennt.
+
+## Fahrzeuge
+
+Die drei folgenden Vorlagen stammen von Mint. Die verlinkten Modellseiten geben für die Ausgangsmodelle [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) an.
+
+| Ausgangsmodell | Umsetzung |
+|---|---|
+| [Formula Race Car](https://mint.gg/free-3d-models/formula-race-car) | Querschnitte, Radstand und Proportionen als Ausgangspunkt für die neu modellierte Karosserie, Radaufhängungen, Flügel, Halo, Innenraum, Spiegel und Reifen |
+| [1990s Tuner Coupe](https://mint.gg/free-3d-models/1990s-tuner-coupe) | Neu aufgebaute Karosserie mit eigener Verglasung, Beleuchtung, Felgen, Instrumenten und Innenraum |
+| [Drift Sedan](https://mint.gg/free-3d-models/drift-sedan) | Eigenständige Netze für Karosserie, Fahrwerk, Licht, Cockpit und Anbauteile |
+
+Die App lädt die daraus erstellten Spielmodelle und Texturen. Sie enthält weder das Archiv noch die drei GLB-Dateien. Die Angabe CC0 bezieht sich auf das jeweilige Ausgangswerk. Eine Freigabe fremder Marken, Fahrzeugdesigns oder sonstiger Rechte ist damit nicht zugesichert.
+
+Der LEON GT entwickelt das bestehende Fahrzeugmodell mit eigenen Leuchten, Flächen, Flügel, Schürzen und Lackgrafik weiter. Sein Aufbau basiert auf der früheren Fahrzeuggeometrie des Projekts und den bereitgestellten Ansichten. Die Instrumentierung dient auch als Ausgangspunkt für verwandte Cockpits. Die Referenzbilder und Videos sind nicht in der App enthalten.
+
+Die zwölf Fahrzeugtypen des Straßenverkehrs entstehen prozedural in `Model/Coachwork/Traffic`. Die vormals starren Bestandteile sind für Karosserie, Scheiben, Scheinwerfer, Radnaben und Reifen getrennt aufgebaut.
+
+## Tokyo Expressway
 
 Für den Tokyo Expressway berechnet `scripts/Surfaces.cpp` vier eigene, nahtlos wiederholbare Texturen. Sie enthalten die Oberflächenneigung von Betonguss und Asphaltkörnern, Ablaufspuren, Mulden, Längsrillen und das Blattwerk der Straßenbäume. Der Belag kombiniert die Gesteinskörnung mit dem vorhandenen Asphalt von Poly Haven. Unterschiedliche Filterstufen dämpfen feine Details in der Ferne. Die Lackschicht der Autos spiegelt das Licht über der Pigmentstruktur.
 
@@ -22,7 +46,6 @@ Die Frontpartien, Lüftungskanäle, Lichtleiter und Innenräume von RAIJIN R6, A
 
 In YORU 1.6 entstehen die acht Pkw, die vier Nutzfahrzeuge, Kräne, das Riesenrad, die Hochbahn und die Bäume prozedural aus eigener Geometrie. Es wurden für diese Erweiterung keine fremden Fahrzeugdateien oder Videos eingebunden.
 
-Die Karosserie, das Interieur, die Felgen und die Instrumente des LEON GT wurden anhand bereitgestellter Fahrzeugansichten modelliert. Lackgrafik, Zifferblätter und Bedienelemente wurden eigens angelegt. Die Referenzbilder und Videos sind nicht in der App enthalten.
 
 Alle folgenden Texturen und Panoramen von [Poly Haven](https://polyhaven.com/) liegen lokal in der App. Die Originaldateien stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Die [Lizenzangaben von Poly Haven](https://polyhaven.com/en/license) gelten unabhängig von der Spiellizenz.
 
