@@ -1,8 +1,81 @@
-# YORU 1.10.0 · Minato Bay
+# YORU 1.12.2 · Licht und Landschaft
 
-Öffne **YORU 1.10.0.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Im Hauptmenü wählst du unter **Strecke** den Eintrag **Minato Bay**, direkt nach Tokyo Expressway. Stelle **Freie Fahrt**, **Nacht** und **Regen** ein. Mit **Enter** oder **A** startest du. Diese Version wird manuell aktualisiert.
+Öffne **YORU 1.12.2.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Diese Version hat ein eigenes Profil für Einstellungen und Rekorde. Ältere Spielstände bleiben erhalten. Die App sucht nicht automatisch nach Updates.
 
-## Deine erste Runde
+Entpacke das ZIP und ziehe die App in den Ordner **Programme**. Sie ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren. Du findest das Spiel und die Prüfsummen im [offiziellen GitHub-Release](https://github.com/LeonTOfficial/yoru/releases/tag/v1.12.2).
+
+## Was sich am Bild geändert hat
+
+Alle sechs Strecken verwenden eine gemeinsame Farbabstimmung für Tageslicht, Nacht und Nässe. Das neue Licht setzt Glanzkanten auf die Karosserie. Die Straße zeigt die Struktur des Asphalts und auf nasser Fahrbahn die Unterschiede zwischen Spurrillen und Wasserflächen.
+
+Auf Aonami 27 steht bei Kilometer 1,38 rechts neben der ersten Brücke ein Leuchtturm. In der Nacht streicht sein Licht über das Wasser. Bei Tageslicht siehst du die felsigen Inseln und die gestaffelten Berge besonders gut. Auf den Stadtautobahnen lohnen sich die Abendstunden mit beleuchteten Fenstern und nassem Asphalt. Probiere Kurobe für einen Blick auf die Berge bei Tag.
+
+Die Grafikänderungen greifen automatisch. Deine Auswahl für Auflösung und Kantenglättung kannst du weiterhin im Menü ändern.
+
+## Sofort auf die Küstenstraße
+
+Beim ersten Start ist **Aonami 27** mit dem **VELTRA V27**, einem KI-Begleiter und freier Straße ausgewählt. Drücke **Enter**, dann halte **W und Umschalt**. Am Gamepad hältst du **RT / R2 und RB / R1**. Die Automatik schaltet selbst hoch. Bei manueller Schaltung musst du bis in den höchsten Gang schalten, um weiter zu beschleunigen.
+
+In der freien Fahrt haben **Formula Race Car** und **VELTRA V27** hier unbegrenzten Boost und kein festes Tempolimit. Der Boost funktioniert schon aus dem Stand. Bremse oder lass das Gas los, um den Schub zu unterbrechen. Bei hohem Tempo hilft die Lenkung in den Kurven. Du kannst weiterhin die Spur wechseln und mit Leitplanken oder anderen Fahrzeugen kollidieren.
+
+Alle zwölf Kilometer wiederholt sich der Küstenabschnitt. Die Gesamtdistanz läuft weiter. Bei ausgeschaltetem Verkehr steht oben rechts die Rundennummer. Die Runde hat kein Ziel und kein Zeitlimit. Im WLAN und in Herausforderungen gelten die regulären Fahrzeuggrenzen. **P** wechselt den Begleiter. **Tab** stellt im Hauptmenü auf Aonami 27 die freie Straße mit beiden Formelwagen wieder her.
+
+## 4K und Bildrate
+
+Das neue Profil startet mit **4K UHD**, automatischer Kantenglättung und ausgeschalteter dynamischer Auflösung. Auf den drei neueren Strecken kombiniert die Automatik bei festem 4K die zeitliche Kantenglättung mit vierfachem MSAA. Die tatsächliche Auflösung hängt von der verfügbaren Fenstergröße ab. Auf einem 4K-Monitor erreichst du die volle Fläche im Vollbild mit **Ctrl + Cmd + F**.
+
+Unter **Einstellungen → Bild & Wetter → 4K-Bildrate** wählst du 30 FPS, 60 FPS oder die Monitorfrequenz. Der Wert legt die Zielbildrate fest. Der Zähler während der Fahrt misst die tatsächlich angezeigten Bilder. 30 FPS setzen voraus, dass der Mac im Mittel alle 33,3 Millisekunden ein Bild fertigstellt. Aufwendige Szenen, Wärme und parallel laufende Spiele können zu langsameren Bildern führen.
+
+## Fahrt im Gewitter
+
+Wähle die **Tokyo Expressway**, den **LEON GT**, die Tageszeit **Nacht** und unter **Wetter** den Eintrag **Wetterfronten**. Starte mit **Enter**. Der Regen setzt allmählich ein, am Horizont leuchtet ein Blitz auf und wenig später hörst du den Donner. Nach der stärksten Regenphase ziehen Nebelbänke über die Strecke. Der Asphalt bleibt feucht, wenn die Wolken aufreißen. Die Fronten bewegen sich auch bei stehendem Auto.
+
+Mit **N** wechselst du zwischen Trocken, Nass, Regen, Starkregen und Wetterfronten. Unter **Einstellungen → Bild & Wetter → Gewitterblitze** schaltest du die Lichtblitze aus. Der Donner bleibt über den Regler **Wind, Reifen und Regen** hörbar. Wer eine Fahrt ohne Gewitter möchte, kann eine der vier festen Wetterstufen wählen.
+
+## Zwei neue Abfahrten in Tokyo
+
+**Tab** wechselt im Hauptmenü durch die Startpunkte der Tokyo Expressway. Ab dem ersten Startpunkt führt ein Druck auf Tab zum Beginn der Ausfahrt Sumida. Folge den grünen Tafeln. Orientiere dich nach dem Abbiegen an der Anzeige zum Einfädeln.
+
+| Abfahrt | Links einordnen | Getrennte Fahrbahn | Nach rechts einfädeln | Richttempo |
+|---|---|---|---|---|
+| Sumida | ab km 1,10 | km 1,30 bis 1,80 | bis km 2,00 | 90 km/h |
+| Oshiage | ab km 22,00 | km 22,20 bis 22,70 | bis km 22,90 | 80 km/h |
+
+Die Entfernungen beziehen sich auf die Hauptfahrbahn. Die Rampen führen auf einer eigenen Trasse zurück zur gleichen Autobahn. Mit **Q** und **E** setzt du die Blinker. Du steuerst das Auto selbst.
+
+## Getriebe und Reifen
+
+Unter **Einstellungen → Fahrgefühl** wählst du vor der Fahrt die Reifen. **Straße** ist die Standardmischung für wechselnde Bedingungen. **Sport** bietet auf trockenem Asphalt die beste Haftung. **Regen** verdrängt mehr Wasser und verschleißt auf trockener Straße schneller. Die Belastung und der Wasserfilm werden für jedes Rad einzeln berechnet.
+
+Beim Aquaplaning lässt die Haftung in tieferen Pfützen nach. Nimm Gas weg und vermeide abrupte Lenkbewegungen. Die kleine Anzeige unten zeigt den Gang und den mittleren verbleibenden Reifenzustand. Bei einer neuen Fahrt startest du mit frischen Reifen.
+
+Das Getriebe steht zunächst auf **Automatik**. Bei **Manuell** schaltest du mit der Kommataste einen Gang herunter und mit der Punkttaste einen Gang hoch. Das Spiel blockiert das Zurückschalten bei zu hoher Drehzahl. Kurz vor dem Stillstand legt es den ersten Gang ein. Am Gamepad schaltest du mit **X / Quadrat** herunter und mit **B / Kreis** hoch. Die Menütaste öffnet die Pause.
+
+## Bild und Ton
+
+In Tokyo und Minato siehst du die Lichtkanten des Lacks und weichere Schatten unter den Autos. Auf nassem Asphalt spiegeln sich die Lichter in den Vertiefungen. Für einen direkten Vergleich der Motoren fahre mit dem gleichen Tempo durch den Tunnel und wechsle beim nächsten Versuch das Auto. Mit Kopfhörern hörst du, auf welcher Seite ein Auto vorbeifährt. Im Tunnel verändert sich der Klang mit dem Abstand zur Wand.
+
+## Leons Küstenstraße
+
+Nach **Tokyo Expressway** und **Minato Bay** findest du **Aonami 27** im Streckenmenü. **Tab** stellt dort die beiden Formelwagen bei trockenem Tageslicht, ohne Verkehr und mit Verfolgerkamera bereit. Mit **P** kannst du den Begleiter wechseln. **H** oder **LB / L1** gibt ihm unterwegs das Zeichen, die Reihenfolge zu wechseln. Die Einstellung **Verkehr aus** lässt euch die Straße zu zweit. Mit den drei weiteren Stufen kommen andere Autos hinzu.
+
+| Kilometer | Unterwegs auf Aonami 27 |
+|---|---|
+| 0,00 bis 1,80 | Hinter der ersten Rechtskurve beginnt die lange Gerade über die Korallenbrücke. Hier habt ihr Platz, nebeneinander zu beschleunigen. |
+| 1,80 bis 4,17 | Auf den weiten Linksbogen bei Shiosai folgen die Kiefernkurven. Die Pfeile über der Straße im HUD zeigen Richtung, Abstand und einen Tempovorschlag für die nächste engere Kurve. |
+| 4,17 bis 6,50 | Nach dem 664 m langen Tunnel steigt die Küstenstraße zum 94 m hohen Leon-Pass. |
+| 6,50 bis 9,02 | Vom Falkengrat geht es in mehreren Wechselkurven zurück zum Meer. |
+| 9,02 bis 12,00 | Die Brücke am Windpark hat eine zweite lange Gerade. Nach dem Fischerdorf in der Mizu-Bucht beginnt die Kurvenfolge erneut. Die Fahrt geht ohne Unterbrechung weiter. |
+
+## VELTRA V27
+
+Wähle unter **Sportwagen** den **VELTRA V27**. **V** oder das **Steuerkreuz nach unten** bewegt die Motorhaube im Stand und während der Fahrt. Drückst du erneut, ändert sie ihre Richtung. In der Außenansicht **Flanke** fährt die Kamera bei offener Haube an den V6 heran. **C** oder **Y / Dreieck** wechselt die Kamera.
+
+Gib Gas und halte bei Fahrt **Umschalt** oder **R1 / RB** für den Boost. Die Abgasanlage und der Turbo glühen unter Last und kühlen beim Rollen langsam ab. Auf der Geraden öffnet sich beim Boosten ab etwa 72 km/h die Heckflügelklappe. Bei stärkerem Lenken oder Bremsen schließt sie wieder.
+
+Der V27 hat die Leuchten aus dem Modell. **L** schaltet die Heckleuchten um. **Q / E** setzt den Blinker. Die Schaltanzeige reagiert auf die Drehzahl. Es gibt keine zusätzlichen Scheinwerfer oder Unterbodenbeleuchtung. Für gute Sicht empfiehlt sich Tageslicht.
+
+## Deine erste Runde auf Minato Bay
 
 Fahre die Runde zuerst mit dem LEON GT. Lass den Verkehr auf einer niedrigen Stufe, damit du an der ersten Abzweigung Platz zum Einlenken hast. Bleib beim nächsten Versuch auf der Hauptstrecke und nimm das Formula Race Car. Die drei Abzweigungen kannst du in jeder Runde neu kombinieren.
 
@@ -20,13 +93,13 @@ Die Hauptrunde ist 8,000 km lang. Mit allen drei Umwegen fährst du rund 8,613 k
 
 - Drücke im Hauptmenü **P** oder wähle **KI-Begleiter** und dann das gewünschte Auto. Die Auswahl wechselt zurück auf **Aus**, wenn du alle Modelle durchgeschaltet hast.
 - Starte die **Freie Fahrt**. Ein kurzer Druck auf **H** oder **LB / L1** wechselt die Reihenfolge, sobald der Verkehr es zulässt. An Abzweigungen versucht der Begleiter, deinen Weg mitzufahren. Entscheidest du dich sehr spät, kann er auf der Hauptstrecke bleiben und dich beim Einfädeln wieder treffen.
-- Der Begleiter fährt auch auf den vier weiteren Strecken. Herausforderungen fährst du allein. Bei einem WLAN-Spiel hat der zweite Spieler Vorrang.
+- Der Begleiter fährt auch auf den fünf weiteren Strecken. Herausforderungen fährst du allein. Bei einem WLAN-Spiel hat der zweite Spieler Vorrang.
 
 ## Kameras und Fahrzeuge
 
 Drücke **C** oder **Y / Dreieck**. Die Reihenfolge ist Verfolger, Panorama, Vogelperspektive, Außen · Flanke, Motorhaube, Cockpit und Tiefer Sitz. Mit dem rechten Stick kannst du dich umschauen. Unter niedrigen Bauwerken sinken die hohen Kameras ab.
 
-Du kannst sieben Fahrzeuge wählen. Im **Formula Race Car** siehst du die Vorderräder, den Halo und das Lenkrad mit seinen Drehreglern und Schaltleuchten. Das **1990s Tuner Coupe** trägt die Zusatzanzeigen seitlich am Armaturenbrett. Der **Drift Sedan** bietet mehr Leistung und lässt sich leichter querstellen. Beim **LEON GT** bleiben die runden Rücklichter und das klassische Cockpit erhalten.
+Du kannst acht Fahrzeuge wählen. Im **Formula Race Car** siehst du die Vorderräder, den Halo und das Lenkrad mit seinen Drehreglern und Schaltleuchten. Das **1990s Tuner Coupe** trägt die Zusatzanzeigen seitlich am Armaturenbrett. Der **Drift Sedan** bietet mehr Leistung und lässt sich leichter querstellen. Beim **LEON GT** bleiben die runden Rücklichter und das klassische Cockpit erhalten.
 
 Bei aktiviertem Regler **Bewegungsunschärfe** verwischen die rotierenden Felgen auf Minato Bay und Tokyo Expressway in den höheren Grafikstufen. Bei null bleiben die Speichen scharf.
 
@@ -69,20 +142,21 @@ Mit **J** oder den Pfeilen in der Zeile **Modus** wählst du die Einzelspieler-A
 
 Bei hoher Last siehst du am Auspuff kurze Flammen beim Hochschalten und Gaswegnehmen. Im LEON GT erzeugt **Umschalt** beim Beschleunigen einen längeren Schub. Drücke **C** für die Panoramaansicht. Vor niedrigen Durchfahrten senkt sich die Kamera auf dem Tokyo Expressway.
 
-Beim ersten Start fährst du den LEON GT in der Verfolgeransicht bei Nacht und Regen. Drücke im Hauptmenü mit gewählter Tokyo Expressway **Tab**, um durch 15 Startpunkte zu wechseln. Die kleine Zeile unter der Strecke zeigt den ausgewählten Kilometer und das Viertel. **Enter** startet die Fahrt. Im WLAN startet ihr gemeinsam bei Kilometer 0. Der Streckenkilometer des Einstiegs zählt nicht zur gefahrenen Distanz.
+Drücke im Hauptmenü mit gewählter Tokyo Expressway **Tab**, um durch 15 Startpunkte zu wechseln. Die kleine Zeile unter der Strecke zeigt den ausgewählten Kilometer und das Viertel. **Enter** startet die Fahrt. Im WLAN startet ihr gemeinsam bei Kilometer 0. Der Streckenkilometer des Einstiegs zählt nicht zur gefahrenen Distanz.
 
 Für die Kurve aus der Nachtaufnahme wähle **6,97 km · Tatsumi** (im Menü gerundet auf 7,0 km) und **Nass**. Für die Flusskurve drücke ab dem ersten Startpunkt einmal **Tab** und wähle **Regen**. **N** wechselt das Wetter während der Fahrt.
 
- In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. **C** schaltet zwischen Verfolger, Panorama, Motorhaube und Cockpit um.
+In den ersten Kurven siehst du, wie die Leuchtschilder und Rücklichter über den nassen Asphalt wandern. Wenn du dich einem Lkw näherst, kannst du bei geradem Blick auf die Hecktüren einen schwachen Umriss deiner eigenen Front erkennen. Mit **C** wechselst du zwischen den sieben Kameras.
 
+- **1,10 bis 2,00 km** · Nimm links die Ausfahrt Sumida. Folge der Rampe und fädle dich nach der Trennwand rechts ein.
 - **3,17 bis 3,83 km** · Im Tunnel lässt der Niederschlag auf der Scheibe nach. Der Asphalt am Ausgang spiegelt wieder die Außenbeleuchtung.
-- **4,12 bis 4,88 km** · Nach dem grünen P-Schild links halten und früh bremsen. Der beleuchtete Rastplatz Shibaura liegt bei 4,5 km. Vor dem Ende der breiten Fläche nach rechts einfädeln. Die anderen sichtbaren Rampen gehören zur Kulisse.
+- **4,12 bis 4,88 km** · Nach dem grünen P-Schild links halten und früh bremsen. Der beleuchtete Rastplatz Shibaura liegt bei 4,5 km. Vor dem Ende der breiten Fläche nach rechts einfädeln. Die weiteren Rampen direkt am Rastplatz gehören zur Kulisse.
 - **Ab 5 km** · Bei Tageslicht mit der Einstellung **Nass** kommen die Brückenseile und ihre Spiegelbilder besonders gut zur Geltung.
 - **Ab 7 km** · Mehrere Fahrspuren verengen sich bis auf eine. Im weiteren Verlauf öffnet sich die Trasse wieder. Hinter Shinjuku beginnt der neue Streckenteil.
 - **10 bis 14 km** · Yoyogi, Bahnviadukt am Kanal von Shinagawa, rote Doppelbögen der Kōnan-Brücke und Wohnhäuser in Tennōzu.
 - **14 bis 17 km** · Die Hochhäuser von Shiodome liegen vor der Abfahrt in den 792 Meter langen Tsukiji-Tunnel mit türkisfarbenen Lichtstreifen.
 - **17 bis 21 km** · Vom Hafen geht es über die Rampen von Shinonome zur Schrägseilbrücke von Wakasu. Links am Wasser steht das Riesenrad von Kasai.
-- **21 bis 24 km** · Bahnüberführungen in Kinshichō, Hochhäuser in Oshiage und niedrigere Häuser in Asakusa. Ab Kilometer 24 mischt das Spiel vorhandene Stadttypen neu. Die Route ist frei gestaltet und bildet Tokyo nicht maßstabsgetreu ab.
+- **21 bis 24 km** · Bahnüberführungen in Kinshichō, Hochhäuser in Oshiage und niedrigere Häuser in Asakusa. Bei Kilometer 22 führt links die Abfahrt Oshiage auf eine eigene Fahrbahn. Ab Kilometer 24 mischt das Spiel vorhandene Stadttypen neu. Die Route ist frei gestaltet und bildet Tokyo nicht maßstabsgetreu ab.
 
 ## Kurobe-Tal
 
@@ -98,10 +172,11 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 
 ## Strecken
 
-**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen fünf fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
+**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen sechs fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
 
 | Strecke | Vorschlag für die erste Fahrt |
 |---|---|
+| Aonami 27 | Mit dem V27 bei Tag zum Leon-Pass. Auf den Brücken mit einem Formelwagen als Begleiter beschleunigen. |
 | Minato Bay | Bei Nacht dem ersten Pfeil links in die Gasse folgen. Auf der Hängebrücke zur Kamera Außen · Flanke wechseln. |
 | Kurobe-Tal | Bei Tag unter dem Bahnviadukt hindurchfahren. Nach dem Tunnel links zur Staumauer schauen. |
 | Tokyo Expressway | Bei Nacht und Regen an den Leuchtreklamen vorbei. Nach dem Tunnel links zum Rastplatz Shibaura fahren. |
@@ -135,7 +210,7 @@ Die Intensität von **Regen** und **Starkregen** ändert sich während der Fahrt
 
 Unter **Einstellungen → Fahrgefühl** kannst du die **Lenkkurve am Gamepad** anpassen. Ein hoher Wert ermöglicht feinere Korrekturen um die Mitte. Bei angeschlossenem Gamepad zeigen drei Balken die Werte für Lenkung, Gas und Bremse an. Lenke mit dem linken Stick. Auf dem Steuerkreuz schaltest du mit ← und → die Blinker. Mit RT gibst du Gas, mit LT bremst du.
 
-Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Auf dem Steuerkreuz wechselt ↑ bei jedem Druck zwischen Aus, Abblendlicht und Fernlicht. ↓ bedient weiterhin den Wischer.
+Mit dem **rechten Stick** schaust du dich in jeder Fahransicht um. Beim Loslassen schwenkt die Kamera sanft zurück. Die **Handbremse** bremst alle Wagen besonders stark und unterbricht Gas und Boost. Im Menü bleibt A die Bestätigungstaste. Lass A nach dem Start kurz los, bevor du damit bremst. Bei Straßenwagen schaltet ↑ auf dem Steuerkreuz zwischen Aus, Abblendlicht und Fernlicht um. ↓ bedient den Wischer. Beim V27 schaltet ↑ das Hecklicht und ↓ bewegt die Motorhaube.
 
 ## Die erste Fahrt
 
@@ -146,7 +221,8 @@ Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr ein
 | Aktion | Tastatur | Gamepad |
 |---|---|---|
 | Gas | W oder ↑ | RT / R2 |
-| Boost im LEON GT | Beim Gasgeben ⇧ halten | Beim Gasgeben R1/RB halten |
+| V27 · Motorhaube | V | Steuerkreuz ↓ |
+| Boost in Wagen mit Zusatzschub | Beim Gasgeben ⇧ halten | Beim Gasgeben R1/RB halten |
 | Motor aus oder an | O | Rechten Stick drücken (R3) |
 | Blinker links oder rechts | Q oder E | Steuerkreuz ← oder → |
 | Unterbodenlicht aus oder an | U | Linken Stick drücken (L3) |
@@ -156,13 +232,15 @@ Für einen Spurwechsel bei 160 km/h reicht mit der Standardlenkung ungefähr ein
 | Kamera wechseln | C | Y / Dreieck |
 | Umsehen | Ziehen oder J und K | Rechter Stick |
 | Musik im Menü und während der Fahrt | B oder bei eigener B-Belegung ⌥ + B | Über das Klangmenü |
-| Neustart | R | X / Quadrat |
+| Herunterschalten · Manuell | Komma | X / Quadrat |
+| Hochschalten · Manuell | Punkt | B / Kreis |
+| Neustart | R | X / Quadrat bei Automatik, sonst über die Pause |
 | Hupe halten | H | LB / L1 |
 | Fahrlicht an oder aus | L | Steuerkreuz ↑ durchschalten |
 | Fernlicht oder Abblendlicht | F | Steuerkreuz oben |
 | Wischer wechseln | V | Steuerkreuz unten |
 | Wetter wechseln | N | Über die Einstellungen |
-| Pause oder zurück | Esc | B / Kreis oder Menü |
+| Pause oder zurück | Esc | Menü, bei Automatik auch B / Kreis |
 | Bestätigen | Enter | A / Kreuz |
 | Einstellungsseite wechseln | Tab | LB oder RB |
 | Monitor wechseln | M | Über die Einstellungen |
@@ -184,7 +262,7 @@ Unter **Fahrgefühl** kannst du mit „Sanft“, „Standard“ und „Sport“ 
 
 Mit **C** wechselst du durch die sieben Perspektiven. Der digitale Tacho im Auto zeigt Geschwindigkeit, Gang und Drehzahl. Der Innenspiegel rendert den Verkehr hinter dir. Die Kopfbewegung lässt sich im Bildmenü reduzieren.
 
-Mit **N** wechselst du zwischen Trocken, Nass, Regen und Starkregen. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
+Mit **N** wechselst du zwischen Trocken, Nass, Regen, Starkregen und Wetterfronten. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
 
 **Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Bei weniger als 40 Metern Abstand kann es blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
 
@@ -199,7 +277,7 @@ Beim ersten Start wird ein externer Bildschirm bevorzugt. Mit **M** verschiebst 
 Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra oder 4K UHD. Das entspricht maximal 1100, 1440, 1920, 2560 oder 3840 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
 
 
-Empfohlen für das MacBook Air M4 sind **Hoch**, **Kantenglättung automatisch** und **Dynamische Auflösung ein**. Das Menü bleibt unabhängig davon scharf. Bei Einbrüchen reduziere zunächst die Grafik auf **Mittel**. Mit **FPS und Auflösung** siehst du, welche Bildgröße tatsächlich berechnet wird.
+Mit **FPS und Auflösung** siehst du, welche Bildgröße tatsächlich berechnet wird. Die Option **Dynamische Auflösung** kann bei hoher Last die interne Auflösung reduzieren. Für festes 4K lässt du sie ausgeschaltet.
 
 Auf der Tokyo Expressway nutzt die Automatik ab der Stufe Mittel zeitliche Kantenglättung (TAA) mit acht leicht versetzten Abtastpositionen. Die Straßenkanten, Fenster und Armaturen bleiben dadurch auch in Bewegung ruhiger. Der Regen auf der Scheibe und die Wischer kommen anschließend ins Bild. Mit **MSAA** kannst du alternativ die Kanten in jedem Bild einzeln glätten. Für den feinsten Eindruck im Stand wähle **Ultra** mit **Automatisch** und ausgeschalteter dynamischer Auflösung. Der Preis dafür ist eine niedrigere Bildrate. Auf Kurobe kommt bei dynamischer Auflösung auf Stufe Hoch zunächst FXAA zum Einsatz. Alternativ kannst du MetalFX auswählen. Höhere Einstellungen belasten die GPU stärker.
 
@@ -209,7 +287,7 @@ Auf der Tokyo Expressway nutzt die Automatik ab der Stufe Mittel zeitliche Kante
 2. Mac 1 wählt **Raum erstellen**. Er legt Strecke, Verkehr, Tageszeit und Wetter fest.
 3. Auf Mac 2 tippt ihr den angezeigten sechsstelligen Raumcode direkt ein und bestätigt mit **Beitreten** oder Enter. Mit der Löschtaste könnt ihr Ziffern korrigieren.
 4. Mac 1 bestätigt mit **Zusammen starten**. Ihr startet nebeneinander und seht dieselben Verkehrsteilnehmer. Wenn ihr dasselbe Auto gewählt habt, erscheint der andere Wagen blau.
-5. Haltet höchstens 300 Meter Abstand. Oben rechts seht ihr den Abstand und die Punkte des anderen Fahrers. Ein schwerer Unfall oder ein größerer Abstand beendet die gemeinsame Fahrt. **Esc** pausiert für beide, **R** startet für beide neu. „Hauptmenü“ trennt die Verbindung.
+5. Haltet auf Minato Bay höchstens 800 Meter Abstand und auf den übrigen Strecken höchstens 300 Meter. Oben rechts seht ihr den Abstand und die Punkte des anderen Fahrers. Ein schwerer Unfall oder ein größerer Abstand beendet die gemeinsame Fahrt. **Esc** pausiert für beide, **R** startet für beide neu. „Hauptmenü“ trennt die Verbindung.
 
 Die Verbindung nutzt Bonjour und TCP direkt zwischen beiden Macs. Der Gastgeber berechnet die Physik und den Verkehr. Der Raumcode und die manuelle Startfreigabe dienen dem Beitritt. Die Spielverbindung ist unverschlüsselt. Verwendet dafür ein privates WLAN. Übertragen werden Spielzustand und Fahrbefehle. Es gibt keinen Internetdienst und kein Benutzerkonto. Der Raum wird erst durch „Raum erstellen“ geöffnet.
 
@@ -221,5 +299,5 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Schwere Unfälle beenden die Fahrt. Mit **R** startest du wieder mit intaktem Auto. Die detaillierte Blechverformung und die Risse der älteren Strecken sind in Tokyo nicht dargestellt.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Diese Ausgabe verwendet das lokale Profil der vorherigen Tokyo-Expressway-Version. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Version 1.12.2 hat ein eigenes lokales Profil. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 

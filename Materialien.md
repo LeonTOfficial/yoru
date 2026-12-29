@@ -1,4 +1,8 @@
-# Materialien und Umgebungslicht in YORU 1.10.0
+# Materialien und Umgebungslicht in YORU 1.12.2
+
+## Aonami 27
+
+Die offene Straße folgt einem für die beiden Formelwagen gezeichneten Profil aus 12 km Küstenstraße mit drei Fahrspuren. Die Simulation und die Metal-Welt verwenden dieselben Höhen, Kurven und Fahrbahnneigungen. Die Korallenbrücke, die bewegten Rotoren vor Kaze und die deutsch-japanische Navigation ergänzen die Materialien, Küstenbäume, Gebäude und Wassereffekte aus YORU. Die felsigen Inseln, der Leuchtturm an der Korallenbrücke und die drei Bergketten am Horizont sind Teil der 3D-Szene. Alle Orte und der Streckenverlauf sind fiktiv.
 
 ## Minato Bay
 
@@ -6,9 +10,13 @@ Die Bucht ist eine fiktive Rundstrecke. Ihr Verlauf, die drei Nebenstrecken und 
 
 Die Lichtstimmung verwendet die unten genannten lokalen Himmelspanoramen. Felsstrukturen verbinden den Gesteinsscan mit einem berechneten Bewuchs. Auf nassem Asphalt und im Hafenwasser werden Teile der Szene aus gespiegelten Kameras gerendert. Auf Glas und Lack ergänzen gerichtete Reflexionen die Lichtquellen. Die Bewegungsunschärfe an den Rädern folgt der Drehachse. Der stehende Bremssattel bleibt getrennt.
 
+## VELTRA V27
+
+Das für den VELTRA V27 erstellte 3D-Modell liefert die Geometrie aller 575 Meshes mit 1.236.596 Dreiecken, den Dekorsatz, die Carbonstruktur, die Normalenkarte und das Display. Die 16 Baugruppen für die Darstellung im Spiel erhalten die Originaldreiecke. Das Spiel ergänzt die Mechanik für Haube und Stützen, Lenkrad, aktive Heckklappe am Flügel, Räder und die Reaktion des heißen Metalls. Das Cockpit zeigt Live-Fahrdaten. Die V6-Hybrid-Abstimmung, Leistungswerte und der Motorklang sind für YORU erstellt. Sie stammen aus keiner Hersteller-Telemetrie.
+
 ## Fahrzeuge
 
-Die drei folgenden Vorlagen stammen von Mint. Die verlinkten Modellseiten geben für die Ausgangsmodelle [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) an.
+Die drei folgenden Vorlagen stammen aus der bereitgestellten Auswahl von Mint. Die verlinkten Modellseiten geben für die Ausgangsmodelle [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) an.
 
 | Ausgangsmodell | Umsetzung |
 |---|---|

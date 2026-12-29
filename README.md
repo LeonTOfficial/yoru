@@ -1,20 +1,38 @@
 <div align="center">
 
-# YORU · Minato Bay
+# YORU · Aonami 27
 
-**Fünf Strecken und sieben Autos für deinen Mac. Fahre allein, mit KI-Begleiter oder zu zweit im WLAN.**
+**Sechs Strecken und acht Autos für deinen Mac. Fahre allein, mit KI-Begleiter oder zu zweit im WLAN.**
 
-[**Spiel herunterladen · 116 MB**](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-macOS-Apple-Silicon.zip) · [**Interaktive Vorschau**](https://leontofficial.github.io/yoru/v1100/) · [Anleitung](Anleitung.md) · [Release 1.10.0](https://github.com/LeonTOfficial/yoru/releases/tag/v1.10.0)
+[**Spiel herunterladen · 136 MB**](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-macOS-Apple-Silicon.zip) · [**Grafik vergleichen**](https://leontofficial.github.io/yoru/v1122/) · [Anleitung](Anleitung.md) · [Release 1.12.2](https://github.com/LeonTOfficial/yoru/releases/tag/v1.12.2)
 
 Apple Silicon · macOS 14+ · Metal · [Kostenlose Spiellizenz](LICENSE.md) · [Intel-Macs · 1.8.1](https://github.com/LeonTOfficial/yoru/releases/tag/v1.8.1)
 
-[![Der LEON GT fährt bei Regen am beleuchteten Riesenrad vorbei](docs/v1100/bilder/Lichter.jpg)](https://leontofficial.github.io/yoru/v1100/)
+[![Der VELTRA V27 mit KI-Begleiter auf der Korallenbrücke von Aonami 27](docs/v1122/bilder/Aonami.jpg)](https://leontofficial.github.io/yoru/v1122/)
 
-[Streckenkarte](https://leontofficial.github.io/yoru/v1100/#runde) · [Kameras vergleichen](https://leontofficial.github.io/yoru/v1100/#kamera) · [Garage](https://leontofficial.github.io/yoru/v1100/#garage) · [Vorher und nachher](https://leontofficial.github.io/yoru/v1100/#damals)
+[Die Küste in 4K](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-Aonami-4K.jpg) · [Dritte Runde mit Spielanzeigen](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-Endlos-4K.jpg) · [Interaktive Karte von Minato Bay](https://leontofficial.github.io/yoru/v1100/#runde) · [Sieben Kameras](https://leontofficial.github.io/yoru/v1100/#kamera)
 
 </div>
 
-## Neu in 1.10.0
+## Neu in 1.12.2
+
+**Drücke Enter und halte W + Umschalt.** Beim ersten Start bist du im VELTRA V27 auf der Küstenstraße Aonami 27 unterwegs. Am Gamepad drückst du **A / Kreuz** und hältst dann **RT / R2 + RB / R1**. Über die Korallenbrücke geht es am Leuchtturm vorbei und hinauf zum Leon-Pass. Nach dem Windpark erreichst du das Fischerdorf in der Mizu-Bucht.
+
+Nach zwölf Kilometern beginnt der Küstenabschnitt von vorn. Dein Kilometerzähler läuft weiter. In der freien Einzelfahrt auf Aonami 27 haben **VELTRA V27 und Formula Race Car unbegrenzten Boost und kein festes Tempolimit**. Bei Herausforderungen und im WLAN gelten die regulären Fahrzeuggrenzen. Wähle im Hauptmenü Aonami 27 und drücke **Tab**, um wieder mit beiden Formelwagen auf freier Straße zu starten.
+
+| VELTRA V27 · Seitenansicht | Leon-Pass · Abendlicht |
+|:---:|:---:|
+| ![Der rote Formelwagen mit Blick auf die Felsen vor der Küste](docs/v1122/bilder/Garage.jpg) | ![Die Küstenstraße vor den Bergen im Abendlicht](docs/v1122/bilder/Pass.jpg) |
+
+**Wetterfronten.** Wähle die Tokyo Expressway bei Nacht und wechsle mit **N** zu den Wetterfronten. Bei aufziehendem Gewitter siehst du die Blitze vor dem Donner. Unter **Bild & Wetter** kannst du Gewitterblitze ausschalten. In den Einstellungen für das Fahrgefühl stehen Straßen-, Sport- und Regenreifen zur Wahl.
+
+**Licht und Landschaft.** Auf allen sechs Strecken wurden Asphalt, Fahrzeuglack und Licht überarbeitet. Vergleiche [elf Spielszenen aus 1.12.1 und 1.12.2](https://leontofficial.github.io/yoru/v1122/) mit derselben Kamera und demselben Wetter. Es gibt auch einen [Vergleich zum Offline-Öffnen](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-Grafikvergleich.zip).
+
+[![Der LEON GT auf der nassen Tokyo Expressway unter den Lichtern von Sumida](docs/v1122/bilder/Tokyo.jpg)](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-Tokyo-4K.jpg)
+
+## Minato Bay
+
+[![Der LEON GT fährt bei Regen am beleuchteten Riesenrad vorbei](docs/v1100/bilder/Lichter.jpg)](https://leontofficial.github.io/yoru/v1100/)
 
 Starte mit **Strecke → Minato Bay → Freie Fahrt**. Nach etwa 100 Metern öffnet sich links die erste Ausfahrt. Folge der Spur nach Akari oder bleibe auf der Hauptstraße und fahre direkt zur Hängebrücke. Hinter dem Containerhafen führt ein 800 Meter langer Tunnel unter der Bucht hindurch.
 
@@ -30,17 +48,19 @@ Die Kilometerangaben gelten für die Hauptrunde. Nach einem Umweg helfen dir die
 |:---:|:---:|
 | ![Zwei Wagen auf der Hängebrücke im Regen](docs/v1100/bilder/Bruecke.jpg) | ![Formula Race Car zwischen Tor und Leuchtturm](docs/v1100/bilder/Misaki.jpg) |
 
-**Zusammen fahren.** Im Hauptmenü wählst du mit **P** ein Begleitfahrzeug. In der freien Einzelfahrt fährt die KI auf allen fünf Strecken mit. Drücke **H** kurz, damit ihr die Reihenfolge wechselt, sobald der Verkehr es zulässt. Wenn du dich sehr spät für eine Abzweigung entscheidest, könnt ihr euch bei der Einmündung wieder treffen.
+**Zusammen fahren.** Im Hauptmenü wählst du mit **P** ein Begleitfahrzeug. In der freien Einzelfahrt fährt die KI auf allen sechs Strecken mit. Drücke **H** kurz, damit ihr die Reihenfolge wechselt, sobald der Verkehr es zulässt. Wenn du dich sehr spät für eine Abzweigung entscheidest, könnt ihr euch bei der Einmündung wieder treffen.
 
-**Neue Fahrzeuge und Ansichten.** Wähle das Formula Race Car, das 1990s Tuner Coupe oder den Drift Sedan. Der LEON GT hat eine überarbeitete Karosserie und neue Cockpitdetails. Mit **C** oder **Y / Dreieck** schaltest du durch sieben Kameras. Probier auf der Brücke die Seitenansicht und im Tunnel den tieferen Sitz aus.
+**Fahrzeuge und Ansichten.** Wähle das Formula Race Car, das 1990s Tuner Coupe oder den Drift Sedan. Der LEON GT hat eine überarbeitete Karosserie und neue Cockpitdetails. Mit **C** oder **Y / Dreieck** schaltest du durch sieben Kameras. Probier auf der Brücke die Seitenansicht und im Tunnel den tieferen Sitz aus.
 
 | Formula Race Car · Cockpit | Drift Sedan · Uferstraße |
 |:---:|:---:|
 | ![Lenkrad und Instrumente im Tunnel](docs/v1100/bilder/Tunnel.jpg) | ![Drift Sedan vor der Skyline](docs/v1100/bilder/Mirai.jpg) |
 
-[**Vorschau offline herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-Einblicke.zip) · [Hafenrunde in 4K](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-Minato-Bay-4K.mp4) · [Früheres LEON-GT-Modell in 3D](https://leontofficial.github.io/yoru/leon-gt.html) · [Vorschau 1.10.0](https://leontofficial.github.io/yoru/v199/)
+[**Vorschau Minato Bay 1.10.0 offline herunterladen**](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-Einblicke.zip) · [Hafenrunde in 4K](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-Minato-Bay-4K.mp4) · [Früheres LEON-GT-Modell in 3D](https://leontofficial.github.io/yoru/leon-gt.html) · [Vorschau 1.10.0](https://leontofficial.github.io/yoru/v199/)
 
 ## Tokyo Expressway
+
+**Zwei neue Abfahrten.** Ordne dich bei Sumida ab km 1,10 oder bei Oshiage ab km 22,00 links ein. Folge der separaten Fahrbahn und fädle dich nach rechts wieder ein. Die grünen Schilder und die Anzeige im Auto helfen bei der Orientierung.
 
 Im Hauptmenü kannst du mit **Tab** zwischen **15 Startpunkten** für Einzelfahrten wechseln. Wähle Shibaura für die Ausfahrt zum Rastplatz oder Kasai für die Fahrt am Riesenrad. Mit **J** wechselst du im Hauptmenü zwischen freier Fahrt, Sprint, Punktejagd und Tempofenster.
 
@@ -106,15 +126,15 @@ Wähle **Strecke → Kurobe-Tal**. Gleich hinter der roten Eisenbahnbrücke teil
 
 **„Nachtlinie“** spielt leise im Menü und läuft beim Losfahren weiter. Mit **B** schaltest du die Musik aus und wieder ein. Wenn du B selbst belegt hast, drücke **⌥ + B**. Unter **Einstellungen → Klang** lässt sich die Lautstärke unabhängig vom Motor regeln.
 
-Die Bilder von Minato Bay stammen aus 1.10.0. Die Aufnahmen von Kasai, Sumida und Wakasu stammen aus 1.9.1. Die Bilder von Unazuki und dem Fernlicht stammen aus 1.8.1, die übrigen Talbilder aus 1.8. Sagami, Hakone und das Hauptmenü wurden in 1.7 aufgenommen, die Instrumente in 1.6.
+Die Bilder von Aonami 27 und die Nachtfahrt unter „Neu in 1.12.2“ stammen aus 1.12.2. Die Bilder von Minato Bay stammen aus 1.10.0. Die Aufnahmen von Kasai, Sumida und Wakasu stammen aus 1.9.1. Die Bilder von Unazuki und dem Fernlicht stammen aus 1.8.1, die übrigen Talbilder aus 1.8. Sagami, Hakone und das Hauptmenü wurden in 1.7 aufgenommen, die Instrumente in 1.6.
 
 ## Installation und Updates
 
-1. Lade das [Mac-Paket für Apple Silicon](https://github.com/LeonTOfficial/yoru/releases/download/v1.10.0/YORU-1.10.0-macOS-Apple-Silicon.zip) herunter und entpacke es.
-2. Ziehe **YORU 1.10.0.app** in den Ordner **Programme**. Die App ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren.
+1. Lade das [Mac-Paket für Apple Silicon](https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-macOS-Apple-Silicon.zip) herunter und entpacke es.
+2. Ziehe **YORU 1.12.2.app** in den Ordner **Programme**. Die App ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren.
 3. Wähle Strecke, Sportwagen, Wetter und Verkehr. Mit **Enter** beginnt die Fahrt.
 
-**1.10.0 wird manuell installiert** und nutzt das bisherige lokale Tokyo-Expressway-Profil. Das Update-Menü älterer Versionen bietet 1.10.0 nicht an.
+**Version 1.12.2 wird manuell installiert** und hat ein eigenes Profil für Einstellungen und Rekorde. Ältere Spielstände bleiben erhalten. Die App sucht nicht automatisch nach Updates.
 
 Für Macs mit Intel-Prozessor steht [YORU 1.8.1 Universal](https://github.com/LeonTOfficial/yoru/releases/download/v1.8.1/YORU-1.8.1-macOS-Universal.zip) mit [eigener Anleitung](https://github.com/LeonTOfficial/yoru/blob/v1.8.1/Anleitung.md) bereit.
 
@@ -124,11 +144,11 @@ Für Macs mit Intel-Prozessor steht [YORU 1.8.1 Universal](https://github.com/Le
 |---|---|
 | **P** im Hauptmenü | KI-Begleiter wählen oder abschalten |
 | **H** kurz | Reihenfolge mit dem Begleiter wechseln |
-| **Tab** im Hauptmenü | Startpunkt auf der Tokyo Expressway wechseln |
+| **Tab** im Hauptmenü | Startpunkt in Tokyo wechseln oder auf Aonami 27 das Formelduo wählen |
 | **W / S** oder **↑ / ↓** | Gas und Bremse |
 | **A / D** oder **← / →** | Lenken |
 | **Leertaste** halten | Handbremse |
-| **Umschalt** halten | Boost beim Beschleunigen im LEON GT |
+| **Umschalt** halten | Boost beim Beschleunigen im LEON GT oder im Formelwagen |
 | **O** | Motor starten oder stoppen |
 | **Q / E** | Links oder rechts blinken |
 | **U** | Unterbodenlicht an oder aus |
@@ -138,23 +158,25 @@ Für Macs mit Intel-Prozessor steht [YORU 1.8.1 Universal](https://github.com/Le
 | **B** · bei eigener Belegung **⌥ + B** | Musik an und aus |
 | **H** halten | Hupen |
 | **L / F** | Fahrlicht und Fernlicht |
-| **N / V** | Wetter und Scheibenwischer |
+| **N / V** | Wetter und Scheibenwischer, beim V27 mit V die Motorhaube |
 | **M** · **Ctrl + Cmd + F** | Monitor wechseln · Vollbild |
 | **Esc / R** | Pause und Neustart |
 
 Unter **Einstellungen → Fahrgefühl** kannst du Lenkstärke, Rückstellung und Bremskraft anpassen. Unter **Bild & Wetter** findest du die 4K-Option und die dynamische Auflösung. Weitere Eingabemöglichkeiten stehen in der [Anleitung](Anleitung.md).
 
-Mit dem linken Stick lenkst du, mit dem rechten schaust du dich um. Mit RT gibst du Gas und mit LT bremst du. **A / Kreuz** betätigt während der Fahrt die Handbremse. **R1/RB** aktiviert beim Gasgeben den Boost des LEON GT. **L3** schaltet das Unterbodenlicht, **R3** den Motor. Am Steuerkreuz wechselst du oben zwischen Licht aus, Abblendlicht und Fernlicht. Unten bedienst du die Wischer, links und rechts die Blinker. Die Lenkkurve kannst du unter **Einstellungen → Fahrgefühl** anpassen.
+Mit dem linken Stick lenkst du, mit dem rechten schaust du dich um. Mit RT gibst du Gas und mit LT bremst du. **A / Kreuz** betätigt während der Fahrt die Handbremse. **R1/RB** aktiviert beim Gasgeben den Boost in Fahrzeugen mit Zusatzschub. **L3** schaltet das Unterbodenlicht, **R3** den Motor. Am Steuerkreuz wechselst du oben zwischen Licht aus, Abblendlicht und Fernlicht. Unten bedienst du die Wischer oder am V27 die Motorhaube, links und rechts die Blinker. Die Lenkkurve kannst du unter **Einstellungen → Fahrgefühl** anpassen.
 
 ## Zu zweit im WLAN
 
 Öffnet auf beiden Macs dieselbe Version und wählt **Zu zweit im WLAN**. Ein Spieler erstellt einen Raum. Der andere gibt den sechsstelligen Raumcode ein. Der Gastgeber bestätigt mit **Zusammen starten**.
 
-Beide fahren im selben Verkehr und sammeln eigene Punkte. Bleibt innerhalb von 300 Metern. Ein schwerer Unfall beendet die Fahrt für beide. Der Spielverkehr wird unverschlüsselt direkt zwischen den Macs übertragen. Verwendet dafür ein vertrauenswürdiges privates WLAN.
+Beide fahren im selben Verkehr und sammeln eigene Punkte. Haltet auf Minato Bay höchstens 800 Meter Abstand und auf den übrigen Strecken höchstens 300 Meter. Ein schwerer Unfall beendet die Fahrt für beide. Der Spielverkehr wird unverschlüsselt direkt zwischen den Macs übertragen. Verwendet dafür ein vertrauenswürdiges privates WLAN.
 
 ## Kompatibilität
 
-YORU 1.10.0 benötigt einen Mac mit Apple Silicon und macOS 14 oder neuer. Getestet wurde auf einem Apple M4. Die Controllerbelegung wurde mit einem virtuellen Gamepad getestet. Eine WLAN-Fahrt auf zwei separaten Macs wurde für 1.10.0 noch nicht geprüft.
+YORU 1.12.2 benötigt einen Mac mit Apple Silicon und macOS 14 oder neuer. Getestet wurde auf einem Apple M4. Die Controllerbelegung wurde mit einem virtuellen Gamepad getestet. Eine WLAN-Fahrt auf zwei separaten Macs wurde für 1.12.2 noch nicht geprüft.
+
+Die 4K-Zielbildrate lässt sich unter **Bild & Wetter** einstellen. Bei festem 4K erreichte ein Apple M4 im Vergleich mit Verkehr je nach Szene etwa 19 bis 25 FPS. Die Bildrate hängt von Wetter, Strecke und Systemlast ab.
 
 Die [Veröffentlichungen](https://github.com/LeonTOfficial/yoru/releases) enthalten die fertige App und die SHA-256-Prüfsumme. Der Spielquellcode bleibt privat.
 
