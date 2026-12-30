@@ -295,7 +295,7 @@ dialog video{width:min(92vw,1450px);aspect-ratio:16/9}
  #road-desc{font-size:10px;margin-top:24px}
  .views button{min-height:43px;flex:1}
  .atlas{gap:16px}
- .route-picture{aspect-ratio:1.4;min-height:315px}
+ .route-picture{width:100%;aspect-ratio:auto;height:calc(var(--width) / 1.4);min-height:315px}
  .route-picture>div{bottom:5%}
  .route-picture p{font-size:15px;line-height:1.35}
  .route-picture h3{margin:5px 0 8px}
