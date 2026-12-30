@@ -1,4 +1,21 @@
-# Materialien und Umgebungslicht in YORU 1.12.2
+# Materialien und Umgebungslicht in YORU 1.14.1
+
+## Website und 3D-Garage
+
+Das Titelmotiv ist eine mit OpenAI ImageGen erstellte Illustration auf Grundlage einer Spielansicht des LEON GT. Das Fahrvideo und die Bilder der acht Strecken stammen aus YORU. Für die [3D-Garage](https://leontofficial.github.io/yoru/#garage) wurden die acht Fahrzeuge aus dem Spielbestand als komprimierte Webmodelle aufbereitet. Die kleinen Vorschaubilder zeigen diese Modelle im virtuellen Studio.
+
+Die [Lichtdemo](https://leontofficial.github.io/yoru/#licht) berechnet eine eigene Passstraße und Spiegelungen in WebGL. Sie veranschaulicht die Wirkung von Licht und Straßennässe. Das Mac-Spiel verwendet Metal und eine eigene Fahrphysik.
+
+- Die 3D-Darstellung nutzt [Three.js r170](docs/vendor/three.LICENSE.txt) und den Decoder von [meshoptimizer](docs/vendor/meshopt.LICENSE.txt). Für beide gilt die MIT-Lizenz.
+- [Barlow](docs/fonts/barlow.LICENSE.txt), [Barlow Condensed](docs/fonts/barlow-condensed.LICENSE.txt) und [IBM Plex Mono](docs/fonts/ibm-plex-mono.LICENSE.txt) werden mit der Website ausgeliefert. Für diese Schriften gilt die SIL Open Font License.
+
+## Kiri Pass
+
+Der fiktive Pass, sein Höhenprofil, der Schilderatlas, die Bepflanzung, die Passstation und die Geländemodelle wurden für dieses Spiel entwickelt. Die Straße wird aus den Kursdaten aufgebaut. Eine zusätzliche Kamera liefert die Umgebung für die Spiegelungen in der Motorhaube. Die Sichtweite ergibt sich aus der Tiefe der Szene und der Dichte der ortsfesten Nebelfelder. Eine feste Höhenkarte folgt dem Gelände. Lichteinfall und Blickwinkel bestimmen, wie viel Streulicht zu sehen ist. Der Regler für Bewegungsunschärfe beeinflusst am Pass die Winkelbewegung der Umgebung. Die vorhandenen Texturen und Fahrzeuge werden gemäß der folgenden Übersicht weiterverwendet. Die Referenzbilder sind nicht Bestandteil der App.
+
+## Hikari Highway
+
+Die endlose Gerade ist eine eigene fiktive Autobahn mit drei Spuren. Die Szenerie wird in 100-Meter-Abschnitten für die laufende Fahrt aufgebaut. Der Straßenraum wiederholt sich nach zwölf Kilometern. Ein eigener Schilderatlas, ein Mix aus Stadt, Hafen und Grünanlagen, die Pylone der Brücke und die Fahrbahnmarkierungen gehören zur 3D-Szene. Die Anzeigen und das Radar werden unmittelbar aus den Simulationsdaten gezeichnet.
 
 ## Aonami 27
 

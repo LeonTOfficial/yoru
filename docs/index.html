@@ -1,422 +1,165 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<title>YORU 1.12.2 · Aonami 27 für Mac</title>
-<meta name="description" content="Fahre mit dem VELTRA V27 auf Aonami 27. Sechs Strecken und acht Autos für Macs mit Apple Silicon. Vergleiche elf Spielszenen und lade YORU kostenlos herunter.">
-<meta name="theme-color" content="#0b0d10">
-<meta property="og:title" content="YORU 1.12.2 · Aonami 27">
-<meta property="og:description" content="Zwölf Kilometer Küstenstraße, zwei Formelwagen und unbegrenzter Boost in der freien Einzelfahrt. Kostenlos für Apple Silicon ab macOS 14.">
-<meta property="og:image" content="https://leontofficial.github.io/yoru/v1122/bilder/Aonami.jpg">
-<meta property="og:type" content="website">
-<link rel="canonical" href="https://leontofficial.github.io/yoru/">
-<style>
-:root{--accent:#ffba62;--ink:#f7f6f2;--dusk:#a9b0ba;--line:#ffffff26;--space:clamp(20px,5.4vw,112px);--condensed:"Avenir Next Condensed","Arial Narrow",-apple-system,BlinkMacSystemFont,Arial,sans-serif;--mono:"SFMono-Regular",Menlo,Consolas,monospace}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:22px}
-body{margin:0;background:#0b0d10;color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,figure{margin:0}
-a,button{font:inherit;color:inherit;text-decoration:none}
-button{border:none;background:none;cursor:pointer;padding:0}
-button:focus-visible,a:focus-visible,input:focus-visible,svg [tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-button,a{-webkit-tap-highlight-color:transparent;transition:background .16s,color .16s,border-color .16s}
-img,video{display:block;width:100%;height:auto}
-svg{display:block;flex-shrink:0}
-p{color:var(--dusk);line-height:1.55}
-strong{font-weight:600;color:var(--ink)}
-.wrap{max-width:2050px;margin:auto;padding-inline:var(--space)}
-.row{display:flex;align-items:center;gap:14px}
-.spread{justify-content:space-between}
-.small,.label{font:600 clamp(11px,.84vw,14px)/1.4 var(--mono);letter-spacing:.105em;text-transform:uppercase}
-.label{display:flex;align-items:center;gap:11px;color:var(--accent)}
-.label:before{content:'';display:inline-block;width:29px;height:2px;background:currentColor}
-.icon{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.play{width:15px;height:15px;fill:currentColor}
-.hero{min-height:640px;height:min(97svh,64vw);position:relative;isolation:isolate;overflow:hidden;background:#15181e}
-.hero>.wrap{height:100%;display:flex;flex-direction:column;justify-content:space-between}
-#cover{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-3;object-position:55% 52%}
-.hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#04080da6,transparent 24%,transparent 49%,#06090e33 64%,#080b10ee 100%),linear-gradient(38deg,#071019c7 0%,#0710197d 21%,transparent 49%)}
-header{height:98px;border-bottom:1px solid #ffffff3d}
-.brand{font:1000 italic 34px/1 var(--condensed);letter-spacing:-.055em;transform:skewX(-7deg);display:inline-flex;align-items:center;gap:9px}
-.brand:before{content:'';display:inline-block;width:15px;height:23px;background:linear-gradient(90deg,currentColor 30%,transparent 30%,transparent 45%,currentColor 45%,currentColor 75%,transparent 75%,transparent 86%,currentColor 86%);transform:skewX(-21deg)}
-nav{gap:clamp(24px,3vw,60px)!important;font-size:15px;font-weight:550}
-nav a:hover,.textLink:hover,footer a:hover{color:var(--accent)}
-.build{color:#fcfcfc;font-weight:500;letter-spacing:.02em}
-.heroBottom{padding-bottom:clamp(38px,4.2vw,81px);display:flex;gap:20px;align-items:flex-end;justify-content:space-between}
-h1{font:900 italic clamp(90px,9vw,162px)/.95 var(--condensed);letter-spacing:-.045em;margin:8px 0 25px -3px}
-h1 span{display:inline-block}
-.actions{gap:23px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;color:#0b0d10;background:var(--accent);padding:11px 22px;border-radius:30px;font-weight:650;font-size:15px}
-.pill:hover{background:#ffcf97}
-.textLink{display:inline-flex;gap:8px;align-items:center;font-size:15px;font-weight:600}
-.textLink .icon{width:17px}
-.circle{width:44px;height:44px;display:inline-grid;place-items:center;flex-shrink:0;border-radius:50%;border:1px solid #ffffff55;background:#12161c33;backdrop-filter:blur(8px)}
-.circle:hover{background:#ffffff2e;border-color:white}
-.arrows{display:flex;gap:8px;align-items:center}
-.count{font:500 13px var(--mono);color:#e6e9ed;margin-right:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
-section{padding-block:clamp(54px,6.6vw,120px);border-bottom:1px solid var(--line)}
-h2{font:800 clamp(40px,4.3vw,77px)/1.04 var(--condensed);letter-spacing:-.035em;margin-top:12px}
-h3{font-weight:670;font-size:clamp(21px,1.9vw,32px);line-height:1.15;letter-spacing:-.02em}
-.title{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:clamp(22px,2.4vw,46px)}
-.title p{max-width:47ch;line-height:1.5}
-.chooser{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.chooser button{padding:9px 16px;min-height:41px;border-radius:25px;border:1px solid #ffffff30;color:#cdd2db;font-weight:550;font-size:14px}
-.chooser button[aria-pressed=true]{background:var(--ink);color:#101217;border-color:var(--ink)}
-.chooser button:hover{border-color:var(--accent)}
-.route{display:grid;grid-template-columns:1.62fr 1fr;gap:clamp(24px,4vw,80px);align-items:center;margin-bottom:32px}
-.plan{position:relative;padding:14px 0 20px;isolation:isolate}
-.plan:before{content:'';position:absolute;inset:0;background-size:6.25% auto;background-image:linear-gradient(90deg,#ffffff0e 1px,transparent 1px),linear-gradient(#ffffff0e 1px,transparent 1px);background-size:45px 45px;mask-image:radial-gradient(ellipse at center,black 50%,transparent 75%);z-index:-1}
-.map{width:100%;overflow:visible}
-.map .base{stroke:#313a45;fill:none;stroke-width:39;stroke-linecap:round;stroke-linejoin:round}
-.map .track{fill:none;stroke:#e6e9ee;stroke-width:15;stroke-linejoin:round}
-.map .detour,.map .straight{fill:none;stroke:#697481;stroke-width:12;stroke-dasharray:20 22;stroke-linejoin:round}
-.map .active{stroke:var(--accent);stroke-width:20;stroke-dasharray:none}
-.map .gps{cursor:pointer;outline:none}
-.gps .outer{fill:#15191f;stroke:var(--ink);stroke-width:7;transition:fill .15s,stroke .15s}
-.gps text{font:700 72px var(--mono);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
-.gps[aria-pressed=true] .outer,.gps:hover .outer,.gps:focus .outer{fill:var(--accent);stroke:var(--accent)}
-.gps[aria-pressed=true] text,.gps:hover text,.gps:focus text{fill:#0d1016}
-.map .start{font:600 63px var(--mono);fill:#c0c6d1;letter-spacing:5px}
-.planKey{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:24px;color:var(--dusk);font-size:13px}
-.planKey i{display:inline-block;vertical-align:middle;border-bottom:2px solid var(--ink);width:20px;margin-right:8px}
-.planKey span:nth-child(2) i{border-color:var(--accent)}
-.planKey span:nth-child(3) i{border-bottom:2px dashed #697481}
-.forks{align-self:center}
-.forks .small{color:var(--dusk)}
-#km{font-variant-numeric:tabular-nums;font-weight:680;letter-spacing:-.04em;font-size:clamp(27px,2.5vw,47px)}
-.fork{display:flex;align-items:center;justify-content:space-between;text-align:left;width:100%;padding:16px 0;border-top:1px solid var(--line);gap:8px}
-.fork:last-child{border-bottom:1px solid var(--line)}
-.fork span:not(.row){display:block}
-.fork .name{font-size:18px;font-weight:620}
-.fork .detail{font-size:13px;color:var(--dusk);margin-top:3px}
-.fork .way{color:var(--dusk);font:500 13px var(--mono)}
-.toggle{position:relative;border-radius:22px;background:#383f49;width:42px;height:24px;flex:none}
-.toggle:before{content:'';position:absolute;background:var(--ink);left:3px;top:3px;width:18px;height:18px;border-radius:50%;transition:transform .2s}
-.fork[aria-pressed=true] .toggle{background:var(--accent)}
-.fork[aria-pressed=true] .toggle:before{transform:translateX(18px);background:#291c0d}
-.fork[aria-pressed=true] .way,.fork:hover .name{color:var(--accent)}
-.forks p{font-size:14px;margin-top:14px}
-.stopList{display:grid;grid-template-columns:repeat(8,1fr);margin:8px 0 17px;gap:10px}
-.stopList button{text-align:left;padding-block:12px;border-top:2px solid #383e47;color:#a6adb7;font-weight:550;font-size:clamp(13px,1vw,17px)}
-.stopList button span{display:block;color:#9da6b1;margin-bottom:5px;font:500 12px var(--mono)}
-.stopList button:hover{color:white;border-color:white}
-.stopList button[aria-pressed=true]{color:var(--ink);border-color:var(--accent)}
-.stopList button[aria-pressed=true] span{color:var(--accent)}
-.scene{display:grid;grid-template-columns:1.86fr 1fr;align-items:center;background:linear-gradient(120deg,#1d222b,#12151b);gap:clamp(24px,3vw,56px);overflow:hidden;border-radius:6px}
-.picture{position:relative;display:block;width:100%;background:#10141a;cursor:zoom-in;overflow:hidden;border-radius:6px;isolation:isolate}
-.picture img{aspect-ratio:16/9;object-fit:contain}
-.expand{position:absolute;right:14px;top:14px;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;background:#090c12c9;color:white}
-.picture:hover .expand{color:var(--accent)}
-.scene .picture{border-radius:0}
-.copy{display:flex;flex-direction:column;padding:22px clamp(18px,3.2vw,60px) 22px 0;align-items:flex-start}
-.copy h3{margin:10px 0;font:750 clamp(28px,2.5vw,47px)/1.08 var(--condensed)}
-.copy p{font-size:clamp(15px,1.14vw,20px)}
-.copy .arrows{margin-top:clamp(14px,2vw,37px)}
-.kbd,kbd{display:inline-block;min-width:25px;border:1px solid #ffffff4d;text-align:center;padding:1px 5px;border-radius:5px;font:500 14px/1.5 var(--mono);color:white;line-height:1.4;vertical-align:baseline}
-.devices{display:flex;align-items:baseline;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
-.devices p{font-size:14px}
-.devices .chooser button{border:0;border-radius:0;background:none;color:var(--dusk);padding:7px 10px 7px 0;min-height:36px;border-bottom:2px solid transparent}
-.devices .chooser button[aria-pressed=true],.devices .chooser button:hover{color:var(--ink);border-color:var(--accent)}
-.info{font-size:16px;margin-top:20px;max-width:86ch}
-.vehicles{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,2.7vw,50px)}
-.vehicles h3{margin:17px 0 6px}
-.vehicles p{max-width:63ch}
-.filmLink{margin-top:15px;color:var(--accent)}
-.thumbRow{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin:9px 0 4px}
-.thumbRow button{overflow:hidden;opacity:.65;border-bottom:3px solid transparent;padding-bottom:5px}
-.thumbRow button:hover,.thumbRow [aria-pressed=true]{opacity:1;border-color:var(--accent)}
-.thumbRow img{aspect-ratio:16/9;object-fit:cover;border-radius:2px}
-.compare{--pos:45%;position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;border-radius:6px;background:#14181e;user-select:none;-webkit-user-select:none}
-.compare img{position:absolute;inset:0;height:100%;object-fit:cover;pointer-events:none}
-#past{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
-.tag{position:absolute;top:17px;background:#0b0d10c7;line-height:1.5;padding:6px 11px;font-size:12px;border-radius:4px;backdrop-filter:blur(8px)}
-#slide{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
-.hair{position:absolute;left:var(--pos);top:0;bottom:0;background:var(--accent);width:2px;box-shadow:0 0 24px #12151b80}
-.hair span{position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);border-radius:50%;width:44px;height:44px;display:grid;place-items:center;background:var(--accent);color:black}
-.compare:focus-within .hair span{outline:3px solid white;outline-offset:4px}
-footer{padding:33px 0 48px;display:flex;gap:24px;justify-content:space-between;align-items:center}
-footer p{font-size:13px;max-width:75ch}
-footer .brand{font-size:25px}
-footer .brand:before{height:18px}
-dialog{background:#040608;padding:0;border:none;color:white;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden}
-dialog::backdrop{background:#040608}
-dialog[open]{display:flex;flex-direction:column}
-dialog img,dialog video{flex:1;min-height:0;max-height:calc(100dvh - 74px);object-fit:contain}
-dialog .top{padding:12px 22px;height:74px}
-dialog .top a{font-size:14px;color:var(--accent)}
-[hidden]{display:none!important}
-@media(max-width:600px){dialog .top{padding:9px 16px;font-size:13px}dialog .top a{font-size:12px;width:78px}dialog .top .row{gap:7px}}
-body:has(dialog[open]){overflow:hidden}
-@media(min-aspect-ratio:2/1) and (min-width:1020px){.hero{height:97svh;min-height:580px}#cover{object-position:center 55%}}
-@media(max-width:1000px){.route{grid-template-columns:1.4fr 1fr;gap:22px}.fork .way{display:none}.scene{grid-template-columns:1.55fr 1fr}.scene .picture,.scene img{height:100%}.scene .picture img{object-fit:cover}.stopList{grid-template-columns:repeat(4,1fr)}.title{flex-wrap:wrap}.title p{max-width:67ch}.small,.label{font-size:11px}.build{display:none}}
-@media(max-width:760px){.hero{height:81svh;min-height:520px;max-height:840px}#cover{object-position:56% 42%}header{height:73px}.brand{font-size:29px}nav.row{gap:15px!important;font-size:14px}nav a:nth-child(4){display:none}h1{font-size:clamp(54px,15.2vw,96px);letter-spacing:-.04em;margin:8px 0 20px}.heroBottom{padding-bottom:32px}.heroBottom>.arrows{position:absolute;top:93px;right:var(--space)}.heroBottom .count{display:none}.pill{font-size:14px;padding:10px 18px}.textLink{font-size:14px}.actions{gap:16px}.route,.vehicles,.scene{grid-template-columns:1fr}.scene{gap:0}.copy{padding:22px}.scene .picture img{aspect-ratio:16/9}.fork .way{display:block}.route{gap:12px}.stopList{gap:6px}.stopList button{padding-block:8px}.stopList button span{margin-bottom:3px}.title{gap:16px}.chooser button{padding:8px 13px;font-size:13px}.devices .chooser button{font-size:14px}.vehicles{gap:38px}.planKey{font-size:12px;gap:12px}.tag{top:10px;padding:3px 8px}.circle{width:40px;height:40px}.copy p,.info,.vehicles p,.title p{font-size:15px}.arrows{gap:6px}footer{align-items:flex-start;flex-direction:column}.hero:after{background:linear-gradient(180deg,#04090d99,transparent 23%,transparent 48%,#06090e87 68%,#080b10f2 100%)}}
-@media(max-width:420px){nav a:nth-child(3){display:none}.actions .textLink{font-size:13px}.actions{gap:12px}.pill{padding-inline:13px}.fork .detail{font-size:12px}.fork .way{font-size:11px}.label{letter-spacing:.06em}.planKey{gap:10px}.heroBottom h1{font-size:15vw}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{transition:none!important}}
-
-.mac{background:#12171f8a;border:1px solid #fff6;padding:10px 17px;border-radius:28px;backdrop-filter:blur(8px);white-space:nowrap}
-.mac:hover{background:#141a23;border-color:var(--accent)}
-.download{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
-.download h2{margin-bottom:20px}
-.download figure{overflow:hidden;border-radius:6px}
-.download .actions{margin:23px 0 16px}
-.download p{max-width:56ch}
-.download .fine{font-size:14px}
-.links{display:flex;flex-wrap:wrap;column-gap:23px;row-gap:10px;margin-top:22px;font-size:14px}
-.links a{color:var(--accent);border-bottom:1px solid #ffba6244}
-.links a:hover{color:white}
-@media(max-width:850px){.download{grid-template-columns:1fr}.download figure{order:-1}nav.row{gap:14px!important}.mac{font-size:14px;padding:8px 14px}}
-@media(max-width:650px){header nav.row{display:none}.mac{display:inline-flex!important}.heroBottom .label{letter-spacing:.04em;font-size:10px}}
-@media(max-width:355px){.heroBottom .label{font-size:9px}.heroBottom .actions{gap:8px}.heroBottom .pill{font-size:12px}.heroBottom .textLink{font-size:12px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YORU — Kiri Pass · Nachtfahrten für Mac</title>
+  <meta name="description" content="Fahre im LEON GT über den Kiri Pass, erkunde acht Fahrzeuge in 3D und entdecke acht Strecken in Japan. YORU kostenlos für Mac laden.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="icon" href="assets/signet.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://leontofficial.github.io/yoru/">
+  <meta property="og:title" content="YORU — Kiri Pass">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Japans Straßen bei Nacht. Acht Autos, acht Strecken und eine interaktive 3D-Garage. Kostenlos für Mac.">
+  <meta property="og:image" content="https://leontofficial.github.io/yoru/assets/keyart.jpg">
+  <meta property="og:url" content="https://leontofficial.github.io/yoru/">
+  <link rel="preload" href="assets/keyart.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="fonts/barlow-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="yoru.css">
+  <noscript><style>
+    #menu,.stepper,.slide-controls,.watch,[data-film],#open-image,#car-status,.viewer .modeTag,.roadcopy p,#garage .spec .views[hidden]{display:none!important}
+  </style></noscript>
+  <script type="module" src="yoru.js"></script>
 </head>
-<body id="anfang">
-<svg style="position:absolute;width:0;height:0" aria-hidden="true">
-<defs>
-<symbol id="play" viewBox="0 0 20 20"><path d="M4 2Q4 .5 5.5 1.5L18 9Q19.5 10 18 11L5.5 18.5Q4 19.5 4 18Z"/></symbol>
-<symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
-<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
-<symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
-<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
-<symbol id="both" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
-</defs>
-</svg>
-<div class="hero">
-<img fetchpriority="high" id="cover" src="v1122/bilder/Aonami.jpg" alt="Zwei Formelwagen auf der Korallenbrücke vor der Küste von Aonami">
-<div class="wrap">
-<header class="row spread">
-<a class="brand" href="#anfang" aria-label="YORU · Zum Seitenanfang">YORU</a>
-<nav class="row" aria-label="Abschnitte"><a href="#runde">Minato Bay</a><a href="#kamera">Kameras</a><a href="#garage">Garage</a><a href="v1122/">Grafikvergleich</a></nav>
-<a href="#download" class="mac textLink">Mac-Download <svg class="icon"><use href="#down"/></svg></a>
-</header>
-<div class="heroBottom">
-<div><div class="label" id="coverTag">YORU 1.12.2 &nbsp; / &nbsp; VELTRA V27</div>
-<h1>Aonami 27</h1>
-<div class="actions row"><a class="pill" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-macOS-Apple-Silicon.zip"><svg class="icon"><use href="#down"/></svg>Spiel laden · 136 MB</a>
-<a class="textLink" href="v1122/">Grafik vergleichen ↗</a>
-</div></div>
-<div class="arrows" id="coverNav"></div>
-</div>
-</div>
-</div>
-<main class="wrap">
-<section id="aonami">
-<div class="title"><div><div class="label">Aonami 27 &nbsp; / &nbsp; Freie Fahrt</div><h2>Zwölf Kilometer Küste</h2></div>
-<p>Starte mit <kbd>Enter</kbd> und halte <kbd>W</kbd> + <kbd>⇧</kbd> für den Boost. Am Gamepad hältst du RT und RB. Auf Aonami 27 fährst du in der freien Einzelfahrt mit beiden Formelwagen ohne Tempolimit und mit unbegrenztem Boost. Nach zwölf Kilometern beginnt die Strecke von vorn. Die Gesamtdistanz läuft weiter.</p></div>
-<div class="row spread" style="flex-wrap:wrap;gap:14px 26px"><a class="textLink" style="color:var(--accent)" href="v1122/">Elf Spielszenen vergleichen ↗</a><a class="textLink" href="https://github.com/LeonTOfficial/yoru/blob/v1.12.2/Anleitung.md">Fahrzeuge und Steuerung ↗</a></div>
-</section>
-<section id="runde">
-<div class="title"><div><div class="label">01 &nbsp; / &nbsp; Streckenkarte</div><h2>Minato Bay</h2><button class="textLink" style="color:var(--accent);margin-top:14px" data-film="Minato Bay"><svg class="play"><use href="#play"/></svg>Hafenrunde ansehen · 1:31</button></div>
-<p>Im Spiel wählst du <strong>Strecke → Minato Bay → Freie Fahrt</strong>. Folge den grünen Tafeln. Sobald sich die Fahrbahn öffnet, lenkst du selbst in die Ausfahrt.</p></div>
-<div class="route">
-<div class="plan">
-<svg id="map" class="map" viewBox="-520 -337 3550 1890" role="group" aria-label="Streckenverlauf und acht wählbare Fotopunkte"></svg>
-<div class="planKey"><span><i></i>Hauptrunde</span><span><i></i>Deine Wahl</span><span><i></i>Alternative</span></div>
-</div>
-<div class="forks">
-<div class="row spread" style="margin-bottom:10px"><span class="small">Geplante Runde</span><span id="km" aria-live="polite"></span></div>
-<div id="spurs"></div>
-<p>Die Schalter zeigen dir, wie sich die Länge der Runde ändert. Links blinkst du mit <kbd>Q</kbd>, rechts mit <kbd>E</kbd>.</p>
-</div>
-</div>
-<div class="row spread" style="flex-wrap:wrap;margin-bottom:20px"><div class="row" style="flex-wrap:wrap;gap:14px 26px"><h3>Entlang der Strecke</h3><button data-film="Abbiegen" class="textLink" style="color:var(--accent)"><svg class="play"><use href="#play"/></svg>Alle drei Ausfahrten · 0:51</button></div><div class="chooser" id="gameUI" role="group" aria-label="Ansicht auf der Strecke"></div></div>
-<div id="stops" class="stopList" role="group" aria-label="Orte der Runde"></div>
-<article class="scene">
-<button class="picture" data-zoom="scenePhoto" aria-label="Streckendetail vergrößern"><img loading="lazy" id="scenePhoto" alt=""><span class="expand"><svg class="icon"><use href="#zoom"/></svg></span></button>
-<div class="copy" aria-live="polite"><div id="sceneMeta" class="small" style="color:var(--accent)"></div><h3 id="sceneTitle"></h3><p id="sceneBody"></p><div class="arrows" id="sceneNav"></div></div>
-</article>
-</section>
-<section id="kamera">
-<div class="title"><div><div class="label">02 &nbsp; / &nbsp; Auf der Straße</div><h2>Sieben Perspektiven</h2></div><div class="chooser" id="cars" role="group" aria-label="Auto für Kameravergleich"></div></div>
-<button class="picture" data-zoom="viewPhoto" aria-label="Kameraansicht vergrößern"><img loading="lazy" id="viewPhoto" alt=""><span class="expand"><svg class="icon"><use href="#zoom"/></svg></span></button>
-<div class="devices"><div class="chooser" id="views" role="group" aria-label="Kamerawahl"></div><p><kbd>C</kbd> oder <kbd>Y</kbd> im Spiel</p></div>
-<p id="seat" class="info" aria-live="polite"></p>
-</section>
-<section id="garage">
-<div class="title"><div><div class="label">03 &nbsp; / &nbsp; Detailansichten</div><h2>In der Garage</h2></div>
-<p>Mit <kbd>P</kbd> wählst du im Hauptmenü ein zweites Auto als KI-Begleiter. Drückst du während der Fahrt kurz <kbd>H</kbd>, wechselt ihr die Reihenfolge, sobald die Straße frei ist.</p></div>
-<p style="margin-bottom:22px"><a class="textLink" style="color:var(--accent)" href="https://leontofficial.github.io/yoru/leon-gt.html">Früheres Modell des LEON GT in 3D erkunden ↗</a></p><div class="vehicles">
-<article id="F"><h3>Formula Race Car</h3><p>Unter dem Schutzbügel sitzen das neue Lenkrad mit Schaltleuchten, Drehschaltern und Display sowie zwei tief abgestützte Spiegel.</p><button class="textLink filmLink" data-film="Formula"><svg class="play"><use href="#play"/></svg>Formula · 0:22</button></article>
-<article id="GT"><h3>LEON GT</h3><p>Vier runde Rückleuchten, der hohe Heckflügel und ein einzelnes großes Endrohr. Im Innenraum siehst du die Rundinstrumente, das Navi und den Schalthebel.</p><button class="textLink filmLink" data-film="Nachtfahrt"><svg class="play"><use href="#play"/></svg>Nachtfahrt · 0:55</button></article>
-</div>
-</section>
-<section id="damals">
-<div class="title"><div><div class="label">04 &nbsp; / &nbsp; Vorher und nachher</div><h2>Tokyo Expressway</h2></div><div class="chooser" id="places" role="group" aria-label="Vergleichsszene"></div></div>
-<div class="compare" id="compare">
-<img loading="lazy" id="now" alt="Tokyo Expressway in Version 1.10.0">
-<img loading="lazy" id="past" alt="Tokyo Expressway in Version 1.9.9">
-<span class="tag" style="left:14px">1.9.9</span><span class="tag" style="right:14px">1.10.0</span>
-<div class="hair"><span><svg class="icon"><use href="#both"/></svg></span></div>
-<input type="range" min="0" max="100" value="45" id="slide" aria-label="Anteil Version 1.9.9">
-</div>
-<p class="info" id="compareText" aria-live="polite"></p>
-</section>
-<section id="download" class="download">
-<div><div class="label">05 &nbsp; / &nbsp; Download</div><h2>YORU für Mac</h2>
-<p>Fahre auf sechs Strecken allein, mit deinem KI-Begleiter oder zu zweit im privaten WLAN. Die Version 1.12.2 ist kostenlos und läuft auf Macs mit Apple Silicon ab macOS 14.</p>
-<div class="row actions"><a class="pill" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/YORU-1.12.2-macOS-Apple-Silicon.zip"><svg class="icon"><use href="#down"/></svg>Spiel laden · 136 MB</a><a class="textLink" href="https://github.com/LeonTOfficial/yoru/releases/tag/v1.12.2">Zum Release ↗</a></div>
-<p class="fine">Entpacke das ZIP und ziehe die App in den Ordner „Programme“. Die App ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren.</p>
-<div class="links"><a href="v1122/">Grafikvergleich 1.12.2</a><a href="v1100/">Minato Bay 1.10.0</a><a href="https://github.com/LeonTOfficial/yoru/blob/v1.12.2/Anleitung.md">Anleitung</a><a href="https://github.com/LeonTOfficial/yoru/releases/download/v1.12.2/SHA256SUMS.txt">Prüfsummen</a><a href="https://github.com/LeonTOfficial/yoru/blob/v1.12.2/LICENSE.md">Spiellizenz</a><a href="https://github.com/LeonTOfficial/yoru/blob/v1.12.2/Materialien.md">Bildquellen</a><a href="https://leontofficial.github.io/yoru/leon-gt.html">LEON GT in 3D</a><a href="https://leontofficial.github.io/yoru/v199/">Vorschau 1.9.9</a></div>
-</div><figure><img loading="lazy" src="v1122/bilder/Tokyo.jpg" width="1280" height="720" alt="Der LEON GT im Regen auf der Tokyo Expressway" style="height:auto"></figure></section>
-<footer><a href="#anfang" class="brand">YORU</a><p>© 2026 LeonTOfficial · YORU für macOS · Die Streckenbilder stammen aus dem Spiel. Die Garage zeigt separate Modellaufnahmen. Die Filme wurden Bild für Bild gerendert. Die Fotos von Aonami 27 stammen aus 1.12.2. Die Karte, die Kameraansichten und die Filme zeigen frühere Versionen von Minato Bay.</p><a class="small" href="#anfang">Nach oben ↑</a></footer>
-</main>
-<dialog id="lightbox" aria-labelledby="modalName">
-<div class="row spread top"><strong id="modalName"></strong><div class="row"><a id="openOriginal" target="_blank" rel="noopener">Datei öffnen ↗</a><button class="circle" id="close" aria-label="Schließen"><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></svg></button></div></div>
-<img hidden id="full" alt=""><video hidden id="film" controls playsinline preload="none"></video></dialog>
-<script>
-'use strict'
-const plan={"exits":[{"extra":218.2801730632782,"points":[[268,110],[279,106],[283,109],[287,112],[291,115],[295,118],[300,121],[305,124],[311,126],[317,129],[323,130],[329,132],[336,132],[343,132],[351,132],[358,131],[365,130],[373,128],[380,125],[387,122],[394,119],[401,116],[408,113],[415,109],[421,106],[428,102],[435,99],[442,95],[449,92],[456,89],[463,87],[470,84],[478,82],[485,80],[493,78],[500,77],[508,76],[515,75],[523,75],[531,75],[538,75],[546,76],[553,78],[561,80],[568,82],[575,85],[582,88],[589,92],[595,96],[601,100],[607,105],[613,110],[618,116],[623,122],[627,128],[631,135],[635,142],[638,149],[641,156],[643,163],[645,170],[646,178],[647,186],[648,193],[648,201],[648,208],[647,216],[646,224],[645,231],[644,239],[642,246],[640,254],[638,261],[636,268],[633,275],[631,283],[628,290],[625,297],[623,304],[620,311],[618,319],[615,326],[613,333],[612,341],[611,348],[610,356],[610,363],[610,371],[611,378],[613,384],[615,391],[617,397],[620,402],[623,408],[626,412],[630,417],[633,421],[637,425],[641,428],[644,432],[641,443]],"sign":-1,"start":300},{"extra":138.71611213684082,"points":[[1083,1993],[1072,1996],[1069,1992],[1065,1989],[1061,1985],[1057,1982],[1053,1979],[1049,1976],[1044,1973],[1039,1970],[1033,1968],[1027,1966],[1021,1964],[1015,1963],[1009,1962],[1002,1961],[996,1961],[989,1961],[982,1962],[976,1963],[969,1964],[963,1965],[956,1966],[949,1968],[943,1969],[936,1970],[930,1972],[923,1973],[917,1974],[910,1975],[903,1976],[897,1976],[890,1977],[883,1977],[877,1977],[870,1977],[863,1976],[857,1975],[850,1974],[844,1973],[837,1971],[831,1969],[824,1967],[818,1964],[812,1962],[806,1958],[801,1955],[795,1951],[790,1947],[785,1942],[780,1938],[776,1933],[771,1928],[768,1922],[764,1917],[761,1911],[758,1905],[755,1899],[752,1893],[750,1886],[749,1880],[747,1873],[746,1867],[745,1860],[745,1853],[744,1847],[744,1840],[745,1833],[745,1827],[746,1820],[747,1813],[748,1807],[749,1800],[750,1794],[751,1787],[753,1781],[754,1774],[756,1768],[758,1761],[759,1755],[761,1748],[762,1742],[763,1735],[764,1728],[764,1722],[764,1715],[764,1708],[763,1702],[762,1696],[761,1690],[759,1684],[757,1679],[754,1673],[751,1668],[748,1664],[745,1659],[742,1655],[739,1651],[735,1647],[732,1644],[736,1633]],"sign":-1,"start":4600},{"extra":255.86277532577515,"points":[[272,1518],[271,1506],[266,1505],[261,1503],[256,1501],[251,1498],[246,1495],[241,1492],[237,1488],[232,1484],[227,1479],[223,1473],[219,1467],[215,1461],[212,1454],[210,1446],[208,1439],[206,1431],[205,1423],[204,1415],[204,1407],[204,1398],[204,1390],[205,1382],[205,1374],[205,1366],[205,1358],[205,1350],[205,1342],[205,1334],[204,1326],[203,1317],[202,1309],[200,1301],[199,1294],[196,1286],[194,1278],[191,1271],[187,1263],[184,1256],[179,1249],[175,1242],[170,1236],[164,1230],[159,1224],[152,1219],[146,1214],[139,1210],[132,1206],[125,1203],[117,1200],[109,1197],[101,1195],[93,1194],[85,1193],[77,1193],[69,1194],[61,1195],[53,1196],[45,1198],[38,1200],[30,1203],[23,1207],[15,1210],[8,1214],[2,1219],[-5,1224],[-11,1229],[-17,1234],[-23,1240],[-29,1245],[-34,1251],[-40,1258],[-45,1264],[-50,1270],[-55,1277],[-60,1283],[-64,1290],[-69,1296],[-74,1303],[-79,1309],[-84,1315],[-89,1321],[-95,1327],[-101,1333],[-108,1337],[-114,1342],[-121,1345],[-128,1348],[-135,1351],[-141,1352],[-148,1353],[-155,1354],[-161,1354],[-167,1353],[-172,1353],[-178,1351],[-183,1350],[-188,1349],[-193,1347],[-201,1355]],"sign":1,"start":5600}],"length":8000,"points":[[0,0],[5,0],[10,0],[15,0],[20,0],[25,0],[30,0],[35,0],[40,1],[45,1],[50,1],[55,1],[60,2],[65,2],[70,3],[75,3],[80,4],[85,5],[90,6],[95,7],[100,8],[104,9],[109,10],[114,11],[119,13],[124,14],[128,16],[133,17],[138,19],[142,21],[147,23],[152,25],[156,27],[161,29],[165,31],[170,34],[174,36],[178,38],[183,41],[187,44],[191,46],[195,49],[199,52],[203,55],[207,58],[211,61],[215,64],[219,67],[223,70],[227,74],[231,77],[235,80],[238,83],[242,87],[246,90],[250,93],[253,97],[257,100],[261,103],[264,107],[268,110],[272,113],[276,116],[279,120],[283,123],[287,126],[291,130],[294,133],[298,136],[302,140],[306,143],[309,146],[313,150],[317,153],[320,156],[324,160],[328,163],[332,166],[335,170],[339,173],[343,176],[347,180],[350,183],[354,186],[358,190],[362,193],[365,196],[369,200],[373,203],[376,206],[380,210],[384,213],[388,216],[391,220],[395,223],[399,226],[403,230],[406,233],[410,236],[414,240],[418,243],[421,246],[425,250],[429,253],[432,256],[436,260],[440,263],[444,266],[447,270],[451,273],[455,276],[459,280],[462,283],[466,286],[470,290],[473,293],[477,296],[481,299],[485,303],[488,306],[492,309],[496,313],[500,316],[503,319],[507,323],[511,326],[515,329],[518,333],[522,336],[526,339],[529,343],[533,346],[537,349],[541,353],[544,356],[548,359],[552,363],[556,366],[559,369],[563,373],[567,376],[571,379],[574,383],[578,386],[582,389],[585,393],[589,396],[593,399],[597,403],[600,406],[604,409],[608,413],[612,416],[615,419],[619,423],[623,426],[626,429],[630,433],[634,436],[638,439],[641,443],[645,446],[649,449],[653,453],[656,456],[660,459],[664,463],[668,466],[671,469],[675,472],[679,476],[683,479],[687,482],[691,485],[694,488],[698,491],[702,494],[706,497],[711,500],[715,503],[719,506],[723,508],[727,511],[732,514],[736,516],[740,518],[745,521],[749,523],[754,525],[758,528],[763,530],[767,532],[772,534],[776,536],[781,538],[786,540],[790,542],[795,544],[799,545],[804,547],[809,549],[813,551],[818,553],[823,555],[827,557],[832,558],[837,560],[841,562],[846,564],[851,566],[855,568],[860,570],[864,571],[869,573],[874,575],[878,577],[883,579],[888,581],[892,583],[897,584],[902,586],[906,588],[911,590],[916,592],[920,594],[925,596],[929,597],[934,599],[939,601],[943,603],[948,605],[953,607],[957,608],[962,610],[967,612],[971,614],[976,616],[981,618],[985,620],[990,621],[994,623],[999,625],[1004,627],[1008,629],[1013,631],[1018,633],[1022,634],[1027,636],[1032,638],[1036,640],[1041,642],[1046,644],[1050,646],[1055,647],[1059,649],[1064,651],[1069,653],[1073,655],[1078,657],[1083,659],[1087,660],[1092,662],[1097,664],[1101,666],[1106,668],[1111,670],[1115,672],[1120,673],[1124,675],[1129,677],[1134,679],[1138,681],[1143,683],[1148,685],[1152,686],[1157,688],[1162,690],[1166,692],[1171,694],[1176,696],[1180,698],[1185,699],[1189,701],[1194,703],[1199,705],[1203,707],[1208,709],[1213,711],[1217,712],[1222,714],[1227,716],[1231,718],[1236,720],[1241,722],[1245,724],[1250,725],[1254,727],[1259,729],[1264,731],[1268,733],[1273,735],[1278,736],[1282,738],[1287,740],[1292,742],[1296,744],[1301,746],[1306,748],[1310,749],[1315,751],[1319,753],[1324,755],[1329,757],[1333,759],[1338,761],[1343,762],[1347,764],[1352,766],[1357,768],[1361,770],[1366,772],[1371,774],[1375,775],[1380,777],[1384,779],[1389,781],[1394,783],[1398,785],[1403,787],[1408,788],[1412,790],[1417,792],[1422,794],[1426,796],[1431,798],[1436,800],[1440,801],[1445,803],[1449,805],[1454,807],[1459,809],[1463,811],[1468,813],[1473,814],[1477,816],[1482,818],[1487,820],[1491,822],[1496,824],[1501,826],[1505,827],[1510,829],[1514,831],[1519,833],[1524,835],[1528,837],[1533,839],[1538,840],[1542,842],[1547,844],[1552,846],[1556,848],[1561,850],[1566,851],[1570,853],[1575,855],[1579,857],[1584,859],[1589,861],[1593,863],[1598,864],[1603,866],[1607,868],[1612,870],[1617,872],[1621,874],[1626,876],[1631,877],[1635,879],[1640,881],[1644,883],[1649,885],[1654,887],[1658,889],[1663,890],[1668,892],[1672,894],[1677,896],[1682,898],[1686,900],[1691,902],[1696,903],[1700,905],[1705,907],[1710,909],[1714,911],[1719,913],[1723,915],[1728,916],[1733,918],[1737,920],[1742,922],[1747,924],[1751,926],[1756,928],[1761,929],[1765,931],[1770,933],[1775,935],[1779,937],[1784,939],[1788,941],[1793,942],[1798,944],[1802,946],[1807,948],[1812,950],[1816,952],[1821,954],[1826,955],[1830,957],[1835,959],[1840,961],[1844,963],[1849,965],[1853,966],[1858,968],[1863,970],[1867,972],[1872,974],[1877,976],[1881,978],[1886,979],[1891,981],[1895,983],[1900,985],[1905,987],[1909,989],[1914,991],[1918,992],[1923,994],[1928,996],[1932,998],[1937,1000],[1942,1002],[1946,1004],[1951,1005],[1956,1007],[1960,1009],[1965,1011],[1970,1013],[1974,1015],[1979,1017],[1983,1018],[1988,1020],[1993,1022],[1997,1024],[2002,1026],[2007,1028],[2011,1030],[2016,1031],[2021,1033],[2025,1035],[2030,1037],[2035,1039],[2039,1041],[2044,1043],[2048,1044],[2053,1046],[2058,1048],[2062,1050],[2067,1052],[2072,1054],[2076,1056],[2081,1057],[2086,1059],[2090,1061],[2095,1063],[2100,1065],[2104,1067],[2109,1069],[2113,1070],[2118,1072],[2123,1074],[2127,1076],[2132,1078],[2137,1080],[2141,1082],[2146,1084],[2150,1086],[2155,1088],[2159,1090],[2164,1093],[2168,1095],[2172,1098],[2177,1100],[2181,1103],[2185,1105],[2189,1108],[2193,1111],[2197,1114],[2201,1117],[2205,1121],[2209,1124],[2212,1128],[2216,1131],[2219,1135],[2222,1139],[2226,1142],[2229,1146],[2232,1150],[2234,1155],[2237,1159],[2240,1163],[2242,1167],[2244,1172],[2247,1176],[2249,1181],[2251,1186],[2252,1190],[2254,1195],[2256,1200],[2257,1204],[2258,1209],[2259,1214],[2260,1219],[2261,1224],[2262,1229],[2263,1234],[2264,1239],[2264,1244],[2264,1249],[2265,1254],[2265,1259],[2265,1264],[2266,1269],[2266,1274],[2266,1279],[2266,1284],[2266,1289],[2266,1294],[2266,1299],[2266,1304],[2266,1309],[2266,1314],[2266,1319],[2266,1324],[2267,1329],[2267,1334],[2267,1339],[2267,1344],[2268,1349],[2268,1354],[2269,1359],[2269,1364],[2270,1369],[2271,1373],[2272,1378],[2273,1383],[2274,1388],[2275,1393],[2276,1398],[2277,1403],[2278,1408],[2279,1413],[2281,1417],[2282,1422],[2284,1427],[2286,1432],[2287,1436],[2289,1441],[2291,1446],[2293,1450],[2294,1455],[2296,1460],[2298,1464],[2300,1469],[2302,1473],[2304,1478],[2306,1482],[2309,1487],[2311,1492],[2313,1496],[2315,1501],[2317,1505],[2319,1510],[2321,1514],[2323,1519],[2325,1524],[2326,1528],[2328,1533],[2330,1538],[2332,1542],[2333,1547],[2335,1552],[2336,1557],[2337,1561],[2339,1566],[2340,1571],[2341,1576],[2342,1581],[2343,1586],[2343,1591],[2344,1596],[2345,1601],[2345,1606],[2345,1611],[2346,1616],[2346,1621],[2346,1626],[2345,1631],[2345,1636],[2345,1641],[2344,1646],[2343,1651],[2343,1656],[2342,1660],[2341,1665],[2340,1670],[2338,1675],[2337,1680],[2335,1685],[2334,1689],[2332,1694],[2330,1699],[2328,1703],[2326,1708],[2324,1713],[2322,1717],[2320,1722],[2318,1726],[2315,1730],[2313,1735],[2310,1739],[2308,1743],[2305,1748],[2302,1752],[2300,1756],[2297,1760],[2294,1764],[2291,1768],[2288,1772],[2285,1776],[2282,1781],[2280,1785],[2277,1789],[2274,1793],[2271,1797],[2268,1801],[2265,1805],[2262,1809],[2259,1813],[2256,1817],[2253,1821],[2249,1824],[2246,1828],[2243,1832],[2239,1836],[2236,1839],[2233,1843],[2229,1847],[2225,1850],[2222,1853],[2218,1857],[2214,1860],[2210,1863],[2206,1866],[2202,1869],[2198,1872],[2194,1875],[2190,1878],[2186,1880],[2181,1883],[2177,1885],[2173,1888],[2168,1890],[2164,1892],[2159,1894],[2155,1896],[2150,1898],[2145,1900],[2141,1902],[2136,1904],[2131,1905],[2127,1907],[2122,1908],[2117,1910],[2112,1911],[2107,1913],[2103,1914],[2098,1915],[2093,1917],[2088,1918],[2083,1920],[2079,1921],[2074,1922],[2069,1924],[2064,1925],[2059,1926],[2055,1928],[2050,1929],[2045,1931],[2040,1933],[2036,1934],[2031,1936],[2026,1938],[2022,1940],[2017,1942],[2013,1944],[2008,1946],[2004,1948],[1999,1951],[1995,1953],[1990,1956],[1986,1958],[1982,1961],[1978,1963],[1974,1966],[1969,1969],[1965,1972],[1961,1975],[1958,1978],[1954,1981],[1950,1985],[1946,1988],[1942,1991],[1939,1995],[1935,1998],[1932,2002],[1928,2005],[1925,2009],[1921,2013],[1918,2016],[1915,2020],[1911,2024],[1908,2028],[1905,2031],[1902,2035],[1898,2039],[1895,2043],[1892,2047],[1889,2050],[1885,2054],[1882,2058],[1879,2062],[1875,2065],[1872,2069],[1869,2073],[1865,2077],[1862,2080],[1858,2084],[1855,2087],[1851,2091],[1848,2094],[1844,2098],[1840,2101],[1837,2105],[1833,2108],[1829,2111],[1825,2114],[1822,2117],[1818,2121],[1814,2124],[1810,2127],[1805,2129],[1801,2132],[1797,2135],[1793,2138],[1789,2140],[1784,2143],[1780,2145],[1776,2148],[1771,2150],[1767,2152],[1762,2154],[1757,2156],[1753,2158],[1748,2160],[1743,2162],[1739,2163],[1734,2165],[1729,2166],[1724,2167],[1720,2169],[1715,2170],[1710,2171],[1705,2172],[1700,2173],[1695,2174],[1690,2174],[1685,2175],[1680,2175],[1675,2176],[1670,2176],[1665,2176],[1660,2177],[1655,2177],[1650,2177],[1645,2176],[1640,2176],[1635,2176],[1630,2176],[1625,2175],[1620,2175],[1615,2174],[1610,2174],[1605,2173],[1600,2172],[1595,2172],[1591,2171],[1586,2170],[1581,2169],[1576,2168],[1571,2167],[1566,2166],[1561,2165],[1556,2164],[1551,2163],[1546,2162],[1542,2161],[1537,2160],[1532,2159],[1527,2158],[1522,2157],[1517,2156],[1512,2155],[1507,2154],[1502,2153],[1498,2152],[1493,2151],[1488,2150],[1483,2149],[1478,2148],[1473,2147],[1468,2146],[1463,2145],[1458,2145],[1453,2144],[1448,2143],[1443,2142],[1438,2142],[1433,2141],[1428,2140],[1423,2140],[1419,2139],[1414,2139],[1409,2138],[1404,2138],[1399,2137],[1394,2137],[1389,2136],[1384,2136],[1379,2136],[1374,2135],[1369,2135],[1364,2134],[1359,2134],[1354,2134],[1349,2133],[1344,2133],[1339,2132],[1334,2132],[1329,2131],[1324,2131],[1319,2130],[1314,2129],[1309,2129],[1304,2128],[1299,2127],[1294,2126],[1289,2125],[1284,2124],[1280,2123],[1275,2122],[1270,2121],[1265,2119],[1260,2118],[1255,2117],[1251,2115],[1246,2113],[1241,2112],[1237,2110],[1232,2108],[1227,2106],[1223,2104],[1218,2102],[1214,2100],[1209,2098],[1205,2095],[1200,2093],[1196,2090],[1192,2088],[1188,2085],[1183,2083],[1179,2080],[1175,2077],[1171,2074],[1167,2071],[1163,2068],[1159,2065],[1155,2062],[1151,2059],[1147,2056],[1144,2052],[1140,2049],[1136,2046],[1132,2042],[1129,2039],[1125,2035],[1122,2032],[1118,2028],[1115,2025],[1111,2021],[1108,2018],[1104,2014],[1101,2010],[1097,2007],[1094,2003],[1090,2000],[1087,1996],[1083,1993],[1080,1989],[1076,1985],[1073,1982],[1069,1978],[1066,1975],[1062,1971],[1059,1967],[1055,1964],[1052,1960],[1048,1957],[1045,1953],[1042,1949],[1038,1946],[1035,1942],[1031,1939],[1028,1935],[1024,1931],[1021,1928],[1017,1924],[1014,1921],[1010,1917],[1007,1913],[1003,1910],[1000,1906],[996,1903],[993,1899],[989,1895],[986,1892],[982,1888],[979,1885],[975,1881],[972,1877],[969,1874],[965,1870],[962,1867],[958,1863],[955,1860],[951,1856],[948,1852],[944,1849],[941,1845],[937,1842],[934,1838],[930,1834],[927,1831],[923,1827],[920,1824],[916,1820],[913,1816],[909,1813],[906,1809],[902,1806],[899,1802],[896,1798],[892,1795],[889,1791],[885,1788],[882,1784],[878,1780],[875,1777],[871,1773],[868,1770],[864,1766],[861,1762],[857,1759],[854,1755],[850,1752],[847,1748],[843,1744],[840,1741],[836,1737],[833,1734],[830,1730],[826,1727],[823,1723],[819,1719],[816,1716],[812,1712],[809,1709],[805,1705],[802,1701],[798,1698],[795,1694],[791,1691],[788,1687],[784,1683],[781,1680],[777,1676],[774,1673],[770,1669],[767,1665],[763,1662],[760,1658],[757,1655],[753,1651],[750,1647],[746,1644],[743,1640],[739,1637],[736,1633],[732,1629],[729,1626],[725,1622],[722,1619],[718,1615],[715,1612],[711,1608],[708,1605],[704,1601],[700,1598],[697,1594],[693,1591],[689,1588],[685,1584],[682,1581],[678,1578],[674,1575],[670,1572],[665,1569],[661,1567],[657,1564],[653,1561],[648,1559],[644,1557],[639,1554],[635,1552],[630,1550],[626,1548],[621,1546],[616,1545],[612,1543],[607,1542],[602,1540],[597,1539],[592,1538],[587,1537],[583,1536],[578,1536],[573,1535],[568,1534],[563,1534],[558,1534],[553,1534],[548,1534],[543,1534],[538,1534],[533,1534],[528,1534],[523,1534],[518,1535],[513,1535],[508,1536],[503,1536],[498,1537],[493,1538],[488,1538],[483,1539],[478,1540],[473,1540],[468,1541],[463,1542],[458,1542],[453,1543],[448,1544],[443,1544],[438,1545],[433,1545],[428,1545],[423,1546],[418,1546],[413,1546],[408,1546],[403,1546],[398,1546],[393,1546],[388,1546],[383,1545],[378,1545],[373,1544],[368,1544],[364,1543],[359,1542],[354,1541],[349,1540],[344,1539],[339,1538],[334,1537],[329,1536],[324,1535],[320,1533],[315,1532],[310,1530],[305,1529],[301,1527],[296,1526],[291,1524],[286,1523],[282,1521],[277,1519],[272,1518],[267,1516],[263,1514],[258,1513],[253,1511],[248,1510],[244,1508],[239,1506],[234,1505],[230,1503],[225,1501],[220,1500],[215,1498],[211,1497],[206,1495],[201,1493],[196,1492],[192,1490],[187,1488],[182,1487],[178,1485],[173,1484],[168,1482],[163,1480],[159,1479],[154,1477],[149,1475],[144,1474],[140,1472],[135,1471],[130,1469],[126,1467],[121,1466],[116,1464],[111,1462],[107,1461],[102,1459],[97,1458],[92,1456],[88,1454],[83,1453],[78,1451],[74,1449],[69,1448],[64,1446],[59,1445],[55,1443],[50,1441],[45,1440],[40,1438],[36,1436],[31,1435],[26,1433],[22,1432],[17,1430],[12,1428],[7,1427],[3,1425],[-2,1423],[-7,1422],[-12,1420],[-16,1418],[-21,1417],[-26,1415],[-30,1414],[-35,1412],[-40,1410],[-45,1409],[-49,1407],[-54,1405],[-59,1404],[-64,1402],[-68,1401],[-73,1399],[-78,1397],[-83,1396],[-87,1394],[-92,1392],[-97,1391],[-101,1389],[-106,1388],[-111,1386],[-116,1384],[-120,1383],[-125,1381],[-130,1379],[-135,1378],[-139,1376],[-144,1375],[-149,1373],[-153,1371],[-158,1370],[-163,1368],[-168,1366],[-172,1365],[-177,1363],[-182,1362],[-187,1360],[-191,1358],[-196,1357],[-201,1355],[-205,1353],[-210,1352],[-215,1350],[-220,1349],[-224,1347],[-229,1345],[-234,1344],[-238,1342],[-243,1340],[-248,1338],[-252,1336],[-257,1334],[-262,1332],[-266,1330],[-271,1328],[-275,1326],[-279,1323],[-284,1321],[-288,1318],[-292,1316],[-297,1313],[-301,1310],[-305,1307],[-309,1304],[-313,1301],[-316,1298],[-320,1295],[-324,1291],[-327,1288],[-331,1284],[-334,1280],[-338,1277],[-341,1273],[-344,1269],[-347,1265],[-350,1261],[-353,1257],[-355,1252],[-358,1248],[-360,1244],[-363,1239],[-365,1235],[-367,1231],[-369,1226],[-371,1221],[-373,1217],[-375,1212],[-377,1208],[-379,1203],[-380,1198],[-382,1193],[-383,1189],[-385,1184],[-386,1179],[-388,1174],[-389,1169],[-391,1165],[-392,1160],[-393,1155],[-395,1150],[-396,1145],[-397,1141],[-399,1136],[-400,1131],[-402,1126],[-403,1121],[-405,1117],[-406,1112],[-408,1107],[-409,1102],[-411,1098],[-413,1093],[-414,1088],[-416,1084],[-418,1079],[-420,1074],[-422,1070],[-424,1065],[-426,1061],[-428,1056],[-430,1051],[-432,1047],[-434,1042],[-437,1038],[-439,1034],[-441,1029],[-444,1025],[-446,1020],[-449,1016],[-451,1012],[-454,1008],[-457,1003],[-460,999],[-462,995],[-465,991],[-468,987],[-471,983],[-474,979],[-477,975],[-480,971],[-483,967],[-486,963],[-489,959],[-492,955],[-496,951],[-499,948],[-502,944],[-505,940],[-509,936],[-512,933],[-515,929],[-519,925],[-522,921],[-525,918],[-529,914],[-532,910],[-535,906],[-539,903],[-542,899],[-545,895],[-548,891],[-552,887],[-555,883],[-558,880],[-561,876],[-564,872],[-567,868],[-570,863],[-572,859],[-575,855],[-578,851],[-580,847],[-583,842],[-585,838],[-587,833],[-590,829],[-592,824],[-594,820],[-595,815],[-597,810],[-599,806],[-600,801],[-602,796],[-603,791],[-604,786],[-605,781],[-606,776],[-607,772],[-607,767],[-608,762],[-608,757],[-608,752],[-608,747],[-608,742],[-608,737],[-608,732],[-608,727],[-607,722],[-606,717],[-606,712],[-605,707],[-604,702],[-603,697],[-602,692],[-600,687],[-599,683],[-597,678],[-596,673],[-594,668],[-592,664],[-591,659],[-589,654],[-587,650],[-585,645],[-583,641],[-581,636],[-579,631],[-577,627],[-574,622],[-572,618],[-570,613],[-568,609],[-566,604],[-563,600],[-561,595],[-559,591],[-557,586],[-555,582],[-553,577],[-551,573],[-549,568],[-547,564],[-545,559],[-543,554],[-541,550],[-539,545],[-538,540],[-536,536],[-535,531],[-533,526],[-532,521],[-531,516],[-530,511],[-528,507],[-527,502],[-526,497],[-526,492],[-525,487],[-524,482],[-524,477],[-523,472],[-523,467],[-522,462],[-522,457],[-522,452],[-522,447],[-522,442],[-522,437],[-522,432],[-522,427],[-523,422],[-523,417],[-523,412],[-524,407],[-524,402],[-525,397],[-526,392],[-526,387],[-527,382],[-527,377],[-528,372],[-529,367],[-530,362],[-530,357],[-531,353],[-531,348],[-532,343],[-533,338],[-533,333],[-534,328],[-534,323],[-535,318],[-535,313],[-535,308],[-535,303],[-535,298],[-535,293],[-535,288],[-535,283],[-535,278],[-534,273],[-534,268],[-533,263],[-533,258],[-532,253],[-531,248],[-530,243],[-529,238],[-527,233],[-526,229],[-525,224],[-523,219],[-521,215],[-519,210],[-517,205],[-515,201],[-513,196],[-510,192],[-508,188],[-505,183],[-502,179],[-499,175],[-496,171],[-493,167],[-490,164],[-487,160],[-483,156],[-480,153],[-476,149],[-472,146],[-468,143],[-465,140],[-461,137],[-456,134],[-452,131],[-448,128],[-444,126],[-440,123],[-435,121],[-431,118],[-426,116],[-422,114],[-417,112],[-412,110],[-408,108],[-403,107],[-398,105],[-394,103],[-389,102],[-384,100],[-379,99],[-375,97],[-370,96],[-365,95],[-360,94],[-355,93],[-350,91],[-345,90],[-341,89],[-336,88],[-331,87],[-326,86],[-321,85],[-316,83],[-311,82],[-306,81],[-302,80],[-297,79],[-292,77],[-287,76],[-282,75],[-278,73],[-273,72],[-268,70],[-263,69],[-259,67],[-254,65],[-249,64],[-244,62],[-240,60],[-235,58],[-230,57],[-226,55],[-221,53],[-217,51],[-212,49],[-207,47],[-203,45],[-198,43],[-194,41],[-189,39],[-184,37],[-180,35],[-175,33],[-171,31],[-166,29],[-161,27],[-157,25],[-152,23],[-147,22],[-143,20],[-138,18],[-133,17],[-129,15],[-124,14],[-119,13],[-114,11],[-109,10],[-104,9],[-99,8],[-95,7],[-90,6],[-85,5],[-80,4],[-75,4],[-70,3],[-65,2],[-60,2],[-55,1],[-50,1],[-45,1],[-40,1],[-35,0],[-30,0],[-25,0],[-20,0],[-15,0],[-10,0],[-5,0],[0,0]],"step":5}
-const el=id=>document.getElementById(id)
-const num=i=>String(i).padStart(2,'0')
-const url=f=>'v1100/bilder/'+f
-const photo=(id,name,alt)=>{const a=el(id);if(a.getAttribute('src')!==url(name))a.src=url(name);a.alt=alt}
-function pressed(target,on){target.setAttribute('aria-pressed',String(on))}
-function advance(root,items,show) {
- const panel=el(root)
- let index=0
- const select=(i)=>{index=(i+items.length)%items.length;panel.querySelector('.count').textContent=num(index+1)+' / '+num(items.length);show(items[index],index)}
- panel.innerHTML='<span class="count"></span>'
- for(const d of [-1,1]){
-  const b=document.createElement('button')
-  b.className='circle';b.setAttribute('aria-label',d<0?'Vorheriges Bild':'Nächstes Bild')
-  b.innerHTML='<svg class="icon"><use href="#'+(d<0?'prev':'next')+'"/></svg>'
-  b.onclick=()=>select(index+d);panel.append(b)
- }
- return select
-}
-function tabs(id,opts,fn,initial=0){
- const row=el(id)
- function choose(i){Array.from(row.children).forEach((b,j)=>pressed(b,i===j));fn(i)}
- opts.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v;b.onclick=()=>choose(i);row.append(b)})
- choose(initial)
- return choose
-}
-const cover=[
- ['Aonami','Korallenbrücke','VELTRA V27'],['Garage','Küste','VELTRA V27'],['Wald','Shiosai','Formula Race Car'],['Pass','Leon-Pass','VELTRA V27']
-]
-advance('coverNav',cover,([file,area,car])=>{const img=el('cover');img.src='v1122/bilder/'+file+'.jpg';img.alt=area+' · '+car;el('coverTag').textContent='YORU 1.12.2  /  '+area+'  /  '+car})(0)
-const chapters=[
- ['Akari',424,0,'Die Kinogasse','Ab km 0,10 öffnet sich die linke Spur. Folge ihr vor der Trennwand und halte etwa 90 km/h. Hinter dem Kino kommst du zurück auf die Hauptstraße.',['Akari','Gasse','Kino']],
- ['Brücke',1154,-1,'Über die Bucht','Am Ende der Gasse geht es bergauf. Zieh auf der langen Geraden am Begleiter vorbei und achte vor dem Terminal auf die Richtungspfeile.',['Bruecke','Regen']],
- ['Terminal',2574,-1,'Am Containerkai','Die Hafenkräne markieren den Übergang von der Brücke zur Felsküste. Die rot-weißen Pfeile zeigen dir die Linie in die Kurve.',['Terminal','Klippe','Berg']],
- ['Tunnel',3512,-1,'Unter dem Hafen','Der Tunnel führt 800 Meter weit unter der Bucht entlang. Der Wechsel zwischen den kalten Deckenleuchten und den hellen Portalwänden zeigt, wie tief du im Formula sitzt.',['Tunnel','TunnelOst']],
- ['Misaki',4825,1,'Zum Leuchtturm','Ab km 4,40 links einordnen und auf etwa 100 km/h abbremsen. Die Kurve führt zwischen dem roten Tor und dem Leuchtturm am Wasser entlang.',['Misaki','Pier']],
- ['Shinkō',5792,2,'Das Tanklager','Diesmal geht es rechts ab. Ab km 5,40 kannst du einlenken. Bei etwa 90 km/h bleibt genug Raum für die nächste Kurve unter den Rohrbrücken.',['Shinko','Dampf','Abend']],
- ['Kannai',6560,-1,'Zurück in die Stadt','Hinter dem Industriegebiet stehen die ersten Bürotürme. Im Tuner Coupe siehst du, wie die Scheibenwischer den Blick auf den vorausfahrenden Begleiter freigeben.',['Kannai']],
- ['Uferstraße',7248,-1,'Am Riesenrad','Das letzte Stück führt am Wasser zurück zum Start. Probiere die Seitenansicht aus und achte auf die Spiegelungen der Gondeln im Lack.',['Mirai','Skyline','Lichter','Licht','Navi']]
-]
-const selected=[true,true,true]
-const project=([x,y])=>[.8660254*x+.5*y,-.5*x+.8660254*y].map(Math.round)
-const path=a=>'M'+a.map(p=>project(p).join(',')).join('L')
-const map=el('map'),ns='http://www.w3.org/2000/svg'
-function shape(t,attrs,parent=map){const n=document.createElementNS(ns,t);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));parent.append(n);return n}
-const layer=(cls,points)=>shape('path',{class:cls,d:path(points)})
-layer('base',plan.points)
-layer('track',plan.points)
-const strokes=plan.exits.map(e=>{
- const id=e.start/plan.step,a=plan.points.slice(id,id+e.points.length)
- layer('base',a);layer('base',e.points)
- return [layer('straight',a),layer('detour',e.points)]
-})
-shape('path',{d:'M-16 -32l32 64',stroke:'white','stroke-width':19})
-shape('text',{class:'start',x:32,y:125}).textContent='START'
-const markers=chapters.map(([name,station,spur],i)=>{
- const branch=plan.exits[spur],pt=branch?branch.points[Math.round((station-branch.start)/plan.step)]:plan.points[Math.round(station/plan.step)]
- const g=shape('g',{class:'gps',transform:'translate('+project(pt).join(' ')+')',role:'button',tabindex:'0','aria-label':name})
- shape('circle',{r:107,fill:'transparent'},g);shape('circle',{r:76,class:'outer'},g)
- shape('text',{y:4},g).textContent=i+1
- g.onclick=()=>stopAt(i)
- g.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();stopAt(i)}}
- return g
-})
-const driveViews=[['Menu','Wegweiser','Abbiegen','Einfahrt','KinoHUD'],['BrueckeHUD'],['KranHUD'],['Unterwasser'],['Wahl','KapHUD'],['Gabel','ShinkoHUD'],['StadtHUD'],['BuchtHUD','Zeit']]
-let inDrive=false,activePlace=0
-function stopAt(i){
- activePlace=i
- const [name,station,spur,title,body,pictures]=chapters[i]
- const pics=inDrive?driveViews[i]:pictures
- markers.forEach((node,j)=>pressed(node,j===i))
- Array.from(el('stops').children).forEach((b,j)=>pressed(b,j===i))
- el('sceneMeta').textContent=num(i+1)+'  /  '+name
- el('sceneTitle').textContent=title
- el('sceneBody').textContent=body
- el('sceneNav').hidden=pics.length<2
- advance('sceneNav',pics,(f,n)=>{
-  photo('scenePhoto',f+'.jpg',title+' · Aufnahme '+(n+1))
-  const menu=f==='Menu'
-  el('sceneTitle').textContent=menu?'Vor der Fahrt':title
-  el('sceneBody').textContent=menu?'Wähle die Strecke Minato Bay und stelle mit P den Begleiter ein. Starte mit Enter oder A. Die nächsten Bilder zeigen dir das Einordnen in die Ausfahrt.':body
- })(0)
-}
-chapters.forEach(([name],i)=>{
- const b=document.createElement('button')
- b.innerHTML='<span>'+num(i+1)+'</span>'+name;b.onclick=()=>stopAt(i);el('stops').append(b)
-})
-const exits=[['Akari','ab km 0,10 · 90 km/h',0],['Misaki','ab km 4,40 · 100 km/h',4],['Shinkō','ab km 5,40 · 90 km/h',5]]
-function change(){
- let len=plan.length
- plan.exits.forEach((e,i)=>{
-  const on=selected[i];if(on)len+=e.extra
-  pressed(el('spurs').children[i],on)
-  strokes[i][0].classList.toggle('active',!on)
-  strokes[i][1].classList.toggle('active',on)
- })
- el('km').textContent=(len/1000).toFixed(3).replace('.',',')+' km'
-}
-exits.forEach(([name,hint,chapter],i)=>{
- const b=document.createElement('button'),e=plan.exits[i]
- b.className='fork'
- b.innerHTML='<span><span class="name">'+name+'</span><span class="detail">'+(e.sign<0?'Links ':'Rechts ')+hint+'</span></span><span class="row"><span class="way">+'+Math.round(e.extra)+' m</span><i class="toggle"></i></span>'
- b.onclick=()=>{selected[i]=!selected[i];change();stopAt(chapter)}
- el('spurs').append(b)
-})
-change()
-tabs('gameUI',['Fotos','Mit Spielanzeigen'],i=>{inDrive=i===1;stopAt(activePlace)})
-let car=0,pose=5
-const cars=['LEON GT','Formula Race Car']
-const poses=['Verfolger','Panorama','Vogelperspektive','Außen · Flanke','Motorhaube','Cockpit','Tiefer Sitz']
-function camera(){
- photo('viewPhoto','s7234c'+(car===0?3:6)+'v'+pose+'.jpg',cars[car]+' · '+poses[pose])
- el('seat').textContent=['Direkt hinter dem Wagen erkennst du beim Einlenken, wie nah du an der Trennwand bist.','Die erhöhte Position zeigt dir beide Spuren und den weiteren Straßenverlauf.','Der Blick von oben hilft beim Einordnen. Unter Brücken und im Tunnel passt sich die Höhe an.','Die seitliche Außenkamera zeigt die Räder, den Wasserfilm und die Reflexionen im Lack.','Die Straße füllt fast das ganze Bild. Der vordere Teil des Wagens bleibt zur Orientierung sichtbar.',car?'Schaltleuchten, Drehschalter und Telemetrie sitzen direkt vor dir. Die Spiegelhalter liegen unterhalb der Spiegelflächen.':'Der LEON GT hat die klassischen Rundinstrumente, eine Navigation und einen beweglichen Schalthebel.',(car?'Im Formula sitzt du 3,6 cm':'Im LEON GT sitzt du 4,8 cm')+' tiefer als in der normalen Cockpitansicht.'][pose]
-}
-tabs('cars',cars,i=>{car=i;camera()})
-tabs('views',poses,i=>{pose=i;camera()},5)
-function studio(id,order,labels){
- const host=el(id),name=host.querySelector('h3').textContent,shot=document.createElement('button'),nav=document.createElement('div')
- shot.className='picture';shot.dataset.zoom=id+'Photo';shot.setAttribute('aria-label',name+' vergrößern')
- shot.innerHTML='<img loading="lazy" id="'+id+'Photo" alt=""><span class="expand"><svg class="icon"><use href="#zoom"/></svg></span>'
- nav.className='thumbRow';nav.setAttribute('role','group');nav.setAttribute('aria-label',name+' Modellansichten')
- function pick(k){photo(id+'Photo',id+'-'+order[k]+'.jpg',name+' · '+labels[k]);Array.from(nav.children).forEach((b,i)=>pressed(b,k===i))}
- Array.from(order).forEach((v,i)=>{
-  const b=document.createElement('button')
-  b.innerHTML='<img loading="lazy" src="'+url(id+'-'+v+'.jpg')+'" alt="'+labels[i]+'">'
-  b.onclick=()=>pick(i);nav.append(b)
- })
- host.prepend(shot,nav);pick(0)
-}
-studio('F','abcefh',['Vorne schräg','Front','Seite','Cockpit','Heck','Rad'])
-studio('GT','gabceh',['Nacht','Vorne schräg','Front','Seite','Heck','Heck schräg'])
-const slider=el('slide')
-slider.oninput=()=>{el('compare').style.setProperty('--pos',slider.value+'%');slider.setAttribute('aria-valuetext',slider.value+' Prozent vorher')}
-tabs('places',['Regen','Skyline','Verkehr','Brücke'],i=>{
- photo('now','neu'+i+'.jpg','Aktuelle Fassung · Tokyo Expressway')
- photo('past','alt'+i+'.jpg','Frühere Fassung · Tokyo Expressway')
- slider.value=45;slider.oninput()
- el('compareText').textContent='Ziehe die Trennlinie über das Bild. '+['Vergleiche die Regentropfen auf dem Lack und die schmalere Gischt direkt hinter den Reifen.','Achte auf die Fassaden und die Lichtspuren unter dem Riesenrad.','Schau dir die Rückleuchten und die Karosserien der anderen Fahrzeuge an.','Achte auf den entgegenkommenden Lastwagen und die Struktur seiner Front.'][i]
-})
-const box=el('lightbox'),film=el('film'),full=el('full')
-function openMedia(src,caption,video=false){
- el('modalName').textContent=caption;el('openOriginal').href=src
- film.hidden=!video;full.hidden=video
- if(video){film.preload='metadata';film.src=src;film.load()}else{full.src=src;full.alt=caption}
- box.showModal()
- if(video)film.play().catch(()=>{})
-}
-document.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>{const a=el(b.dataset.zoom);openMedia(a.src,a.alt)})
-document.querySelectorAll('[data-film]').forEach(b=>b.onclick=()=>openMedia('v1100/'+({ 'Minato Bay':'minato', 'Abbiegen':'ausfahrten', 'Formula':'formula', 'Nachtfahrt':'nachtfahrt' })[b.dataset.film]+'.mp4',b.dataset.film,true))
-el('close').onclick=()=>box.close()
-box.onclose=()=>{if(!film.hidden){film.pause();film.removeAttribute('src');film.load()}full.removeAttribute('src')}
-</script>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L22 11Q23 12 22 13L8 21Q6 22 6 20Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16m8-16v16"/></symbol>
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.3.8c.3 1.4-.5 3.2-1.6 4.3-1 1-2.5 1.7-3.9 1.6-.2-1.5.6-3.1 1.6-4.1C14.3 1.5 16 .8 17.3.8ZM20.9 8.7c-2.3 1.4-3 3.4-2.4 5.5.4 1.6 1.6 2.8 3 3.4-.7 1.7-2.8 5.7-5 5.7-1.2 0-2.4-.9-3.9-.9-1.6 0-2.8.9-4 .9-2.4 0-5.9-5.1-5.9-10.1 0-4.1 2.4-6.7 5.8-6.7 1.4 0 3 1 4 1 1.1 0 2.8-1 4.4-1 1.6 0 3.2.7 4 2.2Z"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.2.8-.5v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.4 5.8.5.4.8 1.1.8 2.1v3.2c0 .3.2.6.8.5A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4 20 20M4 20 20 4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="turn" viewBox="0 0 24 24"><path d="M6 17c-3-1-5-3-5-5 0-3 5-6 11-6s11 3 11 6-4 6-12 6m3-4-4 4 4 4"/></symbol>
+    <symbol id="beam" viewBox="0 0 24 24"><path d="M10 5Q22 5 22 12T10 19Q7 12 10 5ZM2 6h4m-5 4h4m-4 4h4m-3 4h4"/></symbol>
+  </svg>
+  <a class="skip" href="#garage">Zur Garage</a>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#start" aria-label="YORU Startseite"><span class="slashes"></span><img src="assets/yoru.svg" alt="YORU" width="116" height="23"></a>
+      <nav id="nav" aria-label="Hauptmenü">
+        <a href="#start" class="active">Übersicht</a><a href="#garage">Garage</a><a href="#licht">Licht &amp; Regen</a><a href="#strecken">Strecken</a><a href="#download">Download</a>
+      </nav>
+      <a class="github" aria-label="YORU auf GitHub" href="https://github.com/LeonTOfficial/yoru"><svg><use href="#git"/></svg>GitHub<svg><use href="#out"/></svg></a>
+      <button id="menu" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="start" aria-label="Überblick">
+      <div class="hero-images"><img src="assets/keyart.webp" alt="Titelmotiv mit dem blauen LEON GT auf dem regennassen Kiri Pass" fetchpriority="high"></div>
+      <div class="wrap hero">
+        <div class="intro">
+          <div class="eyebrow"><i></i>Kiri Pass <b>//</b> Update 1.14.1</div>
+          <h1><img src="assets/yoru.svg" width="578" height="112" alt="YORU"></h1>
+          <p>Japans Straßen bei Nacht. Vom Nebel am Kiri&nbsp;Pass bis zu den Neonlichtern von Tokyo.</p>
+          <div class="actions">
+            <a class="cta" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.14.1/YORU-1.14.1-macOS-Apple-Silicon.zip"><svg><use href="#apple"/></svg>Für Mac laden</a>
+            <button class="watch" data-film><span><svg><use href="#play"/></svg></span>Gameplay ansehen</button>
+          </div>
+          <small>Kostenlos <b>·</b> Apple Silicon <b>·</b> macOS 14+</small>
+        </div>
+        <div class="hero-footer">
+          <div class="slide-controls" role="group" aria-label="Titelbilder">
+            <button class="square prev" aria-label="Vorheriges Bild"><svg><use href="#arrow"/></svg></button>
+            <button class="square next" aria-label="Nächstes Bild"><svg><use href="#arrow"/></svg></button>
+            <span id="slide-num">01</span><div class="line"><i></i></div><span class="dim">04</span>
+          </div>
+          <a class="scroll" href="#garage"><svg><use href="#arrow"/></svg>Zur Garage</a>
+          <div class="location"><svg><use href="#pin"/></svg><span aria-live="polite" id="location">Kiri Pass</span><b>/</b><span id="car-tag">LEON GT</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="garage" class="band">
+      <div class="wrap">
+        <div class="section-top"><div><div class="eyebrow"><i></i>01 <b>/</b> Fahrzeuge</div><h2>Die Garage<span>.</span></h2></div><div class="stepper"><span id="car-num">01</span> / 08 <button class="square prev" aria-label="Vorheriges Auto"><svg><use href="#arrow"/></svg></button><button class="square next" aria-label="Nächstes Auto"><svg><use href="#arrow"/></svg></button></div></div>
+        <div class="showroom">
+          <div class="viewer">
+            <div class="portal"><span class="modeTag">3D</span><span class="portal-id" aria-hidden="true">01</span></div>
+            <img id="car-still" fetchpriority="low" src="assets/cars/3.webp" alt="LEON GT">
+            <canvas id="car-view" tabindex="-1" role="img" aria-label="3D-Auto mit Ziehen oder Pfeiltasten drehen, mit Plus und Minus zoomen"></canvas>
+            <div id="car-status" role="status">3D-Modell wird geladen …</div>
+            <div class="tools" hidden>
+              <button id="rotate" aria-pressed="false" aria-label="Automatisch drehen" title="Automatisch drehen"><svg><use href="#turn"/></svg></button>
+              <button id="less" aria-label="Verkleinern">−</button><button id="more" aria-label="Vergrößern">+</button>
+              <button id="reset" title="Ansicht zurücksetzen" aria-label="Ansicht zurücksetzen"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></svg></button>
+              <button id="enlarge" title="Große Ansicht" aria-label="Große Ansicht"><svg><use href="#expand"/></svg></button>
+              <button id="paintlight" title="Studio oder Nacht" aria-label="Nachtbeleuchtung" aria-pressed="false"><svg><use href="#beam"/></svg></button>
+            </div>
+          </div>
+          <div class="spec" aria-live="polite" aria-atomic="true">
+            <div class="mono" id="engine">2,8 L · R6 Biturbo</div><h3 id="car-name">LEON GT</h3>
+            <p id="car-copy">Vier runde Rückleuchten und ein fester Heckflügel. Unter der Haube sitzt ein Reihensechszylinder mit zwei Turboladern.</p>
+            <dl><div><dt>Leistung</dt><dd id="ps">428 <em>PS</em></dd></div><div><dt>Drehmoment</dt><dd id="nm">510 <em>Nm</em></dd></div><div><dt>Gewicht</dt><dd id="kg">1.545 <em>kg</em></dd></div></dl>
+            <div class="views" hidden><button data-angle="front">Front</button><button data-angle="side">Seite</button><button data-angle="rear">Heck</button><button id="cover" aria-pressed="false" hidden>Motorhaube</button></div>
+          </div>
+        </div>
+        <div id="cars" aria-label="Auto auswählen" role="group"></div>
+        <noscript>Aktiviere JavaScript, um alle acht Fahrzeuge in der 3D-Garage zu erkunden.</noscript>
+      </div>
+    </section>
+    <section id="licht" class="band">
+      <div class="wrap road-grid">
+        <div class="roadcopy">
+          <div class="eyebrow"><i></i>02 <b>/</b> Licht &amp; Regen</div>
+          <h2>Nach dem <br>Regen<span>.</span></h2>
+          <p>Zieh die Kamera knapp über den Asphalt. In den Pfützen spiegeln sich die Leitplanken und das Licht der nächsten Kurve.</p>
+          <div class="road-controls" hidden>
+            <label for="wetness">Straßennässe <output for="wetness" id="wetValue">92 %</output></label>
+            <input id="wetness" type="range" min="0" max="100" value="92">
+            <div class="views"><button id="beam-toggle" aria-pressed="true"><svg><use href="#beam"/></svg>Fernlicht</button><button id="play-toggle"><svg><use href="#pause"/></svg><span>Pause</span></button></div>
+          </div>
+          <noscript><a class="inline" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.14.1/YORU-1.14.1-Nebel.mp4">Fahrt im Nebel ansehen</a></noscript>
+          <button data-film hidden class="watch"><span><svg><use href="#play"/></svg></span>Fahrt ansehen</button>
+        </div>
+        <div class="road-view">
+          <div id="road-perspective">
+            <img src="assets/media/kiri.webp" loading="lazy" alt="Scheinwerfer im Nebel auf dem Kiri Pass">
+            <canvas id="road" role="img" aria-label="Interaktive Passstraße mit Spiegelungen. Ziehen ändert die Kameraposition."></canvas>
+            <div class="modeTag">Kiri Pass</div><i></i>
+          </div>
+          <div class="mono" id="road-desc">Aufnahme aus YORU</div>
+        </div>
+      </div>
+    </section>
+    <section id="strecken" class="band">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="eyebrow"><i></i>03 <b>/</b> Strecken</div><h2>Durch Japan<span>.</span></h2></div>
+          <div class="stepper"><span id="route-num">01</span> / 08 <button class="square prev" aria-label="Vorherige Strecke"><svg><use href="#arrow"/></svg></button><button class="square next" aria-label="Nächste Strecke"><svg><use href="#arrow"/></svg></button></div>
+        </div>
+        <div class="atlas"><div class="route-picture">
+          <img id="route-image" loading="lazy" src="assets/media/grat.webp" width="1600" height="900" alt="Auf dem Kiri Pass">
+          <button class="square" id="open-image" aria-label="Streckenbild vergrößern"><svg><use href="#expand"/></svg></button>
+          <div aria-live="polite"><div id="terrain" class="mono">Bergstraße</div><h3 id="route-name">Kiri Pass</h3><p id="route-copy">Die gelben Linien führen durch die Nebelschlucht. Am Mondgrat weichen die Bäume und geben den Blick auf die Gipfel frei.</p></div>
+        </div><div id="routes" role="group" aria-label="Strecke auswählen"></div></div>
+      </div>
+    </section>
+    <section id="download" class="band">
+      <div class="wrap">
+        <div><div class="eyebrow"><i></i>04 <b>/</b> Download</div><h2>Ab auf den Pass<span>.</span></h2>
+          <p>Fahre allein, mit einem KI-Begleiter oder zu zweit auf zwei Macs im selben WLAN. Auf dem Kiri Pass startest du mit <kbd>Enter</kbd> im LEON GT.</p>
+          <div class="actions"><a class="cta" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.14.1/YORU-1.14.1-macOS-Apple-Silicon.zip"><svg><use href="#apple"/></svg>Für Mac laden</a><a class="inline" href="https://github.com/LeonTOfficial/yoru/releases/tag/v1.14.1">Release 1.14.1<svg><use href="#out"/></svg></a></div>
+          <small>Gratis <b>·</b> ZIP, 137 MB <b>·</b> Apple Silicon <b>·</b> macOS 14+</small>
+        </div>
+        <div class="help">
+          <details open><summary>Installation auf dem Mac</summary><p>Entpacke die ZIP-Datei und ziehe YORU in „Programme“. Diese Version ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren. Updates installierst du manuell. Diese Version hat ein eigenes Profil für Einstellungen und Bestzeiten. Ältere Spielstände bleiben erhalten.</p><a class="inline" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.14.1/SHA256SUMS.txt">Prüfsummen<svg><use href="#out"/></svg></a></details>
+          <details><summary>Tastatur &amp; Controller</summary><table><thead><tr><th>Aktion</th><th>Tastatur</th><th>Gamepad</th></tr></thead><tbody><tr><td>Gas</td><td>W</td><td>RT / R2</td></tr><tr><td>Bremse</td><td>S</td><td>LT / L2</td></tr><tr><td>Lenken</td><td>A / D</td><td>Linker Stick</td></tr><tr><td>Boost</td><td>Umschalt</td><td>RB / R1</td></tr><tr><td>Kamera</td><td>C</td><td>Y / Dreieck</td></tr><tr><td>Handbremse</td><td>Leertaste</td><td>A / Kreuz</td></tr></tbody></table><a class="inline" href="https://github.com/LeonTOfficial/yoru/blob/v1.14.1/Anleitung.md">Zur Spielanleitung<svg><use href="#out"/></svg></a></details>
+          <details><summary>Gemeinsam fahren</summary><p>Startet dieselbe YORU-Version auf zwei Macs im selben WLAN. Ein Fahrer eröffnet die Sitzung und wählt die Strecke. Der zweite Fahrer tritt über den sechsstelligen Code bei. Nutzt ein vertrauenswürdiges WLAN, da die Verbindung unverschlüsselt ist. Für eine Solofahrt kannst du im Hauptmenü mit P den KI-Begleiter wechseln.</p></details>
+          <details><summary>Spielmodi &amp; Herausforderungen</summary><p>Wechsle im Hauptmenü mit <kbd>J</kbd> zwischen freier Fahrt, 3-km-Sprint, 90 Sekunden Punktejagd und Tempofenster. Auf dem Kiri Pass und auf Aonami 27 misst das Spiel in der freien Fahrt alle vier Kilometer deine Zwischenzeit.</p></details>
+          <details><summary>Was ist neu in 1.14.1?</summary><p>Der Kiri Pass und der Hikari Highway ergänzen die sechs bisherigen Strecken. Auf dem Pass bleiben die Nebelbänke an festen Orten. Die Scheinwerfer leuchten in die Kurven. Die Bewegungsunschärfe lässt sich unter „Bild &amp; Wetter“ einstellen.</p><button class="inline" data-film>Gameplay ansehen <svg><use href="#play"/></svg></button> <a class="inline" href="https://github.com/LeonTOfficial/yoru/releases/download/v1.14.1/YORU-1.14.1-Kiri-4K.zip">4K-Bilder laden <svg><use href="#out"/></svg></a></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#start"><span class="slashes"></span><img src="assets/yoru.svg" alt="YORU" width="98" height="19"></a>
+    <span>© 2026 LeonTOfficial</span><a href="https://github.com/LeonTOfficial/yoru/blob/v1.14.1/Anleitung.md">Anleitung</a><a href="v1122/">Grafikvergleich</a><a href="https://github.com/LeonTOfficial/yoru/issues">Feedback</a><a href="https://github.com/LeonTOfficial/yoru/blob/main/LICENSE.md">Lizenz</a><a href="https://github.com/LeonTOfficial/yoru/blob/main/Materialien.md">Bildnachweise</a><a href="#start" class="square" aria-label="Nach oben"><svg><use href="#arrow"/></svg></a>
+  </div></footer>
+  <dialog id="studio" aria-label="Große Fahrzeugansicht"><div class="dialogbar"><span class="mono" id="studio-name"></span><button aria-label="Schließen"><svg><use href="#cross"/></svg></button></div></dialog>
+  <dialog id="media-dialog" aria-label="Spielvorschau"><div class="dialogbar"><span id="caption" class="mono"></span><button aria-label="Schließen"><svg><use href="#cross"/></svg></button></div>
+    <video src="assets/media/kiri.mp4" controls playsinline preload="none" poster="assets/media/kiri.webp" aria-label="32 Sekunden auf dem Kiri Pass, mit Motorgeräuschen und ohne Sprache"></video>
+    <img hidden id="full-image" alt="">
+  </dialog>
 </body>
 </html>

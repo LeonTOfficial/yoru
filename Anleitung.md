@@ -1,12 +1,60 @@
-# YORU 1.12.2 · Licht und Landschaft
+# YORU 1.14.1 · Kiri Pass
 
-Öffne **YORU 1.12.2.app** auf einem Mac mit Apple Silicon und macOS 14 oder neuer. Diese Version hat ein eigenes Profil für Einstellungen und Rekorde. Ältere Spielstände bleiben erhalten. Die App sucht nicht automatisch nach Updates.
+Du brauchst einen Mac mit **Apple Silicon und macOS 14 oder neuer**. Entpacke die ZIP-Datei und ziehe **YORU 1.14.1.app** in den Ordner **Programme**. Build 30 ist ad hoc signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren.
 
-Entpacke das ZIP und ziehe die App in den Ordner **Programme**. Sie ist lokal signiert und hat keine Apple-Notarisierung. macOS kann den Start blockieren. Du findest das Spiel und die Prüfsummen im [offiziellen GitHub-Release](https://github.com/LeonTOfficial/yoru/releases/tag/v1.12.2).
+Diese Version speichert Einstellungen und Bestzeiten in einem eigenen Profil. Ältere Spielstände bleiben erhalten. Neue Versionen installierst du manuell über die [offiziellen Downloads](https://github.com/LeonTOfficial/yoru/releases).
+
+## Ruhender Nebel
+
+Der Nebel folgt dem Höhenprofil von Kiri Pass. In der Nebelschlucht ab Kilometer 0,98 und am Waldsee ab Kilometer 10,80 liegen besonders dichte Bänke. Auf dem Mondgrat wird der Blick wieder frei. Im Stand bleiben die Nebelbänke an ihrem Platz, während Scheinwerfer, Gegenverkehr und Wetter weiterhin das Licht verändern.
+
+## Durch den Nebel
+
+Beim ersten Start stehen der LEON GT und die Haubenkamera bereit. Die Straße ist nass, es ist Nacht und die Musik ist aus. Mit **Enter** startest du. **W** gibt Gas, **A / D** lenken und **S** bremst. Auf dem Pass herrscht **Linksverkehr**. Die gelbe Doppellinie trennt dich vom Gegenverkehr.
+
+- **C** schaltet die Kameras durch. Aus der Haubenansicht gelangst du mit einem Druck ins Cockpit. **I** blendet die Fahranzeigen aus. Im Cockpit bleiben die Instrumente im Auto aktiv.
+- **F** wechselt zwischen Abblendlicht und Fernlicht. Mit **L** schaltest du das Licht aus und wieder ein. Der VELTRA V27 hat konstruktionsbedingt keine Frontscheinwerfer. Für Nachtfahrten eignet sich der LEON GT besonders gut.
+- Halte **Umschalt** für Boost. Wenn du vor einer Kurve das Gas löst, hörst du den Lastwechsel. Mit Kopfhörern kannst du den Gegenverkehr auf der rechten Seite und den Hall an der Felswand orten.
+- **Esc** öffnet die Pause. Unter **Einstellungen → Bild & Wetter** stellst du die Bewegungsunschärfe ein. Sie beginnt bei 65 % und lässt sich ganz ausschalten. Bei reduzierter Bewegung in macOS startet sie mit 0 %. Über **Kopfbewegung** kannst du zusätzlich die Blickbewegung in der Kurve dämpfen.
+- **R** startet neu. Nach einer anderen Streckenwahl stellst du im Hauptmenü **Kiri Pass** ein. Dort lädt **Tab** wieder die Nachtfahrt mit dem LEON GT, Fernlicht und Gegenverkehr. **B** schaltet die Musik um.
+
+Die 12 km lange Strecke wiederholt sich. Bremsen vor der Kuppe lohnt sich, denn die Räder werden bei der Überfahrt entlastet. Der Kurvenpfeil oben links zeigt die Richtung und eine Tempoempfehlung. Bei Regen können die Reifen früher die Haftung verlieren. Der Gegenverkehrswarner reagiert nur bei einer drohenden Begegnung in deiner Fahrlinie.
+
+| Ab km | Abschnitt | Was dich erwartet |
+| --- | --- | --- |
+| 0,00 | Zedernwald | Die erste Rechtskurve hinter der Startlinie |
+| 0,98 | Nebelschlucht | Nebelbänke und ein offener Hang rechts |
+| 2,06 | Passstation | Warmes Licht am Straßenrand vor dem Anstieg |
+| 2,52 | Serpentinen | Wechselkurven, Felswände und Richtungstafeln |
+| 4,34 | Mondgrat | Bergsilhouetten und weite Blicke über den Wald |
+| 5,90 | Sternental | Abfahrt vom Kamm |
+| 7,20 | Kiefernwald | Mitlenkende Scheinwerfer zwischen dicht stehenden Bäumen |
+| 8,40 | Hochstraße | Der Hang öffnet sich links |
+| 9,06 | Talabfahrt | Bremsen im Gefälle |
+| 10,80 | Waldsee | Tief liegender Dunst und Uferlichter vor der nächsten Runde |
+
+## Hikari Highway
+
+Für eine leere Autobahn stellst du **Verkehr** und **KI-Begleiter** auf **Aus**. Halte mit einem der beiden Formelwagen **W und Umschalt** oder am Gamepad **RT / R2 und RB / R1**, um auf der endlosen Geraden immer weiter zu beschleunigen. Beende die Fahrt mit **Esc → Hauptmenü**. In der freien Fahrt solo oder mit KI gibt es kein festes Tempolimit und der Boost bleibt voll. Im WLAN und in den Herausforderungen gelten die normalen Fahrzeuggrenzen.
+
+Die drei Spuren verlaufen immer gerade und auf gleicher Höhe. Du fährst unter Querbrücken hindurch und über eine zwei Kilometer lange Brücke. Sieben Bezirke wechseln sich ab. Nach zwölf Kilometern beginnt die Landschaft erneut. Deine Strecke zählt weiter. Der Fahrbahnrand und der Verkehr bleiben feste Hindernisse.
+
+- Links unten zeigt das Radar den Verkehr neben, vor und hinter dir. Der türkise Pfeil markiert dein Auto. Rote Fahrzeuge sind besonders nah oder du schließt schnell auf sie auf. Die Vorschau wächst mit dem Tempo.
+- Oben links steht die Zahl knapper Überholungen im Verhältnis zu allen Überholungen. Unter 78 cm Abstand gibt es mehr Punkte. Der Kombobalken läuft nach jedem Überholen 4,5 Sekunden lang.
+- Im Pausenmenü und unter **Rekorde** findest du die längste gewertete Hikari-Fahrt pro Fahrzeug und Verkehrsdichte. Ein Unfall oder die Rückkehr zum Hauptmenü schließt den Versuch ab.
+- Für einen anderen Look probiere **Abendsonne** mit **Nass** oder **Nacht** mit **Regen**. **I** blendet die Fahranzeigen aus, sofern du diese Taste nicht selbst belegt hast. **FPS und Auflösung** hat einen eigenen Schalter.
+
+## Rundenzeiten und Herausforderungen
+
+Auf **Kiri Pass** und **Aonami 27** misst die freie Fahrt deine Zeit automatisch. Bei Kilometer 4 und 8 siehst du die Zwischenzeit, bei Kilometer 12 die Rundenzeit. Die Differenz bezieht sich auf die gleiche Position in deiner bisherigen besten Runde. Ein Minus bedeutet, dass du schneller bist. **Esc** vergleicht die einzelnen Sektorzeiten der aktuellen, vorigen und besten Runde.
+
+Mit **T** oder **Einstellungen → Fahrgefühl → Rundenzeit** blendest du die Uhr aus. Sie läuft weiter. Bei eigener Tastenbelegung nutze **⌥T**. Nach einem Wechsel der Wertungsbedingungen oder dem Zurücksetzen auf die Fahrbahn beginnt die nächste gültige Runde an der Startlinie.
+
+**J** im Hauptmenü wechselt zwischen freier Fahrt, 3-km-Sprint, 90 Sekunden Punktejagd und Tempofenster. Die schnellste Zeit oder die höchste Punktzahl wird auf jeder der acht Strecken separat gespeichert. Es zählen abgeschlossene Einzelversuche. Die Wertung berücksichtigt Wagen, Verkehr, Wetter und Reifen sowie bei Tokyo den Startpunkt. Deine Rundenzeiten auf Kiri und Aonami werden ebenfalls nach Wagen, Verkehr, Wetter und Reifen getrennt.
 
 ## Was sich am Bild geändert hat
 
-Alle sechs Strecken verwenden eine gemeinsame Farbabstimmung für Tageslicht, Nacht und Nässe. Das neue Licht setzt Glanzkanten auf die Karosserie. Die Straße zeigt die Struktur des Asphalts und auf nasser Fahrbahn die Unterschiede zwischen Spurrillen und Wasserflächen.
+Alle acht Strecken verwenden eine gemeinsame Farbabstimmung für Tageslicht, Nacht und Nässe. Das neue Licht setzt Glanzkanten auf die Karosserie. Die Straße zeigt die Struktur des Asphalts und auf nasser Fahrbahn die Unterschiede zwischen Spurrillen und Wasserflächen.
 
 Auf Aonami 27 steht bei Kilometer 1,38 rechts neben der ersten Brücke ein Leuchtturm. In der Nacht streicht sein Licht über das Wasser. Bei Tageslicht siehst du die felsigen Inseln und die gestaffelten Berge besonders gut. Auf den Stadtautobahnen lohnen sich die Abendstunden mit beleuchteten Fenstern und nassem Asphalt. Probiere Kurobe für einen Blick auf die Berge bei Tag.
 
@@ -14,17 +62,21 @@ Die Grafikänderungen greifen automatisch. Deine Auswahl für Auflösung und Kan
 
 ## Sofort auf die Küstenstraße
 
-Beim ersten Start ist **Aonami 27** mit dem **VELTRA V27**, einem KI-Begleiter und freier Straße ausgewählt. Drücke **Enter**, dann halte **W und Umschalt**. Am Gamepad hältst du **RT / R2 und RB / R1**. Die Automatik schaltet selbst hoch. Bei manueller Schaltung musst du bis in den höchsten Gang schalten, um weiter zu beschleunigen.
+Wähle im Hauptmenü **Aonami 27** und drücke **Tab** für den **VELTRA V27**, einen KI-Begleiter und freie Straße. Drücke **Enter**, dann halte **W und Umschalt**. Am Gamepad hältst du **RT / R2 und RB / R1**. Die Automatik schaltet selbst hoch. Bei manueller Schaltung musst du bis in den höchsten Gang schalten, um weiter zu beschleunigen.
 
 In der freien Fahrt haben **Formula Race Car** und **VELTRA V27** hier unbegrenzten Boost und kein festes Tempolimit. Der Boost funktioniert schon aus dem Stand. Bremse oder lass das Gas los, um den Schub zu unterbrechen. Bei hohem Tempo hilft die Lenkung in den Kurven. Du kannst weiterhin die Spur wechseln und mit Leitplanken oder anderen Fahrzeugen kollidieren.
 
-Alle zwölf Kilometer wiederholt sich der Küstenabschnitt. Die Gesamtdistanz läuft weiter. Bei ausgeschaltetem Verkehr steht oben rechts die Rundennummer. Die Runde hat kein Ziel und kein Zeitlimit. Im WLAN und in Herausforderungen gelten die regulären Fahrzeuggrenzen. **P** wechselt den Begleiter. **Tab** stellt im Hauptmenü auf Aonami 27 die freie Straße mit beiden Formelwagen wieder her.
+Alle zwölf Kilometer wiederholt sich der Küstenabschnitt. Die Gesamtdistanz läuft weiter. Oben links stehen die Rundennummer und der aktuelle Sektor. Die Runde hat kein Ziel und kein Zeitlimit. Im WLAN und in Herausforderungen gelten die regulären Fahrzeuggrenzen. **P** wechselt den Begleiter. **Tab** stellt im Hauptmenü auf Aonami 27 die freie Straße mit beiden Formelwagen wieder her.
 
-## 4K und Bildrate
+## Maximale Grafik und Bildrate
 
-Das neue Profil startet mit **4K UHD**, automatischer Kantenglättung und ausgeschalteter dynamischer Auflösung. Auf den drei neueren Strecken kombiniert die Automatik bei festem 4K die zeitliche Kantenglättung mit vierfachem MSAA. Die tatsächliche Auflösung hängt von der verfügbaren Fenstergröße ab. Auf einem 4K-Monitor erreichst du die volle Fläche im Vollbild mit **Ctrl + Cmd + F**.
+Das neue Profil startet mit **Maximal · bis 8K**, automatischer Kantenglättung und ausgeschalteter dynamischer Auflösung. Der Renderer verwendet die verfügbare Pixelgröße des Fensters bis maximal 7.680 × 4.320 Pixel bei 16∶9. Für die volle Fläche auf einem 4K-Monitor nutze **Ctrl + Cmd + F**. macOS-Skalierung und Fenstergröße beeinflussen die Bildgröße. Ein 4K-Display zeigt höchstens 4K an.
 
-Unter **Einstellungen → Bild & Wetter → 4K-Bildrate** wählst du 30 FPS, 60 FPS oder die Monitorfrequenz. Der Wert legt die Zielbildrate fest. Der Zähler während der Fahrt misst die tatsächlich angezeigten Bilder. 30 FPS setzen voraus, dass der Mac im Mittel alle 33,3 Millisekunden ein Bild fertigstellt. Aufwendige Szenen, Wärme und parallel laufende Spiele können zu langsameren Bildern führen.
+Auf Kiri, Hikari, Aonami, Minato und Tokyo kombiniert die Automatik bei festem 4K und Maximal zeitliche Kantenglättung mit vierfachem MSAA auf unterstützter Hardware. Maximal bietet außerdem höher aufgelöste Schatten, Rückspiegel und Nassreflexionen sowie detaillierte Verkehrsfahrzeuge auf größere Entfernung. Die Stufe **4K UHD** ist weiterhin einzeln wählbar. Schaltest du dynamische Auflösung auf der Maximalstufe ein, wechselt die Grafik auf 4K UHD.
+
+Das Spiel setzt die 3D-Ausgabe im Hintergrund aus. Bei WLAN-Verbindungen läuft die Sitzungslogik weiter. In der Pause zeichnet das Spiel die Szene nur bei Bedarf neu. Bereits laufende ältere Versionen verhalten sich unverändert.
+
+Unter **Einstellungen → Bild & Wetter → UHD-Bildrate** wählst du 30 FPS, 60 FPS oder die Monitorfrequenz. Der Wert legt die Zielbildrate fest. Der Zähler während der Fahrt misst die tatsächlich angezeigten Bilder. 30 FPS setzen voraus, dass der Mac im Mittel alle 33,3 Millisekunden ein Bild fertigstellt. Aufwendige Szenen, Wärme und parallel laufende Spiele können zu langsameren Bildern führen.
 
 ## Fahrt im Gewitter
 
@@ -172,10 +224,12 @@ Das entfernte Bergpanorama bleibt beim Geradeausfahren auch während eines Boost
 
 ## Strecken
 
-**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen sechs fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
+**Strecke** steht im Hauptmenü über der Fahrzeugauswahl. Mit den Pfeilen wechselst du zwischen acht fiktiven Routen in Japan. Auch im WLAN bestimmt der Gastgeber die Strecke.
 
 | Strecke | Vorschlag für die erste Fahrt |
 |---|---|
+| Kiri Pass | Mit dem LEON GT bei Nacht durch die Nebelschlucht bis zur beleuchteten Passstation. Fahre links und achte vor Kuppen auf Gegenverkehr. |
+| Hikari Highway | Mit der Frontkamera durch dichten Verkehr oder mit ausgeschaltetem Verkehr über die endlose Gerade. |
 | Aonami 27 | Mit dem V27 bei Tag zum Leon-Pass. Auf den Brücken mit einem Formelwagen als Begleiter beschleunigen. |
 | Minato Bay | Bei Nacht dem ersten Pfeil links in die Gasse folgen. Auf der Hängebrücke zur Kamera Außen · Flanke wechseln. |
 | Kurobe-Tal | Bei Tag unter dem Bahnviadukt hindurchfahren. Nach dem Tunnel links zur Staumauer schauen. |
@@ -264,7 +318,7 @@ Mit **C** wechselst du durch die sieben Perspektiven. Der digitale Tacho im Auto
 
 Mit **N** wechselst du zwischen Trocken, Nass, Regen, Starkregen und Wetterfronten. Bei „Nass“ bleibt Wasser auf der Fahrbahn, ohne dass es weiterregnet. Bei Regen ändern Windböen den Fallwinkel. Die Reifen verdrängen Wasser und wirbeln es direkt am Boden auf. Bei einer Tunnelfahrt stoppt der Regen, das Restwasser verschwindet allmählich.
 
-**Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Bei weniger als 40 Metern Abstand kann es blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
+**Platz machen** · Drücke kurz **H** oder **LB / L1**, wenn du direkt hinter einem Fahrzeug fährst. Auf dem Kiri Pass können Fahrzeuge am linken Rand Platz machen. Auf mehrspurigen Strecken kann ein Fahrzeug bei weniger als 40 Metern Abstand blinken und auf eine freie Nachbarspur wechseln. Bleibt es auf seiner Spur, kann es bei freier Strecke etwas beschleunigen. Im Stau zählt der Sicherheitsabstand. Dauerhupen löst keine weiteren Reaktionen aus.
 
 Kleine Tropfen bleiben am Glas haften. Größere laufen im Stand nach unten. Bei höherem Tempo schiebt der Fahrtwind das Wasser auf der Frontscheibe langsam nach oben. Halte im Cockpit **K** gedrückt oder bewege den rechten Stick nach rechts, um zu sehen, wie das Wasser auf dem Seitenfenster nach hinten zieht. Unter Straßenlaternen lassen sich auf der Tokyo Expressway auch die feinen Wellen in den Pfützen erkennen.
 
@@ -274,19 +328,19 @@ Mit **V** wechselst du zwischen Automatik, Aus, Normal und Schnell. Die Automati
 
 Beim ersten Start wird ein externer Bildschirm bevorzugt. Mit **M** verschiebst du das Spiel auf den nächsten Bildschirm. Die Auswahl wird gespeichert. Mit **Ctrl + Cmd + F** aktivierst du das Vollbild. Die Systemeinstellungen der Monitore bleiben unverändert.
 
-Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra oder 4K UHD. Das entspricht maximal 1100, 1440, 1920, 2560 oder 3840 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
+Unter **Bild & Wetter → Grafikqualität** wählst du Sparsam, Mittel, Hoch, Ultra, 4K UHD oder Maximal. Das entspricht maximal 1100, 1440, 1920, 2560, 3840 oder 7680 Pixeln Bildbreite. Die Höhe passt sich dem Fenster an. Für 3840 × 2160 Pixel nutze ein großes 16∶9-Fenster oder Vollbild auf einem passenden Monitor.
 
 
 Mit **FPS und Auflösung** siehst du, welche Bildgröße tatsächlich berechnet wird. Die Option **Dynamische Auflösung** kann bei hoher Last die interne Auflösung reduzieren. Für festes 4K lässt du sie ausgeschaltet.
 
-Auf der Tokyo Expressway nutzt die Automatik ab der Stufe Mittel zeitliche Kantenglättung (TAA) mit acht leicht versetzten Abtastpositionen. Die Straßenkanten, Fenster und Armaturen bleiben dadurch auch in Bewegung ruhiger. Der Regen auf der Scheibe und die Wischer kommen anschließend ins Bild. Mit **MSAA** kannst du alternativ die Kanten in jedem Bild einzeln glätten. Für den feinsten Eindruck im Stand wähle **Ultra** mit **Automatisch** und ausgeschalteter dynamischer Auflösung. Der Preis dafür ist eine niedrigere Bildrate. Auf Kurobe kommt bei dynamischer Auflösung auf Stufe Hoch zunächst FXAA zum Einsatz. Alternativ kannst du MetalFX auswählen. Höhere Einstellungen belasten die GPU stärker.
+Auf der Tokyo Expressway nutzt die Automatik ab der Stufe Mittel zeitliche Kantenglättung (TAA) mit acht leicht versetzten Abtastpositionen. Die Straßenkanten, Fenster und Armaturen bleiben dadurch auch in Bewegung ruhiger. Der Regen auf der Scheibe und die Wischer kommen anschließend ins Bild. Mit **MSAA** kannst du alternativ die Kanten in jedem Bild einzeln glätten. Für den feinsten Eindruck im Stand wähle **Maximal · bis 8K** mit **Automatisch** und ausgeschalteter dynamischer Auflösung. Der Preis dafür ist eine niedrigere Bildrate. Auf Kurobe kommt bei dynamischer Auflösung auf Stufe Hoch zunächst FXAA zum Einsatz. Alternativ kannst du MetalFX auswählen. Höhere Einstellungen belasten die GPU stärker.
 
 ## Zu zweit im WLAN
 
 1. Öffnet auf beiden Macs dieselbe Version im selben vertrauenswürdigen WLAN und wählt jeweils ein Auto. Beide öffnen **Zu zweit im WLAN**.
 2. Mac 1 wählt **Raum erstellen**. Er legt Strecke, Verkehr, Tageszeit und Wetter fest.
 3. Auf Mac 2 tippt ihr den angezeigten sechsstelligen Raumcode direkt ein und bestätigt mit **Beitreten** oder Enter. Mit der Löschtaste könnt ihr Ziffern korrigieren.
-4. Mac 1 bestätigt mit **Zusammen starten**. Ihr startet nebeneinander und seht dieselben Verkehrsteilnehmer. Wenn ihr dasselbe Auto gewählt habt, erscheint der andere Wagen blau.
+4. Mac 1 bestätigt mit **Zusammen starten**. Auf dem Kiri Pass startet ihr hintereinander in der linken Spur, auf den übrigen Strecken nebeneinander. Ihr seht dieselben Verkehrsteilnehmer. Wenn ihr dasselbe Auto gewählt habt, erscheint der andere Wagen blau.
 5. Haltet auf Minato Bay höchstens 800 Meter Abstand und auf den übrigen Strecken höchstens 300 Meter. Oben rechts seht ihr den Abstand und die Punkte des anderen Fahrers. Ein schwerer Unfall oder ein größerer Abstand beendet die gemeinsame Fahrt. **Esc** pausiert für beide, **R** startet für beide neu. „Hauptmenü“ trennt die Verbindung.
 
 Die Verbindung nutzt Bonjour und TCP direkt zwischen beiden Macs. Der Gastgeber berechnet die Physik und den Verkehr. Der Raumcode und die manuelle Startfreigabe dienen dem Beitritt. Die Spielverbindung ist unverschlüsselt. Verwendet dafür ein privates WLAN. Übertragen werden Spielzustand und Fahrbefehle. Es gibt keinen Internetdienst und kein Benutzerkonto. Der Raum wird erst durch „Raum erstellen“ geöffnet.
@@ -299,5 +353,5 @@ Punkte gibt es, wenn du ein Auto vollständig überholt hast. Tempo und weniger 
 
 Leichte Berührungen kosten Geschwindigkeit und unterbrechen die Kombo. Schwere Unfälle beenden die Fahrt. Mit **R** startest du wieder mit intaktem Auto. Die detaillierte Blechverformung und die Risse der älteren Strecken sind in Tokyo nicht dargestellt.
 
-Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Version 1.12.2 hat ein eigenes lokales Profil. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
+Die fünf besten Einzelfahrten, Höchstgeschwindigkeit, längste Fahrt und Bestwerte je Strecke, Auto und Verkehrsdichte werden lokal gespeichert. Version 1.14.1 hat ein eigenes Profil für Einstellungen und Bestzeiten. WLAN-Fahrten haben eigene Sitzungswertungen und ändern die Einzelspielerrekorde nicht.
 
